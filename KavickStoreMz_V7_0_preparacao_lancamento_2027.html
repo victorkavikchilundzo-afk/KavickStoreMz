@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b22">
+<title>KavickStoreMz V7.0 — Preparação para lançamento 2027</title>
+<style>
+:root{--navy:#102b22;--navy2:#1b4939;--gold:#b99a55;--gold-light:#f2ead8;--purple:#7467df;--ink:#243a31;--muted:#68736b;--line:#e7e2d7;--soft:#f7f5ef;--white:#fff;--shadow:0 16px 45px rgba(10,29,58,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}.wrap{width:min(1280px,calc(100% - 44px));margin:auto}
+.announcement{background:var(--navy);color:#f3f0e7;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:.2px}.announcement b{color:#e2c985}
+.header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}.head-main{height:82px;display:grid;grid-template-columns:250px minmax(220px,570px) 1fr;align-items:center;gap:30px}.brand{display:flex;align-items:center;gap:10px;font-size:31px;letter-spacing:-1.5px;font-weight:550;color:var(--navy)}.brand .kv{color:var(--gold)}.brandmark{width:40px;height:43px;display:grid;place-items:center;font-size:35px;color:var(--gold);text-shadow:2px 2px 0 var(--navy)}.searchbox{height:48px;border:1px solid #cfd5df;border-radius:15px;display:flex;align-items:center;gap:11px;padding:0 15px;box-shadow:0 4px 12px #102b220a}.searchbox span{font-size:22px;color:#7a8494}.searchbox input{border:0;outline:0;width:100%;font-size:14px;color:var(--ink)}.head-actions{display:flex;justify-content:flex-end;gap:17px}.iconbtn{position:relative;border:0;background:none;color:var(--navy);font-size:24px;cursor:pointer;padding:5px}.count{position:absolute;top:-2px;right:-4px;background:var(--gold);color:#fff;border-radius:20px;font-size:10px;min-width:17px;height:17px;display:grid;place-items:center}.nav{border-top:1px solid #f0f2f5}.nav-inner{height:55px;display:flex;align-items:center;justify-content:space-between;gap:14px;overflow-x:auto;scrollbar-width:none}.nav-inner::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;font-size:13px;font-weight:750;color:#1c2d4c;display:flex;align-items:center;gap:7px;padding:8px 4px}.nav a:hover,.nav a.active{color:var(--gold)}.nav .ni{font-size:18px}
+.hero{padding:22px 0 6px;background:linear-gradient(180deg,#f8fafc,#fff)}.carousel{height:360px;position:relative;overflow:hidden;border-radius:25px;background:var(--navy);box-shadow:var(--shadow)}.slide{position:absolute;inset:0;display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch;opacity:0;visibility:hidden;transition:opacity .7s ease;pointer-events:none}.slide.active{opacity:1;visibility:visible;pointer-events:auto}.slide-copy{padding:45px 5.5%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:linear-gradient(110deg,#f2efe5 0%,#e8e4d8 100%);position:relative;z-index:1}.eyebrow{font-size:11px;font-weight:850;letter-spacing:1.3px;text-transform:uppercase;color:#8b6a30;background:#fff9;border:1px solid #dfd0ad;padding:7px 11px;border-radius:30px}.slide h1{font-size:clamp(32px,4vw,51px);line-height:1.04;letter-spacing:-1.8px;color:#102b22;margin:17px 0 12px;max-width:600px}.slide p{font-size:16px;line-height:1.55;color:#4c5b50;max-width:580px;margin:0}.slide-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}.btn{border:0;border-radius:12px;padding:12px 19px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn.primary{background:var(--navy);color:white}.btn.secondary{background:#fff;color:#9a783e;border:1px solid var(--gold)}.btn:hover{transform:translateY(-1px);filter:brightness(1.04)}.slide-image{background-size:cover;background-position:center;position:relative}.slide-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e8e4d8 0%,transparent 27%,#102b220a 100%)}.slide:nth-child(2) .slide-copy{background:linear-gradient(110deg,#f3eee3,#e9e1d1)}.slide:nth-child(2) .eyebrow{color:#735b2c}.slide:nth-child(3) .slide-copy{background:linear-gradient(110deg,#e9e8fa,#e2e9f7)}.carousel-controls{position:absolute;bottom:16px;left:5.5%;z-index:5;display:flex;align-items:center;gap:8px}.dot{width:8px;height:8px;border:0;border-radius:10px;background:#aab5c4;padding:0;cursor:pointer}.dot.active{width:25px;background:var(--gold)}.slide-arrow{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:39px;height:39px;border:1px solid #ffffffa8;border-radius:50%;background:#ffffffd9;color:var(--navy);font-size:20px;cursor:pointer}.slide-arrow.prev{left:12px}.slide-arrow.next{right:12px}
+.trust-row{display:flex;gap:24px;align-items:center;flex-wrap:wrap;padding:16px 2px 4px;color:#657188;font-size:12px}.trust-row span{display:flex;align-items:center;gap:7px}.trust-row b{color:var(--navy)}
+.section{padding:47px 0}.section.soft{background:var(--soft)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}.kicker{font-size:11px;font-weight:850;letter-spacing:1.4px;text-transform:uppercase;color:#9a793d}.section h2{font-size:clamp(26px,3vw,35px);letter-spacing:-1.1px;color:var(--navy);margin:6px 0}.section-head p{color:var(--muted);margin:0;font-size:14px}.textlink{font-weight:800;color:#96753a;font-size:13px;white-space:nowrap}.category-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:11px;margin:20px 0 24px}.cat{border:1px solid var(--line);border-radius:15px;background:#fff;padding:15px 9px;text-align:center;cursor:pointer;transition:.2s}.cat:hover,.cat.active{border-color:var(--gold);box-shadow:0 7px 20px #102b220d;transform:translateY(-2px)}.cat .ci{font-size:24px;display:block;margin-bottom:7px}.cat strong{display:block;color:var(--navy);font-size:12px}.cat small{font-size:10px;color:var(--muted)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.filter{border:1px solid var(--line);background:#fff;color:#526079;border-radius:25px;padding:8px 14px;font-size:12px;font-weight:750;cursor:pointer}.filter.active{background:var(--navy);border-color:var(--navy);color:#fff}.books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;align-items:stretch}.bookcard{border:1px solid var(--line);border-radius:17px;background:#fff;padding:14px;min-width:0;min-height:100%;display:flex;flex-direction:column;transition:.2s;position:relative}.bookcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.bookcover{height:150px;border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;overflow:hidden;background:linear-gradient(135deg,#e9eff8,#f7f8fb)}.bookmock{width:92px;height:125px;padding:13px 9px;color:white;box-shadow:7px 7px 0 #0002,10px 12px 20px #0002;display:flex;flex-direction:column;justify-content:center;font-family:Georgia,serif;font-size:14px;line-height:1.15;border-left:6px solid #ffffff38}.bookmock small{font:10px Arial;margin-top:9px}.cover-blue{background:linear-gradient(140deg,#244d80,#081a38)}.cover-red{background:linear-gradient(140deg,#b34b47,#652321)}.cover-green{background:linear-gradient(140deg,#28725a,#0b392c)}.cover-purple{background:linear-gradient(140deg,#6554a5,#30234f)}.cover-gold{background:linear-gradient(140deg,#c7a45c,#705022)}.booktag{position:absolute;top:22px;left:19px;background:#e5c875;color:#1c2a43;font-size:9px;font-weight:900;border-radius:20px;padding:5px 8px}.bookcard h3{font-size:14px;color:var(--navy);margin:0 0 4px}.bookcard p{font-size:11px;color:var(--muted);margin:0 0 7px}.bookmeta{display:flex;align-items:center;justify-content:space-between;gap:5px}.rating{font-size:11px;color:#b68c35}.price{font-weight:850;color:var(--navy);font-size:15px}.card-actions{display:flex;gap:7px;margin-top:auto;padding-top:10px}.card-actions button{flex:1;border:1px solid var(--navy);border-radius:9px;background:white;color:var(--navy);padding:8px 5px;font-size:11px;font-weight:800;cursor:pointer}.card-actions button:first-child{background:var(--navy);color:#fff}
+.feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.ai-card{border-radius:22px;background:linear-gradient(130deg,#102b22,#1b4939);color:white;padding:28px;display:grid;grid-template-columns:1fr .9fr;gap:20px;align-items:center;overflow:hidden}.ai-card h2{color:#fff;font-size:29px;line-height:1.12;margin:10px 0}.ai-card p{color:#d9e3d9;font-size:13px;line-height:1.6}.ai-label{color:#e5c77f;font-size:11px;font-weight:850;letter-spacing:1px}.chat-demo{background:white;color:var(--ink);border-radius:15px;padding:14px;box-shadow:0 12px 28px #0003;font-size:11px}.chat-status{color:#24805e;font-weight:800;margin-bottom:10px}.bubble{background:#f2f0e8;padding:9px;border-radius:10px;margin:7px 0;line-height:1.4}.bubble.user{background:#e8eee8;margin-left:20px}.ai-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.mini-feature{border:1px solid var(--line);border-radius:20px;background:white;padding:24px;display:flex;flex-direction:column;justify-content:center}.mini-feature h3{margin:8px 0;color:var(--navy);font-size:22px}.mini-feature p{color:var(--muted);font-size:13px;line-height:1.6}.mini-icon{width:42px;height:42px;background:var(--gold-light);color:#96753a;border-radius:13px;display:grid;place-items:center;font-size:22px}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.plan{border:1px solid var(--line);border-radius:18px;padding:21px;background:#fff;position:relative}.plan.featured{border:2px solid var(--gold);box-shadow:var(--shadow)}.plan .flag{position:absolute;right:13px;top:13px;background:var(--gold-light);color:#86652c;padding:4px 8px;border-radius:20px;font-size:9px;font-weight:900}.plan h3{font-size:17px;color:var(--navy);margin:0}.plan .desc{font-size:11px;color:var(--muted);min-height:32px}.plan .amount{font-size:29px;font-weight:900;color:var(--navy);margin:15px 0 2px}.plan .amount small{font-size:11px;color:var(--muted);font-weight:600}.plan ul{padding-left:17px;color:#526079;font-size:11px;line-height:1.9;min-height:105px}.plan button{width:100%;padding:10px;border-radius:10px;border:1px solid var(--navy);background:#fff;color:var(--navy);font-size:12px;font-weight:800;cursor:pointer}.plan.featured button,.plan:last-child button{background:var(--navy);color:#fff}.price-note{font-size:11px;color:var(--muted);margin-top:13px}
+.payment-band{background:#f1f5fa;border:1px solid #e5ebf3;border-radius:18px;padding:19px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.payment-band h3{margin:0;color:var(--navy);font-size:16px}.payment-band p{margin:3px 0 0;color:var(--muted);font-size:11px}.methods{display:flex;gap:9px;flex-wrap:wrap}.method{background:white;border:1px solid #e4e8ef;border-radius:10px;padding:9px 14px;font-size:12px;font-weight:850;color:var(--navy)}
+.footer{background:#08172f;color:#fff;padding:36px 0 18px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}.footer .brand{color:white;font-size:23px}.footer p,.footer a{font-size:11px;color:#c0cadd;line-height:1.8;overflow-wrap:anywhere}.footer h4{font-size:13px;margin:0 0 10px}.footer a{display:block}.copyright{border-top:1px solid #ffffff24;margin-top:25px;padding-top:14px;text-align:center;color:#9eabc0;font-size:10px}
+.toast{position:fixed;z-index:60;bottom:18px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);font-size:13px;display:none;max-width:calc(100% - 30px);text-align:center}
+@media(max-width:950px){.head-main{grid-template-columns:210px 1fr auto;gap:14px}.brand{font-size:27px}.category-strip{grid-template-columns:repeat(4,1fr)}.books{grid-template-columns:repeat(3,1fr)}.plans{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{width:calc(100% - 28px)}.announcement{font-size:10px}.head-main{height:auto;min-height:65px;grid-template-columns:1fr auto;gap:8px;padding:9px 0}.brand{font-size:25px}.brandmark{font-size:29px;width:32px}.head-actions{gap:9px}.iconbtn{font-size:21px}.searchbox{grid-column:1/-1;grid-row:2;height:42px}.searchbox input{font-size:12px}.nav-inner{height:50px;justify-content:flex-start;gap:18px}.nav a{font-size:12px}.hero{padding-top:12px}.carousel{height:515px;border-radius:19px}.slide{grid-template-columns:1fr;grid-template-rows:1fr 190px}.slide-copy{padding:27px 22px 18px;justify-content:flex-start}.slide h1{font-size:34px;letter-spacing:-1.3px;margin:13px 0 9px}.slide p{font-size:14px}.slide-actions{margin-top:16px;gap:8px}.btn{padding:11px 13px;font-size:12px}.slide-image{margin:0 12px 12px;border-radius:14px}.slide-image:after{background:linear-gradient(180deg,#e8e4d800,transparent)}.carousel-controls{bottom:12px;left:22px}.slide-arrow{top:42%;width:32px;height:32px}.trust-row{gap:11px;font-size:10px;padding:12px 2px}.section{padding:34px 0}.section-head{align-items:flex-start;flex-direction:column;gap:5px}.section h2{font-size:27px}.category-strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.cat{padding:11px 4px;border-radius:12px}.cat .ci{font-size:20px}.cat strong{font-size:10px}.cat small{font-size:9px}.filters{gap:6px}.filter{padding:7px 10px;font-size:10px}.books{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}.bookcard{width:100%;min-width:0}.bookcard{padding:9px;border-radius:13px}.bookcover{height:125px;flex:0 0 125px}.bookmock{height:105px;width:75px;font-size:12px}.bookcard h3{font-size:12px}.bookcard p{font-size:10px}.price{font-size:13px}.rating{font-size:9px}.card-actions button{font-size:10px;padding:7px 3px}.feature-grid{grid-template-columns:1fr}.ai-card{grid-template-columns:1fr;padding:22px;gap:15px}.ai-card h2{font-size:26px}.chat-demo{max-width:100%}.plans{grid-template-columns:1fr 1fr;gap:8px}.plan{padding:15px 12px}.plan h3{font-size:14px}.plan .amount{font-size:24px}.plan ul{font-size:10px;min-height:115px;padding-left:14px}.plan .desc{min-height:42px}.plan button{font-size:10px;padding:9px 4px}.payment-band{padding:16px}.methods{gap:6px}.method{padding:8px 10px;font-size:10px}.footer-grid{grid-template-columns:1fr 1fr;gap:20px}.footer .brand{font-size:20px}}
+@media(max-width:370px){.slide h1{font-size:29px}.slide-actions{flex-direction:column;align-items:stretch}.plans{grid-template-columns:1fr}.plan ul{min-height:0}.category-strip{grid-template-columns:repeat(3,1fr)}}
+
+.catalog-tools{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap;margin:10px 0 12px}
+.catalog-tools label{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:750;color:#536079}
+.catalog-tools select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 11px;color:var(--navy);font:inherit;max-width:190px}
+.overlay{display:none;position:fixed;inset:0;background:#06142bd1;z-index:100;align-items:center;justify-content:center;padding:16px}
+.overlay.open{display:flex}.dialog{position:relative;background:#fff;color:var(--ink);border-radius:20px;padding:25px;width:min(540px,100%);max-height:88vh;overflow:auto;box-shadow:0 25px 80px #0004}
+.dialog h2{color:var(--navy);margin:0 35px 10px 0;font-size:24px}.dialog p{color:#68736b;line-height:1.6;font-size:14px}
+.dialog .close{position:absolute;right:14px;top:12px;border:0;background:#f1f4f8;border-radius:50%;width:34px;height:34px;font-size:23px;cursor:pointer;color:var(--navy)}
+.dialog .dialog-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.dialog .dialog-actions button{border:0;background:var(--navy);color:white;border-radius:10px;padding:11px 15px;font-weight:800;cursor:pointer}
+.dialog .dialog-actions button.light{background:#f2f0e8;color:var(--navy)}.dialog input{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;margin:6px 0 12px}
+.cart-row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.cart-row button{border:0;background:none;color:#a33;cursor:pointer}
+.empty-state{padding:22px;background:#f7f5ef;border-radius:13px;color:#64718a;text-align:center}
+@media(max-width:620px){.catalog-tools{justify-content:stretch}.catalog-tools label{flex:1;min-width:130px;display:block}.catalog-tools select{width:100%;max-width:none;margin-top:5px}.dialog{padding:22px 18px}}
+
+/* KAVICKSTOREMZ V6.2 — identidade verde-floresta, creme e dourado */
+:root{--navy:#102b22;--navy2:#1c4032;--gold:#b99a55;--gold-light:#f1eadb;--purple:#78836c;--ink:#24332c;--muted:#788078;--line:#e9e6dc;--soft:#f4f2eb;--white:#fffefa;--shadow:0 14px 38px rgba(16,43,34,.10)}
+body{background:var(--white);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.announcement{background:#102b22;color:#e9e3d3}.header{background:rgba(255,254,250,.97);border-color:var(--line)}.brand{color:#102b22}.brandmark{color:#b99a55;text-shadow:none;border:1px solid #b99a55;border-radius:50%;font-size:27px;width:42px;height:42px;display:grid;place-items:center}.searchbox{border-radius:3px;border-color:#ded9ca}.nav{border-color:var(--line)}.nav a{color:#405348}.nav a:hover,.nav a.active{color:#a17c37}
+.hero{background:#102b22}.carousel{border-radius:3px;box-shadow:var(--shadow)}.slide-copy{background:linear-gradient(110deg,#102b22,#1c4032)!important}.slide h1{color:#fff;font-family:Georgia,serif;font-weight:normal;letter-spacing:-.7px}.slide p{color:#e0e5dc}.eyebrow{background:transparent;color:#e0c98f;border:0;padding:0;letter-spacing:2px}.slide:nth-child(2) .slide-copy{background:linear-gradient(110deg,#f1eadb,#e9e1d1)!important}.slide:nth-child(2) h1,.slide:nth-child(2) p{color:#24332c}.slide:nth-child(3) .slide-copy{background:linear-gradient(110deg,#e8eee8,#dce7dc)!important}.slide:nth-child(3) h1,.slide:nth-child(3) p{color:#24332c}
+.btn{border-radius:3px}.btn.primary{background:#b99a55;color:#fff}.btn.secondary{background:transparent;color:#fff;border:1px solid #e0c98f}.slide:nth-child(2) .btn.secondary,.slide:nth-child(3) .btn.secondary{color:#102b22;border-color:#8b7548}.section h2{color:#102b22;font-family:Georgia,serif;font-weight:normal;letter-spacing:0}.section.soft{background:#f4f2eb}.kicker,.textlink{color:#9a793d}.cat{border-radius:3px;background:#fffefa}.cat strong{color:#102b22}.filter{border-radius:3px}.filter.active{background:#102b22;border-color:#102b22}.bookcard{border-radius:3px;background:#fffefa}.bookcard h3,.price{color:#102b22}.bookcover{border-radius:2px}.booktag{border-radius:0;background:#f1eadb;color:#594b2e}.ai-card{background:linear-gradient(130deg,#102b22,#1c4032);border-radius:3px}.plan{border-radius:3px}.plan.featured{border-color:#b99a55}.plan button{border-radius:3px}.payment-band{border-radius:3px;background:#f4f2eb}.method{border-radius:3px}.footer{background:#0b2119}.dialog{border-radius:4px}
+/* Acesso rápido e assinaturas visíveis */
+.plan-grid-note{font-size:12px;color:#788078;line-height:1.6;margin-top:12px}
+.payment-logo{display:inline-flex;align-items:center;gap:7px;font:700 12px Arial,sans-serif;padding:9px 12px;background:#fffefa;border:1px solid #e9e6dc;color:#24332c}
+.payment-logo .symbol{font-weight:900;font-size:16px}.payment-logo.mpesa .symbol{color:#e1262f}.payment-logo.emola .symbol{color:#e89a22}.contact-logo{font-size:16px;font-weight:800}.audio-feature{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px;background:#e8eee8;border:1px solid #dce5dc}.audio-feature h3{margin:0 0 5px;color:#102b22}.audio-feature p{margin:0;color:#66736a;font-size:13px}
+@media(max-width:620px){.brand{font-family:Georgia,serif}.head-main{grid-template-columns:1fr auto}.slide h1{font-family:Georgia,serif}.audio-feature{align-items:flex-start;flex-direction:column}.plans{grid-template-columns:1fr 1fr}}
+
+
+/* V6.3 — descoberta guiada: catálogo fechado até o visitante escolher */
+#catalogo:not(.catalog-open) .filters,
+#catalogo:not(.catalog-open) .catalog-tools,
+#catalogo:not(.catalog-open) #catalog-count,
+#catalogo:not(.catalog-open) #books{display:none!important}
+.catalog-welcome{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:22px 24px;margin:18px 0 8px;background:linear-gradient(110deg,#f1eadb,#f8f6ef);border:1px solid #e5ddc9;color:#34483d}
+.catalog-welcome h3{margin:0 0 6px;font-size:21px;font-weight:normal;color:#102b22}
+.catalog-welcome p{margin:0;color:#6d766d;font:14px/1.5 Arial,sans-serif}
+.catalog-welcome .btn{white-space:nowrap}
+#catalogo.catalog-open .catalog-welcome{display:none}
+.category-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cat{min-height:112px}
+.cat small{display:block;line-height:1.35;margin-top:5px;color:#788078}
+#catalogo .filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+#catalogo .catalog-tools{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0}
+#catalogo .catalog-tools label{flex:1;min-width:190px}
+#catalogo .books{margin-top:14px}
+@media(max-width:700px){
+ .wrap{width:min(100% - 28px,1280px)}
+ .head-main{gap:10px}
+ .brand{font-size:23px;letter-spacing:-.8px}
+ .brandmark{width:36px;height:36px;font-size:23px}
+ .head-actions{gap:8px}
+ .searchbox{grid-column:1/-1;grid-row:2;height:43px;margin:0 0 10px}
+ .head-main{height:auto;min-height:68px;padding-top:10px;grid-template-columns:1fr auto}
+ .nav-inner{height:47px;justify-content:flex-start}
+ .carousel{height:auto;min-height:440px}
+ .slide{grid-template-columns:1fr;grid-template-rows:auto 150px}
+ .slide-copy{padding:27px 24px 20px}
+ .slide h1{font-size:34px}
+ .slide p{font-size:14px}
+ .slide-image{min-height:150px}
+ .trust-row{gap:10px 16px;font-size:11px}
+ .section{padding:34px 0}
+ .section-head{align-items:flex-start;flex-direction:column}
+ .category-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .cat{padding:13px 8px;min-height:105px}
+ .catalog-welcome{align-items:flex-start;flex-direction:column;padding:18px}
+ .catalog-welcome .btn{width:100%}
+ .books{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .bookcard{padding:10px}
+ .bookcover{height:150px}
+ .bookcard h3{font-size:15px}
+ .bookcard p{font-size:12px}
+ .card-actions{gap:6px;flex-wrap:wrap}
+ .card-actions button{font-size:11px;padding:9px 10px}
+}
+
+
+/* V6.4: identidade verde-floresta, marfim e dourado */
+:root{--navy:#102b22;--navy2:#1b4939;--gold:#b99a55;--gold-light:#f2ead8;--ink:#243a31;--muted:#68736b;--line:#e7e2d7;--soft:#f7f5ef}
+body{background:#fffdf8;color:var(--ink)}
+.announcement{background:#102b22;color:#f3f0e7}
+.header{background:rgba(255,253,248,.97);border-bottom-color:#e7e2d7}
+.nav{border-top-color:#eee9df}
+.nav a{color:#294438}
+.nav a.home-nav{color:#a18140;font-weight:900}
+.hero{background:linear-gradient(180deg,#f7f5ef,#fffdf8)}
+.carousel{background:#102b22}
+.slide-copy{background:linear-gradient(110deg,#f3efe4 0%,#e9e3d4 100%)}
+.slide h1{color:#102b22}
+.slide p{color:#4c5b50}
+.btn.primary{background:#102b22}
+.slide-image:after{background:linear-gradient(90deg,#e9e3d4 0%,transparent 27%,#102b220a 100%)}
+.slide:nth-child(2) .slide-copy{background:linear-gradient(110deg,#f3efe4,#e8e1d2)}
+.slide:nth-child(3) .slide-copy{background:linear-gradient(110deg,#e9eee7,#dce7dc)}
+.section.soft{background:#f7f5ef}
+.cat{background:#fffdf8;border-color:#e7e2d7}
+.cat strong{color:#102b22}
+.cat-ai{background:linear-gradient(145deg,#f1ead9,#e7eee6);border-color:#cdbb8e}
+.ai-card{background:linear-gradient(130deg,#102b22,#1b4939)}
+.plan.featured{border-color:#b99a55}
+.filter.active{background:#102b22;border-color:#102b22}
+.bookcard{background:#fffdf8;border-color:#e7e2d7}
+.catalog-welcome{background:linear-gradient(110deg,#f2ead8,#f8f6ef);border-color:#e5ddc9}
+.catalog-welcome h3{color:#102b22}
+.floating-home{position:fixed;z-index:60;right:17px;bottom:22px;width:62px;height:62px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:#102b22;color:#f7f1df;border:2px solid #c5ad70;box-shadow:0 8px 24px #102b2238;text-decoration:none}
+.floating-home span{font-size:27px;line-height:27px}
+.floating-home small{font-size:9px;font-weight:800;letter-spacing:.2px}
+.floating-home:active{transform:scale(.96)}
+html{scroll-padding-top:145px}
+#inicio{scroll-margin-top:145px}
+@media(max-width:620px){
+ .floating-home{right:13px;bottom:18px;width:56px;height:56px}
+ .category-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cat{min-height:112px}
+ .nav-inner{gap:16px}
+ .nav a.home-nav{position:sticky;left:0;background:#fffdf8;z-index:2;padding:10px 8px;border-right:1px solid #e7e2d7}
+}
+
+.floating-home:focus-visible,.home-nav:focus-visible{outline:3px solid #b99a55;outline-offset:3px}
+</style></head>
+<body>
+<div class="announcement">✦ <b>KavickStoreMz</b> — conhecimento, educação e tecnologia para abrir novas oportunidades.</div>
+<header class="header"><div class="wrap head-main">
+<a class="brand" href="#inicio"><span class="brandmark">◧</span><span><span class="kv">KV</span> Store</span></a>
+<label class="searchbox"><span>⌕</span><input id="search" placeholder="Pesquisar livros, cursos, materiais, IA KV..." aria-label="Pesquisar no catálogo"></label>
+<div class="head-actions"><button class="iconbtn" title="Minha conta" onclick="openAccount()">♙</button><button class="iconbtn" title="Favoritos" onclick="showFavorites()">♡</button><button class="iconbtn" title="Carrinho" onclick="openCart()">🛒<span class="count" id="cart-count">0</span></button></div>
+</div><nav class="nav"><div class="wrap nav-inner">
+<a class="home-nav" href="#inicio" onclick="goHome();return false" aria-label="Página inicial">⌂ Início</a><a href="#catalogo" onclick="setFilter('8ª classe');return false">▣ 8.ª classe</a><a href="#catalogo" onclick="setFilter('9ª classe');return false">▤ 9.ª classe</a><a href="#catalogo" onclick="setFilter('10ª classe');return false">🎓 10.ª classe</a><a href="#catalogo" onclick="setFilter('11ª classe');return false">▥ 11.ª classe</a><a href="#catalogo" onclick="setFilter('12ª classe');return false">▧ 12.ª classe</a><a href="#catalogo" onclick="setFilter('Universidade');return false">🏛 Universidade</a><a href="#catalogo" onclick="setFilter('all');return false">📚 Todos os livros</a><a href="#cv">▤ Criar CV</a><a href="#cursos">▣ Cursos</a><a href="#ia">✧ Kavick AI</a>
+</div></nav></header>
+<main id="inicio">
+<section class="hero"><div class="wrap">
+<div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Destaques da KavickStoreMz">
+<article class="slide active"><div class="slide-copy"><span class="eyebrow">A TUA JORNADA COMEÇA AQUI</span><h1>Estuda melhor.<br>Vai mais longe.</h1><p>Materiais da 8.ª à 12.ª classe, universidade, cursos e apoio inteligente para aprenderes ao teu ritmo.</p><div class="slide-actions"><a class="btn primary" href="#catalogo">📚 Explorar livros</a><a class="btn secondary" href="#ia">✦ Falar com Kavick AI</a></div></div><div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1300&q=85')"></div></article>
+<article class="slide"><div class="slide-copy"><span class="eyebrow">DO ENSINO SECUNDÁRIO À UNIVERSIDADE</span><h1>O conhecimento<br>que te faz avançar.</h1><p>Encontra livros, apontamentos, exames e materiais organizados por classe, disciplina e área universitária.</p><div class="slide-actions"><a class="btn primary" href="#universidade">🏛 Explorar universidade</a><a class="btn secondary" href="#catalogo">Ver todos os livros</a></div></div><div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1300&q=85')"></div></article>
+<article class="slide"><div class="slide-copy"><span class="eyebrow">APRENDIZAGEM COM INTELIGÊNCIA ARTIFICIAL</span><h1>Conhece a tua nova parceira de estudo.</h1><p>A Kavick AI ajuda a compreender matérias, praticar exercícios, analisar documentos e preparar o teu próximo passo.</p><div class="slide-actions"><a class="btn primary" href="#ia">✧ Descobrir Kavick AI</a><a class="btn secondary" href="#planos">Ver planos</a></div></div><div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1300&q=85')"></div></article>
+<button class="slide-arrow prev" aria-label="Anúncio anterior" onclick="moveSlide(-1)">‹</button><button class="slide-arrow next" aria-label="Próximo anúncio" onclick="moveSlide(1)">›</button><div class="carousel-controls"><button class="dot active" aria-label="Anúncio 1" onclick="showSlide(0)"></button><button class="dot" aria-label="Anúncio 2" onclick="showSlide(1)"></button><button class="dot" aria-label="Anúncio 3" onclick="showSlide(2)"></button></div>
+</div><div class="trust-row"><span>✓ <b>Conteúdos organizados</b></span><span>✓ Acesso em qualquer dispositivo</span><span>✓ Português e English</span><span>✓ Pagamentos locais em preparação</span></div>
+</div></section>
+<section class="section" id="catalogo"><div class="wrap">
+<div class="section-head"><div><div class="kicker">A TUA BIBLIOTECA DIGITAL</div><h2>Encontra o livro certo para ti</h2><p>Explora por classe, universidade ou consulta todo o catálogo num só lugar.</p></div><a class="textlink" href="#catalogo" onclick="setFilter('all');return false">Ver todos os livros →</a></div>
+<div class="category-strip">
+<button class="cat" onclick="setFilter('8ª classe')"><span class="ci">📘</span><strong>8.ª classe</strong><small>Materiais escolares</small></button>
+<button class="cat" onclick="setFilter('9ª classe')"><span class="ci">📗</span><strong>9.ª classe</strong><small>Materiais escolares</small></button>
+<button class="cat" onclick="setFilter('10ª classe')"><span class="ci">📙</span><strong>10.ª classe</strong><small>Materiais escolares</small></button>
+<button class="cat" onclick="setFilter('11ª classe')"><span class="ci">📕</span><strong>11.ª classe</strong><small>Materiais escolares</small></button>
+<button class="cat" onclick="setFilter('12ª classe')"><span class="ci">📓</span><strong>12.ª classe</strong><small>Exames e preparação</small></button>
+<button class="cat" id="universidade" onclick="setFilter('Universidade')"><span class="ci">🏛️</span><strong>Universidade</strong><small>Por curso e área</small></button>
+<button class="cat" onclick="setFilter('all')"><span class="ci">📚</span><strong>Todos os livros</strong><small>Catálogo completo</small></button>
+<button class="cat cat-ai" onclick="document.getElementById('ia').scrollIntoView({behavior:'smooth',block:'start'});toast('Conhece a Kavick AI')"><span class="ci">✦</span><strong>Kavick AI</strong><small>Assistente de aprendizagem</small></button>
+</div>
+<div class="catalog-welcome" id="catalog-welcome"><div><h3>Por onde gostarias de começar?</h3><p>Escolhe uma classe, uma área universitária ou pesquisa um título. Mostraremos apenas os materiais relacionados com a tua escolha.</p></div><button class="btn primary" onclick="setFilter('all')">Ver catálogo completo →</button></div>
+<div class="filters"><button class="filter" data-filter="all" onclick="setFilter('all')">Todos</button><button class="filter" data-filter="8ª classe" onclick="setFilter('8ª classe')">8.ª</button><button class="filter" data-filter="9ª classe" onclick="setFilter('9ª classe')">9.ª</button><button class="filter" data-filter="10ª classe" onclick="setFilter('10ª classe')">10.ª</button><button class="filter" data-filter="11ª classe" onclick="setFilter('11ª classe')">11.ª</button><button class="filter" data-filter="12ª classe" onclick="setFilter('12ª classe')">12.ª</button><button class="filter" data-filter="Universidade" onclick="setFilter('Universidade')">Universidade</button></div>
+<div class="catalog-tools">
+<label>Área universitária<select id="area-filter" onchange="setArea(this.value)">
+<option value="all">Todas as áreas</option><option value="Direito">Direito</option><option value="Saúde">Saúde</option><option value="Enfermagem">Enfermagem</option><option value="Economia">Economia</option><option value="Gestão">Gestão</option><option value="Informática">Informática</option><option value="Educação">Educação</option><option value="Engenharia">Engenharia</option><option value="Ciências">Ciências</option>
+</select></label>
+<label>Ordenar por<select id="sort-books" onchange="sortCatalog(this.value)">
+<option value="default">Recomendados</option><option value="az">Nome: A–Z</option><option value="za">Nome: Z–A</option><option value="price-low">Preço: menor primeiro</option><option value="price-high">Preço: maior primeiro</option>
+</select></label></div>
+<div id="catalog-count" style="font-size:12px;color:#68736b;margin:4px 0 12px"></div><div class="books" id="books">
+<article class="bookcard" data-category="10ª classe" data-search="matematica algebra geometria 10 classe"><span class="booktag">DESTAQUE</span><div class="bookcover"><div class="bookmock cover-blue">Matemática<small>Álgebra &amp; Geometria</small></div></div><h3>Matemática — 10.ª classe</h3><p>Livro de apoio · Material escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="12ª classe" data-search="portugues exames redacao 12 classe"><span class="booktag">NOVO</span><div class="bookcover"><div class="bookmock cover-red">Português<small>Exames &amp; Redação</small></div></div><h3>Português — 12.ª classe</h3><p>Preparação para exames</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="12ª classe" data-search="fisica exercicios resolvidos 12 classe"><span class="booktag">POPULAR</span><div class="bookcover"><div class="bookmock cover-green">Física<small>Exercícios Resolvidos</small></div></div><h3>Física — 12.ª classe</h3><p>E-book PDF · Material de estudo</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="introducao economia universidade gestao"><span class="booktag">UNIVERSIDADE</span><div class="bookcover"><div class="bookmock cover-purple">Economia<small>Introdução à Gestão</small></div></div><h3>Introdução à Economia</h3><p>Universidade · Gestão e Economia</p><div class="bookmeta"><span class="rating">Novo catálogo</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="8ª classe" data-search="ciencias naturais 8 classe"><div class="bookcover"><div class="bookmock cover-green">Ciências<small>Naturais · 8.ª</small></div></div><h3>Ciências Naturais — 8.ª</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="9ª classe" data-search="fisico quimica 9 classe"><div class="bookcover"><div class="bookmock cover-blue">Físico-Química<small>9.ª classe</small></div></div><h3>Físico-Química — 9.ª</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="11ª classe" data-search="biologia 11 classe"><div class="bookcover"><div class="bookmock cover-red">Biologia<small>11.ª classe</small></div></div><h3>Biologia — 11.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="anatomia fundamentos saude universidade"><div class="bookcover"><div class="bookmock cover-gold">Anatomia<small>Fundamentos da Saúde</small></div></div><h3>Fundamentos de Anatomia</h3><p>Universidade · Saúde</p><div class="bookmeta"><span class="rating">Novo catálogo</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+
+<article class="bookcard" data-category="8ª classe" data-search="matematica 8 classe numeros operacoes"><div class="bookcover"><div class="bookmock cover-blue">Matemática<small>Números e Operações · 8.ª</small></div></div><h3>Matemática — 8.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="8ª classe" data-search="portugues 8 classe leitura gramatica"><div class="bookcover"><div class="bookmock cover-red">Português<small>Leitura e Gramática · 8.ª</small></div></div><h3>Português — 8.ª classe</h3><p>Livro de língua portuguesa</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+
+<article class="bookcard" data-category="9ª classe" data-search="matematica 9 classe algebra"><div class="bookcover"><div class="bookmock cover-purple">Matemática<small>Álgebra · 9.ª</small></div></div><h3>Matemática — 9.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="9ª classe" data-search="biologia ciencias naturais 9 classe"><div class="bookcover"><div class="bookmock cover-green">Biologia<small>Ciências Naturais · 9.ª</small></div></div><h3>Biologia — 9.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+
+<article class="bookcard" data-category="10ª classe" data-search="fisica 10 classe mecanica"><div class="bookcover"><div class="bookmock cover-gold">Física<small>Mecânica · 10.ª</small></div></div><h3>Física — 10.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="10ª classe" data-search="quimica 10 classe introducao"><div class="bookcover"><div class="bookmock cover-red">Química<small>Introdução · 10.ª</small></div></div><h3>Química — 10.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+
+<article class="bookcard" data-category="11ª classe" data-search="matematica 11 classe funcoes"><div class="bookcover"><div class="bookmock cover-blue">Matemática<small>Funções · 11.ª</small></div></div><h3>Matemática — 11.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="11ª classe" data-search="quimica 11 classe reacoes"><div class="bookcover"><div class="bookmock cover-gold">Química<small>Reações · 11.ª</small></div></div><h3>Química — 11.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+
+<article class="bookcard" data-category="12ª classe" data-search="matematica 12 classe exames preparacao"><div class="bookcover"><div class="bookmock cover-purple">Matemática<small>Preparação para Exames · 12.ª</small></div></div><h3>Matemática — 12.ª classe</h3><p>Exercícios e preparação para exames</p><div class="bookmeta"><span class="rating">Preparação</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="12ª classe" data-search="biologia 12 classe exames"><div class="bookcover"><div class="bookmock cover-green">Biologia<small>Preparação para Exames · 12.ª</small></div></div><h3>Biologia — 12.ª classe</h3><p>Exercícios e preparação para exames</p><div class="bookmeta"><span class="rating">Preparação</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+
+<article class="bookcard" data-category="Universidade" data-search="contabilidade geral universidade gestao"><div class="bookcover"><div class="bookmock cover-blue">Contabilidade<small>Fundamentos Gerais</small></div></div><h3>Contabilidade Geral</h3><p>Universidade · Gestão e Contabilidade</p><div class="bookmeta"><span class="rating">Material universitário</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="direito constitucional universidade direito"><div class="bookcover"><div class="bookmock cover-red">Direito<small>Constitucional</small></div></div><h3>Direito Constitucional</h3><p>Universidade · Direito</p><div class="bookmeta"><span class="rating">Material universitário</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="programacao informatica algoritmos universidade"><div class="bookcover"><div class="bookmock cover-green">Programação<small>Algoritmos e Lógica</small></div></div><h3>Algoritmos e Programação</h3><p>Universidade · Informática</p><div class="bookmeta"><span class="rating">Material universitário</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="estatistica aplicada universidade ciencias"><div class="bookcover"><div class="bookmock cover-purple">Estatística<small>Aplicada</small></div></div><h3>Estatística Aplicada</h3><p>Universidade · Ciências e Gestão</p><div class="bookmeta"><span class="rating">Material universitário</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="8ª classe" data-search="história — 8.ª classe história 8ª classe">
+<div class="bookcover"><div class="bookmock cover-gold">História<small>8ª classe</small></div></div>
+<h3>História — 8.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="8ª classe" data-search="geografia — 8.ª classe geografia 8ª classe">
+<div class="bookcover"><div class="bookmock cover-green">Geografia<small>8ª classe</small></div></div>
+<h3>Geografia — 8.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="8ª classe" data-search="português — 8.ª classe: gramática português 8ª classe">
+<div class="bookcover"><div class="bookmock cover-red">Português<small>8ª classe</small></div></div>
+<h3>Português — 8.ª classe: Gramática</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="8ª classe" data-search="matemática — 8.ª classe: exercícios matemática 8ª classe">
+<div class="bookcover"><div class="bookmock cover-blue">Matemática<small>8ª classe</small></div></div>
+<h3>Matemática — 8.ª classe: Exercícios</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="9ª classe" data-search="português — 9.ª classe português 9ª classe">
+<div class="bookcover"><div class="bookmock cover-red">Português<small>9ª classe</small></div></div>
+<h3>Português — 9.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="9ª classe" data-search="história — 9.ª classe história 9ª classe">
+<div class="bookcover"><div class="bookmock cover-gold">História<small>9ª classe</small></div></div>
+<h3>História — 9.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="9ª classe" data-search="geografia — 9.ª classe geografia 9ª classe">
+<div class="bookcover"><div class="bookmock cover-green">Geografia<small>9ª classe</small></div></div>
+<h3>Geografia — 9.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="9ª classe" data-search="matemática — 9.ª classe: álgebra matemática 9ª classe">
+<div class="bookcover"><div class="bookmock cover-blue">Matemática<small>9ª classe</small></div></div>
+<h3>Matemática — 9.ª classe: Álgebra</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="10ª classe" data-search="português — 10.ª classe português 10ª classe">
+<div class="bookcover"><div class="bookmock cover-red">Português<small>10ª classe</small></div></div>
+<h3>Português — 10.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="10ª classe" data-search="biologia — 10.ª classe biologia 10ª classe">
+<div class="bookcover"><div class="bookmock cover-green">Biologia<small>10ª classe</small></div></div>
+<h3>Biologia — 10.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="10ª classe" data-search="química — 10.ª classe química 10ª classe">
+<div class="bookcover"><div class="bookmock cover-gold">Química<small>10ª classe</small></div></div>
+<h3>Química — 10.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="10ª classe" data-search="geografia — 10.ª classe geografia 10ª classe">
+<div class="bookcover"><div class="bookmock cover-purple">Geografia<small>10ª classe</small></div></div>
+<h3>Geografia — 10.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="11ª classe" data-search="português — 11.ª classe português 11ª classe">
+<div class="bookcover"><div class="bookmock cover-red">Português<small>11ª classe</small></div></div>
+<h3>Português — 11.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="11ª classe" data-search="geografia — 11.ª classe geografia 11ª classe">
+<div class="bookcover"><div class="bookmock cover-gold">Geografia<small>11ª classe</small></div></div>
+<h3>Geografia — 11.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="11ª classe" data-search="matemática — 11.ª classe: funções matemática 11ª classe">
+<div class="bookcover"><div class="bookmock cover-blue">Matemática<small>11ª classe</small></div></div>
+<h3>Matemática — 11.ª classe: Funções</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="11ª classe" data-search="química — 11.ª classe química 11ª classe">
+<div class="bookcover"><div class="bookmock cover-green">Química<small>11ª classe</small></div></div>
+<h3>Química — 11.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="12ª classe" data-search="química — 12.ª classe: exames química 12ª classe">
+<div class="bookcover"><div class="bookmock cover-green">Química<small>12ª classe</small></div></div>
+<h3>Química — 12.ª classe: Exames</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="12ª classe" data-search="geografia — 12.ª classe: exames geografia 12ª classe">
+<div class="bookcover"><div class="bookmock cover-gold">Geografia<small>12ª classe</small></div></div>
+<h3>Geografia — 12.ª classe: Exames</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="12ª classe" data-search="matemática — 12.ª classe: exames matemática 12ª classe">
+<div class="bookcover"><div class="bookmock cover-blue">Matemática<small>12ª classe</small></div></div>
+<h3>Matemática — 12.ª classe: Exames</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="12ª classe" data-search="português — 12.ª classe: redação português 12ª classe">
+<div class="bookcover"><div class="bookmock cover-red">Português<small>12ª classe</small></div></div>
+<h3>Português — 12.ª classe: Redação</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="microeconomia microeconomia universidade">
+<div class="bookcover"><div class="bookmock cover-gold">Microeconomia<small>Universidade</small></div></div>
+<h3>Microeconomia</h3><p>Universidade · Economia</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="fisiologia humana fisiologia universidade">
+<div class="bookcover"><div class="bookmock cover-green">Fisiologia<small>Universidade</small></div></div>
+<h3>Fisiologia Humana</h3><p>Universidade · Saúde e Enfermagem</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="redes de computadores redes universidade">
+<div class="bookcover"><div class="bookmock cover-blue">Redes<small>Universidade</small></div></div>
+<h3>Redes de Computadores</h3><p>Universidade · Informática</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="metodologia de investigação metodologia universidade">
+<div class="bookcover"><div class="bookmock cover-purple">Metodologia<small>Universidade</small></div></div>
+<h3>Metodologia de Investigação</h3><p>Universidade · Todas as áreas</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="direito penal direito universidade">
+<div class="bookcover"><div class="bookmock cover-red">Direito<small>Universidade</small></div></div>
+<h3>Direito Penal</h3><p>Universidade · Direito</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+<article class="bookcard" data-category="Universidade" data-search="gestão financeira gestão universidade">
+<div class="bookcover"><div class="bookmock cover-gold">Gestão<small>Universidade</small></div></div>
+<h3>Gestão Financeira</h3><p>Universidade · Gestão</p><div class="bookmeta"><span class="rating">Material demonstrativo</span><span class="price">Preço a definir</span></div>
+<div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button></div></article>
+</div>
+<p class="price-note">Os livros apresentados são exemplos de organização do catálogo. Os títulos, disponibilidade e preços comerciais serão confirmados antes da publicação.</p>
+</div></section>
+<section class="section soft" id="ia"><div class="wrap feature-grid">
+<div class="ai-card"><div><div class="ai-label">✦ INTELIGÊNCIA ARTIFICIAL KAVICK</div><h2>Uma só IA.<br>Muitas possibilidades.</h2><p>A Kavick AI é o teu assistente central para estudar, esclarecer dúvidas, trabalhar com documentos, escrever, criar CV e organizar ideias.</p><div class="ai-actions"><a class="btn secondary" href="#planos">Conhecer planos IA</a></div></div><div class="chat-demo"><div class="chat-status">● Kavick AI · Assistente</div><div class="bubble">Olá! Em que posso ajudar nos teus estudos hoje?</div><div class="bubble user">Explica equações do 2.º grau com exemplos.</div><div class="bubble">Claro! Vamos resolver passo a passo...</div><small>Pré-visualização ilustrativa · IA ainda não ligada</small></div></div>
+<div class="mini-feature" id="cv"><div class="mini-icon">▤</div><div class="kicker">FERRAMENTA DE CARREIRA</div><h3>Cria um CV que te represente.</h3><p>Responde às perguntas da Kavick AI e prepara um currículo profissional e uma carta de candidatura. CV básico gratuito e funcionalidades avançadas no plano pago.</p><a class="textlink" href="#planos">Conhecer os planos →</a></div>
+</div></section>
+<section class="section" id="planos"><div class="wrap"><div class="section-head"><div><div class="kicker">PLANOS KAVICKSTOREMZ</div><h2>Escolhe como queres crescer</h2><p>Começa gratuitamente e evolui quando precisares de mais recursos.</p></div></div>
+<div class="plans">
+<article class="plan"><h3>Kavick Free</h3><p class="desc">Para conhecer e começar.</p><div class="amount">0 MT <small>/ mês</small></div><ul><li>Conteúdos gratuitos selecionados</li><li>Exercícios básicos</li><li>Acesso inicial à Kavick AI</li><li>CV básico gratuito</li></ul><button onclick="toast('O registo gratuito será ativado na fase de contas.')">Começar grátis</button></article>
+<article class="plan"><h3>Kavick Student</h3><p class="desc">Para estudantes que querem avançar.</p><div class="amount">150 MT <small>/ mês</small></div><ul><li>Mais livros e materiais</li><li>Exercícios e apoio de estudo</li><li>Acesso ampliado à Kavick AI</li><li>Ferramentas de CV</li></ul><button onclick="toast('Preço proposto. Subscrições serão ativadas após validação e integração.')">Escolher Student</button></article>
+<article class="plan featured"><span class="flag">MAIS POPULAR</span><h3>Kavick Premium</h3><p class="desc">Para aprender com mais recursos.</p><div class="amount">350 MT <small>/ mês</small></div><ul><li>Biblioteca premium</li><li>Cursos e conteúdos avançados</li><li>Maior utilização da Kavick AI</li><li>CV e cartas avançadas</li></ul><button onclick="toast('Preço proposto. Subscrições serão ativadas após validação e integração.')">Escolher Premium</button></article>
+<article class="plan"><h3>Kavick Pro</h3><p class="desc">Para uma experiência mais completa.</p><div class="amount">600 MT <small>/ mês</small></div><ul><li>Todos os benefícios Premium</li><li>Limites de IA mais elevados</li><li>Ferramentas avançadas</li><li>Recursos adicionais de carreira</li></ul><button onclick="toast('Preço proposto. Subscrições serão ativadas após validação e integração.')">Escolher Pro</button></article>
+</div><p class="price-note">Preços de referência propostos no planeamento inicial; ainda sujeitos a validação de custos, gateway e decisão final antes do lançamento. Os limites exatos de IA e os benefícios serão publicados com transparência.</p>
+</div></section>
+<section class="section soft" id="cursos"><div class="wrap"><div class="section-head"><div><div class="kicker">APRENDIZAGEM CONTÍNUA</div><h2>Cursos para desenvolver novas competências</h2><p>Conteúdos gratuitos e pagos, organizados por tema e nível.</p></div><a class="textlink" href="#contacto">Explorar cursos →</a></div><div class="feature-grid"><div class="mini-feature"><div class="mini-icon">▶</div><h3>Aprende ao teu ritmo</h3><p>Cursos com materiais de apoio, progresso de aprendizagem e recursos complementares.</p></div><div class="mini-feature"><div class="mini-icon">✧</div><h3>Aprende com apoio da IA</h3><p>Usa a Kavick AI para esclarecer dúvidas e reforçar os conhecimentos durante o estudo.</p></div></div></div></section>
+<section class="section soft" id="mp3"><div class="wrap"><div class="section-head"><div><div class="kicker">CONTEÚDOS MULTIMÉDIA</div><h2>Audiolivros e conteúdos MP3</h2><p>Aprende também enquanto caminhas, viajas ou realizas outras actividades.</p></div></div><div class="audio-feature"><div><h3>Biblioteca de áudio KavickStoreMz</h3><p>Audiolivros, aulas áudio e materiais MP3. Os ficheiros e preços serão adicionados pelo administrador.</p></div><a class="btn primary" href="#contacto">Explorar áudio →</a></div></div></section>
+
+<section class="section soft" id="estado-plataforma" style="padding:18px 0">
+  <div class="wrap">
+    <div style="border-left:4px solid #b99a55;padding:12px 16px;background:#fffdf8;color:#405348">
+      <strong style="color:#102b22">Pré-lançamento 2027</strong>
+      <p style="margin:5px 0 0;font:13px/1.55 Arial,sans-serif">
+        Esta versão é uma demonstração navegável. As compras, pagamentos M-Pesa/e-Mola,
+        contas, assinaturas, Kavick AI e downloads só serão ativados depois da integração,
+        validação dos fornecedores e testes de segurança.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contacto"><div class="wrap">
+<div class="payment-band" style="margin-bottom:16px"><div><h3>Fala diretamente connosco</h3><p>Apoio e informações sobre a KavickStoreMz.</p></div><div class="methods"><a class="method" href="https://wa.me/258834442861" target="_blank" rel="noopener"><span class="contact-logo" style="color:#25D366">◉</span> WhatsApp</a><a class="method" href="mailto:kavickstoremz@gmail.com"><span class="contact-logo" style="color:#D94B3D">✉</span> Gmail</a></div></div>
+<div class="payment-band"><div><h3>Pagamentos simples e seguros</h3><p>Pagamentos por M-Pesa e e-Mola, sujeitos à ativação e confirmação segura dos fornecedores.</p></div><div class="methods"><span class="payment-logo mpesa"><span class="symbol">●</span> M-Pesa</span><span class="payment-logo emola"><span class="symbol">◆</span> e-Mola</span></div></div></div></section>
+</main>
+
+<a class="floating-home" href="#inicio" onclick="goHome();return false" aria-label="Voltar à página inicial" title="Página inicial">
+  <span aria-hidden="true">⌂</span><small>Início</small>
+</a>
+
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><a class="brand" href="#inicio"><span class="brandmark">◧</span><span><span class="kv">KV</span> Store</span></a><p>A tua plataforma de livros, educação e tecnologia em Moçambique. Conhecimento para abrir novas oportunidades.</p></div><div><h4>Explorar</h4><a href="#catalogo">Todos os livros</a><a href="#universidade">Universidade</a><a href="#cursos">Cursos</a><a href="#mp3">MP3 e audiolivros</a><a href="#ia">Kavick AI</a></div><div><h4>Conta e suporte</h4><a href="#cv">Criar CV</a><a href="#planos">Planos</a><a href="#contacto">Centro de ajuda</a><a href="#contacto">Contacto</a></div><div><h4>Empresa</h4><a href="#contacto">Sobre a KavickStoreMz</a><a href="#contacto">Termos e condições</a><a href="#contacto">Privacidade</a><a href="https://wa.me/258834442861" target="_blank" rel="noopener">WhatsApp: 834 442 861</a><a href="mailto:kavickstoremz@gmail.com">kavickstoremz@gmail.com</a></div></div><div class="copyright">© 2026 KavickStoreMz. Todos os direitos reservados. · V7.0 · Protótipo visual: pagamentos, subscrições, contas, IA e downloads aguardam integração e testes reais.</div></div></footer>
+
+<div class="overlay" id="detail-modal" onclick="if(event.target===this)closeModal('detail-modal')"><section class="dialog"><button class="close" onclick="closeModal('detail-modal')">×</button><div id="detail-content"></div></section></div>
+<div class="overlay" id="cart-modal" onclick="if(event.target===this)closeModal('cart-modal')"><section class="dialog"><button class="close" onclick="closeModal('cart-modal')">×</button><div id="cart-content"></div></section></div>
+<div class="overlay" id="account-modal" onclick="if(event.target===this)closeModal('account-modal')"><section class="dialog"><button class="close" onclick="closeModal('account-modal')">×</button><div id="account-content"></div></section></div>
+<div class="overlay" id="favorites-modal" onclick="if(event.target===this)closeModal('favorites-modal')"><section class="dialog"><button class="close" onclick="closeModal('favorites-modal')">×</button><div id="favorites-content"></div></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+let slideIndex=0,slideTimer;const slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.dot')];
+function showSlide(i){slideIndex=(i+slides.length)%slides.length;slides.forEach((s,n)=>s.classList.toggle('active',n===slideIndex));dots.forEach((d,n)=>d.classList.toggle('active',n===slideIndex));resetTimer()}
+function moveSlide(dir){showSlide(slideIndex+dir)}
+function resetTimer(){clearInterval(slideTimer);slideTimer=setInterval(()=>{slideIndex=(slideIndex+1)%slides.length;slides.forEach((s,n)=>s.classList.toggle('active',n===slideIndex));dots.forEach((d,n)=>d.classList.toggle('active',n===slideIndex))},5500)}
+resetTimer();
+let toastTimer;function toast(t){const el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.style.display='none',3000)}
+
+let activeFilter='none',activeArea='all',showOnlyFavorites=false,cart=[],favorites=[];
+
+function goHome(){
+  // Fecha qualquer modal aberto e regressa ao topo da página inicial.
+  document.querySelectorAll('.overlay.open').forEach(m=>m.classList.remove('open'));
+  document.body.style.overflow='';
+  document.getElementById('catalogo')?.classList.remove('catalog-open');
+  activeFilter='none'; activeArea='all'; showOnlyFavorites=false;
+  const search=document.getElementById('search'); if(search) search.value='';
+  const area=document.getElementById('area-filter'); if(area) area.value='all';
+  updateCatalog();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+const bookGrid=document.getElementById('books');
+function allBooks(){return [...document.querySelectorAll('.bookcard')]}
+function bookName(c){return c.querySelector('h3')?.textContent.trim()||'Livro'}
+function bookPrice(c){let m=(c.querySelector('.price')?.textContent||'').match(/[\d.,]+/);return m?Number(m[0].replace(',','.')):null}
+function setArea(v){activeArea=v;updateCatalog()}
+function sortCatalog(mode){
+ let cards=allBooks();
+ cards.sort((a,b)=>{if(mode==='az')return bookName(a).localeCompare(bookName(b),'pt');if(mode==='za')return bookName(b).localeCompare(bookName(a),'pt');let pa=bookPrice(a),pb=bookPrice(b);if(mode==='price-low')return (pa??Infinity)-(pb??Infinity);if(mode==='price-high')return (pb??-Infinity)-(pa??-Infinity);return 0});
+ cards.forEach(c=>bookGrid.appendChild(c));updateCatalog();
+}
+function updateCatalog(){
+ const q=document.getElementById('search').value.toLocaleLowerCase('pt');let shown=0;
+ const opened=document.getElementById('catalogo').classList.contains('catalog-open');
+ allBooks().forEach(c=>{const t=(c.dataset.search+' '+c.textContent).toLocaleLowerCase('pt');const ok=opened&&t.includes(q)&&(activeFilter==='all'||c.dataset.category===activeFilter)&&(activeArea==='all'||(c.dataset.category==='Universidade'&&t.includes(activeArea.toLocaleLowerCase('pt'))))&&(!showOnlyFavorites||favorites.includes(bookName(c)));c.style.display=ok?'flex':'none';if(ok)shown++});
+ if(opened) document.getElementById('catalog-count').textContent=shown+' resultados — '+(activeFilter==='all'?'Todos os livros':activeFilter)+(activeArea!=='all'?' · '+activeArea:'')+(showOnlyFavorites?' · Favoritos':'')+(q?' · pesquisa: '+q:'');
+}
+function setFilter(f){activeFilter=f;showOnlyFavorites=false;document.getElementById('catalogo').classList.add('catalog-open');document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===f));document.querySelectorAll('.cat').forEach(b=>{let l=b.querySelector('strong')?.textContent||'';let target=f==='all'?'Todos os livros':f.replace('ª classe','.ª classe');b.classList.toggle('active',l===target)});updateCatalog();document.getElementById('catalogo').scrollIntoView({behavior:'smooth',block:'start'})}
+function openModal(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden'}
+function closeModal(id){document.getElementById(id).classList.remove('open');document.body.style.overflow=''}
+function safeText(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function showDetails(c){
+ const title=bookName(c),desc=c.querySelector('p')?.textContent||'Material de estudo',category=c.dataset.category||'Biblioteca',cover=c.querySelector('.bookmock')?.outerHTML||'';
+ document.getElementById('detail-content').innerHTML='<div class="bookcover" style="height:175px"><div>'+cover+'</div></div><div class="kicker">'+safeText(category)+'</div><h2>'+safeText(title)+'</h2><p>'+safeText(desc)+'. Este item faz parte do catálogo demonstrativo da KavickStoreMz. A disponibilidade, edição, formato e preço serão confirmados antes da publicação comercial.</p><p><b>Preço:</b> A definir<br><b>Entrega:</b> Digital, após confirmação do pagamento, quando o produto estiver publicado.</p><div class="dialog-actions"><button onclick="addToCartTitle('+JSON.stringify(title)+');closeModal(\'detail-modal\')">Adicionar ao carrinho</button><button class="light" onclick="favoriteTitle('+JSON.stringify(title)+')">♡ Guardar</button></div>';
+ openModal('detail-modal');
+}
+function addToCartTitle(t){if(!cart.includes(t))cart.push(t);document.getElementById('cart-count').textContent=cart.length;toast('Adicionado ao carrinho: '+t)}
+function removeCart(t){cart=cart.filter(x=>x!==t);document.getElementById('cart-count').textContent=cart.length;openCart()}
+function openCart(){let el=document.getElementById('cart-content');if(!cart.length)el.innerHTML='<h2>O teu carrinho</h2><div class="empty-state">Ainda não adicionaste produtos.<br>Explora o catálogo e escolhe os teus materiais.</div>';else el.innerHTML='<h2>O teu carrinho</h2>'+cart.map(t=>'<div class="cart-row"><span>'+safeText(t)+'<br><small>Preço a confirmar</small></span><button onclick="removeCart('+JSON.stringify(t)+')">Remover</button></div>').join('')+'<p>Os preços e a disponibilidade serão confirmados antes do pagamento.</p><div class="dialog-actions"><button onclick="toast(\'O checkout será ativado após integração segura do M-Pesa/e-Mola.\')">Continuar para pagamento</button></div>';openModal('cart-modal')}
+function favoriteTitle(t){if(favorites.includes(t)){favorites=favorites.filter(x=>x!==t);toast('Removido dos favoritos')}else{favorites.push(t);toast('Guardado nos favoritos')}updateCatalog();closeModal('detail-modal')}
+function showFavorites(){showOnlyFavorites=true;activeFilter='all';activeArea='all';document.getElementById('catalogo').classList.add('catalog-open');document.getElementById('area-filter').value='all';updateCatalog();document.getElementById('catalogo').scrollIntoView({behavior:'smooth',block:'start'});toast(favorites.length+' favorito(s) guardado(s)')}
+function openAccount(){document.getElementById('account-content').innerHTML='<h2>A tua conta KavickStoreMz</h2><p>Esta é uma prévia da área de cliente. O registo e a autenticação segura serão ligados ao backend numa próxima fase.</p><label>Nome completo<input placeholder="O teu nome"></label><label>Email<input type="email" placeholder="nome@email.com"></label><div class="dialog-actions"><button onclick="toast(\'O registo será ativado com o backend.\')">Continuar</button></div>';openModal('account-modal')}
+bookGrid.addEventListener('click',e=>{const b=e.target.closest('button[data-action]');if(!b)return;const c=b.closest('.bookcard');if(b.dataset.action==='details')showDetails(c);if(b.dataset.action==='favorite')favoriteTitle(bookName(c))});
+document.getElementById('search').addEventListener('input',()=>{showOnlyFavorites=false;const q=document.getElementById('search').value.trim();if(q){activeFilter='all';document.getElementById('catalogo').classList.add('catalog-open');document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));}updateCatalog();if(q)document.getElementById('catalogo').scrollIntoView({behavior:'smooth',block:'start'})});updateCatalog();
+</script></body></html>
