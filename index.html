@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102b22">
-<title>KavickStoreMz V7.2 — Interface corrigida</title>
+<title>KavickStoreMz V8.0 — Educação, tecnologia e oportunidades</title>
 <style>
 :root{--navy:#102b22;--navy2:#1b4939;--gold:#b99a55;--gold-light:#f2ead8;--purple:#7467df;--ink:#243a31;--muted:#68736b;--line:#e7e2d7;--soft:#f7f5ef;--white:#fff;--shadow:0 16px 45px rgba(10,29,58,.10)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}.wrap{width:min(1280px,calc(100% - 44px));margin:auto}
@@ -11,773 +11,3612 @@
 .header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}.head-main{height:82px;display:grid;grid-template-columns:250px minmax(220px,570px) 1fr;align-items:center;gap:30px}.brand{display:flex;align-items:center;gap:10px;font-size:31px;letter-spacing:-1.5px;font-weight:550;color:var(--navy)}.brand .kv{color:var(--gold)}.brandmark{width:40px;height:43px;display:grid;place-items:center;font-size:35px;color:var(--gold);text-shadow:2px 2px 0 var(--navy)}.searchbox{height:48px;border:1px solid #cfd5df;border-radius:15px;display:flex;align-items:center;gap:11px;padding:0 15px;box-shadow:0 4px 12px #102b220a}.searchbox span{font-size:22px;color:#7a8494}.searchbox input{border:0;outline:0;width:100%;font-size:14px;color:var(--ink)}.head-actions{display:flex;justify-content:flex-end;gap:17px}.iconbtn{position:relative;border:0;background:none;color:var(--navy);font-size:24px;cursor:pointer;padding:5px}.count{position:absolute;top:-2px;right:-4px;background:var(--gold);color:#fff;border-radius:20px;font-size:10px;min-width:17px;height:17px;display:grid;place-items:center}.nav{border-top:1px solid #f0f2f5}.nav-inner{height:55px;display:flex;align-items:center;justify-content:space-between;gap:14px;overflow-x:auto;scrollbar-width:none}.nav-inner::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;font-size:13px;font-weight:750;color:#1c2d4c;display:flex;align-items:center;gap:7px;padding:8px 4px}.nav a:hover,.nav a.active{color:var(--gold)}.nav .ni{font-size:18px}
 .hero{padding:22px 0 6px;background:linear-gradient(180deg,#f8fafc,#fff)}.carousel{height:360px;position:relative;overflow:hidden;border-radius:25px;background:var(--navy);box-shadow:var(--shadow)}.slide{position:absolute;inset:0;display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch;opacity:0;visibility:hidden;transition:opacity .7s ease;pointer-events:none}.slide.active{opacity:1;visibility:visible;pointer-events:auto}.slide-copy{padding:45px 5.5%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:linear-gradient(110deg,#f2efe5 0%,#e8e4d8 100%);position:relative;z-index:1}.eyebrow{font-size:11px;font-weight:850;letter-spacing:1.3px;text-transform:uppercase;color:#8b6a30;background:#fff9;border:1px solid #dfd0ad;padding:7px 11px;border-radius:30px}.slide h1{font-size:clamp(32px,4vw,51px);line-height:1.04;letter-spacing:-1.8px;color:#102b22;margin:17px 0 12px;max-width:600px}.slide p{font-size:16px;line-height:1.55;color:#4c5b50;max-width:580px;margin:0}.slide-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}.btn{border:0;border-radius:12px;padding:12px 19px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn.primary{background:var(--navy);color:white}.btn.secondary{background:#fff;color:#9a783e;border:1px solid var(--gold)}.btn:hover{transform:translateY(-1px);filter:brightness(1.04)}.slide-image{background-size:cover;background-position:center;position:relative}.slide-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e8e4d8 0%,transparent 27%,#102b220a 100%)}.slide:nth-child(2) .slide-copy{background:linear-gradient(110deg,#f3eee3,#e9e1d1)}.slide:nth-child(2) .eyebrow{color:#735b2c}.slide:nth-child(3) .slide-copy{background:linear-gradient(110deg,#e9e8fa,#e2e9f7)}.carousel-controls{position:absolute;bottom:16px;left:5.5%;z-index:5;display:flex;align-items:center;gap:8px}.dot{width:8px;height:8px;border:0;border-radius:10px;background:#aab5c4;padding:0;cursor:pointer}.dot.active{width:25px;background:var(--gold)}.slide-arrow{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:39px;height:39px;border:1px solid #ffffffa8;border-radius:50%;background:#ffffffd9;color:var(--navy);font-size:20px;cursor:pointer}.slide-arrow.prev{left:12px}.slide-arrow.next{right:12px}
 .trust-row{display:flex;gap:24px;align-items:center;flex-wrap:wrap;padding:16px 2px 4px;color:#657188;font-size:12px}.trust-row span{display:flex;align-items:center;gap:7px}.trust-row b{color:var(--navy)}
-.section{padding:47px 0}.section.soft{background:var(--soft)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}.kicker{font-size:11px;font-weight:850;letter-spacing:1.4px;text-transform:uppercase;color:#9a793d}.section h2{font-size:clamp(26px,3vw,35px);letter-spacing:-1.1px;color:var(--navy);margin:6px 0}.section-head p{color:var(--muted);margin:0;font-size:14px}.textlink{font-weight:800;color:#96753a;font-size:13px;white-space:nowrap}.category-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:11px;margin:20px 0 24px}.cat{border:1px solid var(--line);border-radius:15px;background:#fff;padding:15px 9px;text-align:center;cursor:pointer;transition:.2s}.cat:hover,.cat.active{border-color:var(--gold);box-shadow:0 7px 20px #102b220d;transform:translateY(-2px)}.cat .ci{font-size:24px;display:block;margin-bottom:7px}.cat strong{display:block;color:var(--navy);font-size:12px}.cat small{font-size:10px;color:var(--muted)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.filter{border:1px solid var(--line);background:#fff;color:#526079;border-radius:25px;padding:8px 14px;font-size:12px;font-weight:750;cursor:pointer}.filter.active{background:var(--navy);border-color:var(--navy);color:#fff}.books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;align-items:stretch}.bookcard{border:1px solid var(--line);border-radius:17px;background:#fff;padding:14px;min-width:0;min-height:100%;display:flex;flex-direction:column;transition:.2s;position:relative}.bookcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.bookcover{height:150px;border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;overflow:hidden;background:linear-gradient(135deg,#e9eff8,#f7f8fb)}.bookmock{width:92px;height:125px;padding:13px 9px;color:white;box-shadow:7px 7px 0 #0002,10px 12px 20px #0002;display:flex;flex-direction:column;justify-content:center;font-family:Georgia,serif;font-size:14px;line-height:1.15;border-left:6px solid #ffffff38}.bookmock small{font:10px Arial;margin-top:9px}.cover-blue{background:linear-gradient(140deg,#244d80,#081a38)}.cover-red{background:linear-gradient(140deg,#b34b47,#652321)}.cover-green{background:linear-gradient(140deg,#28725a,#0b392c)}.cover-purple{background:linear-gradient(140deg,#6554a5,#30234f)}.cover-gold{background:linear-gradient(140deg,#c7a45c,#705022)}.booktag{position:absolute;top:22px;left:19px;background:#e5c875;color:#1c2a43;font-size:9px;font-weight:900;border-radius:20px;padding:5px 8px}.bookcard h3{font-size:14px;color:var(--navy);margin:0 0 4px}.bookcard p{font-size:11px;color:var(--muted);margin:0 0 7px}.bookmeta{display:flex;align-items:center;justify-content:space-between;gap:5px}.rating{font-size:11px;color:#b68c35}.price{font-weight:850;color:var(--navy);font-size:15px}.card-actions{display:flex;gap:7px;margin-top:auto;padding-top:10px}.card-actions button{flex:1;border:1px solid var(--navy);border-radius:9px;background:white;color:var(--navy);padding:8px 5px;font-size:11px;font-weight:800;cursor:pointer}.card-actions button:first-child{background:var(--navy);color:#fff}
+.section{padding:47px 0}.section.soft{background:var(--soft)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}.kicker{font-size:11px;font-weight:850;letter-spacing:1.4px;text-transform:uppercase;color:#9a793d}.section h2{font-size:clamp(26px,3vw,35px);letter-spacing:-1.1px;color:var(--navy);margin:6px 0}.section-head p{color:var(--muted);margin:0;font-size:14px}.textlink{font-weight:800;color:#96753a;font-size:13px;white-space:nowrap}.category-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:11px;margin:20px 0 24px}.cat{border:1px solid var(--line);border-radius:15px;background:#fff;padding:15px 9px;text-align:center;cursor:pointer;transition:.2s}.cat:hover,.cat.active{border-color:var(--gold);box-shadow:0 7px 20px #102b220d;transform:translateY(-2px)}.cat .ci{font-size:24px;display:block;margin-bottom:7px}.cat strong{display:block;color:var(--navy);font-size:12px}.cat small{font-size:10px;color:var(--muted)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.filter{border:1px solid var(--line);background:#fff;color:#526079;border-radius:25px;padding:8px 14px;font-size:12px;font-weight:750;cursor:pointer}.filter.active{background:var(--navy);border-color:var(--navy);color:#fff}.books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;align-items:stretch}.bookcard{border:1px solid var(--line);border-radius:17px;background:#fff;padding:14px;min-width:0;min-height:100%;display:flex;flex-direction:column;transition:.2s;position:relative}.bookcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.bookcover{height:150px;border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;overflow:hidden;background:linear-gradient(135deg,#e9eff8,#f7f8fb)}.bookmock{width:92px;height:125px;padding:13px 9px;color:white;box-shadow:7px 7px 0 #0002,10px 12px 20px #0002;display:flex;flex-direction:column;justify-content:center;font-family:Georgia,serif;font-size:14px;line-height:1.15;border-left:6px solid #ffffff38}.bookmock small{font:10px Arial;margin-top:9px}.cover-blue{background:linear-gradient(140deg,#244d80,#081a38)}.cover-red{background:linear-gradient(140deg,#b34b47,#652321)}.cover-green{background:linear-gradient(140deg,#28725a,#0b392c)}.cover-purple{background:linear-gradient(140deg,#6554a5,#30234f)}.cover-gold{background:linear-gradient(140deg,#c7a45c,#705022)}.booktag{position:absolute;top:22px;left:19px;background:#e5c875;color:#1c2a43;font-size:9px;font-weight:900;border-radius:20px;padding:5px 8px}.bookcard h3{font-size:14px;color:var(--navy);margin:0 0 4px}.bookcard p{font-size:11px;color:var(--muted);margin:0 0 7px}.bookmeta{display:flex;align-items:center;justify-content:space-between;gap:5px}.rating{font-size:11px;color:#b68c35}.price{font-weight:850;color:var(--navy);font-size:15px}.card-actions{display:flex;gap:7px;margin-top:auto;padding-top:10px}.card-actions button{flex:1;border:1px solid var(--navy);border-radius:9px;background:white;color:var(--navy);padding:8px 5px;font-size:11px;font-weight:800;cursor:pointer}.card-actions button:first-child{background:var(--navy);color:#fff}
 .feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.ai-card{border-radius:22px;background:linear-gradient(130deg,#102b22,#1b4939);color:white;padding:28px;display:grid;grid-template-columns:1fr .9fr;gap:20px;align-items:center;overflow:hidden}.ai-card h2{color:#fff;font-size:29px;line-height:1.12;margin:10px 0}.ai-card p{color:#d9e3d9;font-size:13px;line-height:1.6}.ai-label{color:#e5c77f;font-size:11px;font-weight:850;letter-spacing:1px}.chat-demo{background:white;color:var(--ink);border-radius:15px;padding:14px;box-shadow:0 12px 28px #0003;font-size:11px}.chat-status{color:#24805e;font-weight:800;margin-bottom:10px}.bubble{background:#f2f0e8;padding:9px;border-radius:10px;margin:7px 0;line-height:1.4}.bubble.user{background:#e8eee8;margin-left:20px}.ai-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.mini-feature{border:1px solid var(--line);border-radius:20px;background:white;padding:24px;display:flex;flex-direction:column;justify-content:center}.mini-feature h3{margin:8px 0;color:var(--navy);font-size:22px}.mini-feature p{color:var(--muted);font-size:13px;line-height:1.6}.mini-icon{width:42px;height:42px;background:var(--gold-light);color:#96753a;border-radius:13px;display:grid;place-items:center;font-size:22px}
 .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.plan{border:1px solid var(--line);border-radius:18px;padding:21px;background:#fff;position:relative}.plan.featured{border:2px solid var(--gold);box-shadow:var(--shadow)}.plan .flag{position:absolute;right:13px;top:13px;background:var(--gold-light);color:#86652c;padding:4px 8px;border-radius:20px;font-size:9px;font-weight:900}.plan h3{font-size:17px;color:var(--navy);margin:0}.plan .desc{font-size:11px;color:var(--muted);min-height:32px}.plan .amount{font-size:29px;font-weight:900;color:var(--navy);margin:15px 0 2px}.plan .amount small{font-size:11px;color:var(--muted);font-weight:600}.plan ul{padding-left:17px;color:#526079;font-size:11px;line-height:1.9;min-height:105px}.plan button{width:100%;padding:10px;border-radius:10px;border:1px solid var(--navy);background:#fff;color:var(--navy);font-size:12px;font-weight:800;cursor:pointer}.plan.featured button,.plan:last-child button{background:var(--navy);color:#fff}.price-note{font-size:11px;color:var(--muted);margin-top:13px}
 .payment-band{background:#f1f5fa;border:1px solid #e5ebf3;border-radius:18px;padding:19px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.payment-band h3{margin:0;color:var(--navy);font-size:16px}.payment-band p{margin:3px 0 0;color:var(--muted);font-size:11px}.methods{display:flex;gap:9px;flex-wrap:wrap}.method{background:white;border:1px solid #e4e8ef;border-radius:10px;padding:9px 14px;font-size:12px;font-weight:850;color:var(--navy)}
 .footer{background:#08172f;color:#fff;padding:36px 0 18px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}.footer .brand{color:white;font-size:23px}.footer p,.footer a{font-size:11px;color:#c0cadd;line-height:1.8;overflow-wrap:anywhere}.footer h4{font-size:13px;margin:0 0 10px}.footer a{display:block}.copyright{border-top:1px solid #ffffff24;margin-top:25px;padding-top:14px;text-align:center;color:#9eabc0;font-size:10px}
 .toast{position:fixed;z-index:60;bottom:18px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);font-size:13px;display:none;max-width:calc(100% - 30px);text-align:center}
 @media(max-width:950px){.head-main{grid-template-columns:210px 1fr auto;gap:14px}.brand{font-size:27px}.category-strip{grid-template-columns:repeat(4,1fr)}.books{grid-template-columns:repeat(3,1fr)}.plans{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){.wrap{width:calc(100% - 28px)}.announcement{font-size:10px}.head-main{height:auto;min-height:65px;grid-template-columns:1fr auto;gap:8px;padding:9px 0}.brand{font-size:25px}.brandmark{font-size:29px;width:32px}.head-actions{gap:9px}.iconbtn{font-size:21px}.searchbox{grid-column:1/-1;grid-row:2;height:42px}.searchbox input{font-size:12px}.nav-inner{height:50px;justify-content:flex-start;gap:18px}.nav a{font-size:12px}.hero{padding-top:12px}.carousel{height:515px;border-radius:19px}.slide{grid-template-columns:1fr;grid-template-rows:1fr 190px}.slide-copy{padding:27px 22px 18px;justify-content:flex-start}.slide h1{font-size:34px;letter-spacing:-1.3px;margin:13px 0 9px}.slide p{font-size:14px}.slide-actions{margin-top:16px;gap:8px}.btn{padding:11px 13px;font-size:12px}.slide-image{margin:0 12px 12px;border-radius:14px}.slide-image:after{background:linear-gradient(180deg,#e8e4e800,transparent)}.carousel-controls{bottom:12px;left:22px}.slide-arrow{top:42%;width:32px;height:32px}.trust-row{gap:11px;font-size:10px;padding:12px 2px}.section{padding:34px 0}.section-head{align-items:flex-start;flex-direction:column;gap:5px}.section h2{font-size:27px}.category-strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.cat{padding:11px 4px;border-radius:12px}.cat .ci{font-size:20px}.cat strong{font-size:10px}.cat small{font-size:9px}.filters{gap:6px}.filter{padding:7px 10px;font-size:10px}.books{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}.bookcard{width:100%;min-width:0}.bookcard{padding:9px;border-radius:13px}.bookcover{height:125px;flex:0 0 125px}.bookmock{height:105px;width:75px;font-size:12px}.bookcard h3{font-size:12px}.bookcard p{font-size:10px}.price{font-size:13px}.rating{font-size:9px}.card-actions button{font-size:10px;padding:7px 3px}.feature-grid{grid-template-columns:1fr}.ai-card{grid-template-columns:1fr;padding:22px;gap:15px}.ai-card h2{font-size:26px}.chat-demo{max-width:100%}.plans{grid-template-columns:1fr 1fr;gap:8px.plan{padding:15px 12px}.plan h3{font-size:14px}.plan .amount{font-size:24px}.plan ul{font-size:10px;min-height:115px;padding-left:14px}.plan .desc{min-height:42px}.plan button{font-size:10px;padding:9px 4px}.payment-band{padding:16px}.methods{gap:6px}.method{padding:8px 10px;font-size:10px}.footer-grid{grid-template-columns:1fr 1fr;gap:20px}.footer .brand{font-size:20px}}
+@media(max-width:620px){.wrap{width:calc(100% - 28px)}.announcement{font-size:10px}.head-main{height:auto;min-height:65px;grid-template-columns:1fr auto;gap:8px;padding:9px 0}.brand{font-size:25px}.brandmark{font-size:29px;width:32px}.head-actions{gap:9px}.iconbtn{font-size:21px}.searchbox{grid-column:1/-1;grid-row:2;height:42px}.searchbox input{font-size:12px}.nav-inner{height:50px;justify-content:flex-start;gap:18px}.nav a{font-size:12px}.hero{padding-top:12px}.carousel{height:515px;border-radius:19px}.slide{grid-template-columns:1fr;grid-template-rows:1fr 190px}.slide-copy{padding:27px 22px 18px;justify-content:flex-start}.slide h1{font-size:34px;letter-spacing:-1.3px;margin:13px 0 9px}.slide p{font-size:14px}.slide-actions{margin-top:16px;gap:8px}.btn{padding:11px 13px;font-size:12px}.slide-image{margin:0 12px 12px;border-radius:14px}.slide-image:after{background:linear-gradient(180deg,#e8e4d800,transparent)}.carousel-controls{bottom:12px;left:22px}.slide-arrow{top:42%;width:32px;height:32px}.trust-row{gap:11px;font-size:10px;padding:12px 2px}.section{padding:34px 0}.section-head{align-items:flex-start;flex-direction:column;gap:5px}.section h2{font-size:27px}.category-strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.cat{padding:11px 4px;border-radius:12px}.cat .ci{font-size:20px}.cat strong{font-size:10px}.cat small{font-size:9px}.filters{gap:6px}.filter{padding:7px 10px;font-size:10px}.books{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}.bookcard{width:100%;min-width:0}.bookcard{padding:9px;border-radius:13px}.bookcover{height:125px;flex:0 0 125px}.bookmock{height:105px;width:75px;font-size:12px}.bookcard h3{font-size:12px}.bookcard p{font-size:10px}.price{font-size:13px}.rating{font-size:9px}.card-actions button{font-size:10px;padding:7px 3px}.feature-grid{grid-template-columns:1fr}.ai-card{grid-template-columns:1fr;padding:22px;gap:15px}.ai-card h2{font-size:26px}.chat-demo{max-width:100%}.plans{grid-template-columns:1fr 1fr;gap:8px}.plan{padding:15px 12px}.plan h3{font-size:14px}.plan .amount{font-size:24px}.plan ul{font-size:10px;min-height:115px;padding-left:14px}.plan .desc{min-height:42px}.plan button{font-size:10px;padding:9px 4px}.payment-band{padding:16px}.methods{gap:6px}.method{padding:8px 10px;font-size:10px}.footer-grid{grid-template-columns:1fr 1fr;gap:20px}.footer .brand{font-size:20px}}
 @media(max-width:370px){.slide h1{font-size:29px}.slide-actions{flex-direction:column;align-items:stretch}.plans{grid-template-columns:1fr}.plan ul{min-height:0}.category-strip{grid-template-columns:repeat(3,1fr)}}
 
-.catalog-tools{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap;margin:10px 0 12px}
-.catalog-tools label{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:750;color:#536079}
-.catalog-tools select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 11px;color:var(--navy);font:inherit;max-width:190px}
-.overlay{display:none;position:fixed;inset:0;background:#06142bd1;z-index:100;align-items:center;justify-content:center;padding:16px}
-.overlay.open{display:flex}.dialog{position:relative;background:#fff;color:var(--ink);border-radius:20px;padding:25px;width:min(540px,100%);max-height:88vh;overflow:auto;box-shadow:0 25px 80px #0004}
-.dialog h2{color:var(--navy);margin:0 35px 10px 0;font-size:24px}.dialog p{color:#68736b;line-height:1.6;font-size:14px}
-.dialog .close{position:absolute;right:14px;top:12px;border:0;background:#f1f4f8;border-radius:50%;width:34px;height:34px;font-size:23px;cursor:pointer;color:var(--navy)}
-.dialog .dialog-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.dialog .dialog-actions button{border:0;background:var(--navy);color:white;border-radius:10px;padding:11px 15px;font-weight:800;cursor:pointer}
-.dialog .dialog-actions button.light{background:#f2f0e8;color:var(--navy)}.dialog input{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;margin:6px 0 12px}
-.cart-row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.cart-row button{border:0;background:none;color:#a33;cursor:pointer}
-.empty-state{padding:22px;background:#f7f5ef;border-radius:13px;color:#64718a;text-align:center}
-@media(max-width:620px){.catalog-tools{justify-content:stretch}.catalog-tools label{flex:1;min-width:130px;display:block}.catalog-tools select{width:100%;max-width:none;margin-top:5px}.dialog{padding:22px 18px}}
-
-/* KAVICKSTOREMZ V6.2 — identidade verde-floresta, creme e dourado */
+/* KAVICKSTOREMZ V8.0 — identidade verde-floresta, creme e dourado */
 :root{--navy:#102b22;--navy2:#1c4032;--gold:#b99a55;--gold-light:#f1eadb;--purple:#78836c;--ink:#24332c;--muted:#788078;--line:#e9e6dc;--soft:#f4f2eb;--white:#fffefa;--shadow:0 14px 38px rgba(16,43,34,.10)}
 body{background:var(--white);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
 .announcement{background:#102b22;color:#e9e3d3}.header{background:rgba(255,254,250,.97);border-color:var(--line)}.brand{color:#102b22}.brandmark{color:#b99a55;text-shadow:none;border:1px solid #b99a55;border-radius:50%;font-size:27px;width:42px;height:42px;display:grid;place-items:center}.searchbox{border-radius:3px;border-color:#ded9ca}.nav{border-color:var(--line)}.nav a{color:#405348}.nav a:hover,.nav a.active{color:#a17c37}
 .hero{background:#102b22}.carousel{border-radius:3px;box-shadow:var(--shadow)}.slide-copy{background:linear-gradient(110deg,#102b22,#1c4032)!important}.slide h1{color:#fff;font-family:Georgia,serif;font-weight:normal;letter-spacing:-.7px}.slide p{color:#e0e5dc}.eyebrow{background:transparent;color:#e0c98f;border:0;padding:0;letter-spacing:2px}.slide:nth-child(2) .slide-copy{background:linear-gradient(110deg,#f1eadb,#e9e1d1)!important}.slide:nth-child(2) h1,.slide:nth-child(2) p{color:#24332c}.slide:nth-child(3) .slide-copy{background:linear-gradient(110deg,#e8eee8,#dce7dc)!important}.slide:nth-child(3) h1,.slide:nth-child(3) p{color:#24332c}
 .btn{border-radius:3px}.btn.primary{background:#b99a55;color:#fff}.btn.secondary{background:transparent;color:#fff;border:1px solid #e0c98f}.slide:nth-child(2) .btn.secondary,.slide:nth-child(3) .btn.secondary{color:#102b22;border-color:#8b7548}.section h2{color:#102b22;font-family:Georgia,serif;font-weight:normal;letter-spacing:0}.section.soft{background:#f4f2eb}.kicker,.textlink{color:#9a793d}.cat{border-radius:3px;background:#fffefa}.cat strong{color:#102b22}.filter{border-radius:3px}.filter.active{background:#102b22;border-color:#102b22}.bookcard{border-radius:3px;background:#fffefa}.bookcard h3,.price{color:#102b22}.bookcover{border-radius:2px}.booktag{border-radius:0;background:#f1eadb;color:#594b2e}.ai-card{background:linear-gradient(130deg,#102b22,#1c4032);border-radius:3px}.plan{border-radius:3px}.plan.featured{border-color:#b99a55}.plan button{border-radius:3px}.payment-band{border-radius:3px;background:#f4f2eb}.method{border-radius:3px}.footer{background:#0b2119}.dialog{border-radius:4px}
-
 /* Acesso rápido e assinaturas visíveis */
 .plan-grid-note{font-size:12px;color:#788078;line-height:1.6;margin-top:12px}
 .payment-logo{display:inline-flex;align-items:center;gap:7px;font:700 12px Arial,sans-serif;padding:9px 12px;background:#fffefa;border:1px solid #e9e6dc;color:#24332c}
 .payment-logo .symbol{font-weight:900;font-size:16px}.payment-logo.mpesa .symbol{color:#e1262f}.payment-logo.emola .symbol{color:#e89a22}.contact-logo{font-size:16px;font-weight:800}.audio-feature{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px;background:#e8eee8;border:1px solid #dce5dc}.audio-feature h3{margin:0 0 5px;color:#102b22}.audio-feature p{margin:0;color:#66736a;font-size:13px}
-@media(max-width:620px){.brand{font-family:Georgia,serif}.head-main{grid-template-columns:1fr auto}.slide h1{font-family:Georgia,serif}.audio-feature{align-items:flex-start;flex-direction:column}.plans{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.brand{font-family:Georgia,serif}}
 
-/* V6.3 — descoberta guiada: catálogo fechado até o visitante escolher */
-#catalogo:not(.catalog-open) .filters,
-#catalogo:not(.catalog-open) .catalog-tools,
-#catalogo:not(.catalog-open) #catalog-count,
-#catalogo:not(.catalog-open) #books{display:none!important}
-.catalog-welcome{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:22px 24px;margin:18px 0 8px;background:linear-gradient(110deg,#f1eadb,#f8f6ef);border:1px solid #e5ddc9;color:#34483d}
-.catalog-welcome h3{margin:0 0 6px;font-size:21px;font-weight:normal;color:#102b22}
-.catalog-welcome p{margin:0;color:#6d766d;font:14px/1.5 Arial,sans-serif}
-.catalog-welcome .btn{white-space:nowrap}
-#catalogo.catalog-open .catalog-welcome{display:none}
-.category-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
-.cat{min-height:112px}
-.cat small{display:block;line-height:1.35;margin-top:5px;color:#788078}
-#catalogo .filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
-#catalogo .catalog-tools{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0}
-#catalogo .catalog-tools label{flex:1;min-width:190px}
-#catalogo .books{margin-top:14px}
-@media(max-width:700px){
- .wrap{width:min(100% - 28px,1280px)}
- .head-main{gap:10px}
- .brand{font-size:23px;letter-spacing:-.8px}
- .brandmark{width:36px;height:36px;font-size:23px}
- .head-actions{gap:8px}
- .searchbox{grid-column:1/-1;grid-row:2;height:43px;margin:0 0 10px}
- .head-main{height:auto;min-height:68px;padding-top:10px;grid-template-columns:1fr auto}
- .nav-inner{height:47px;justify-content:flex-start}
- .carousel{height:auto;min-height:440px}
- .slide{grid-template-columns:1fr;grid-template-rows:auto 150px}
- .slide-copy{padding:27px 24px 20px}
- .slide h1{font-size:34px}
- .slide p{font-size:14px}
- .slide-image{min-height:150px}
- .trust-row{gap:10px 16px;font-size:11px}
- .section{padding:34px 0}
- .section-head{align-items:flex-start;flex-direction:column}
- .category-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .cat{padding:13px 8px;min-height:105px}
- .catalog-welcome{align-items:flex-start;flex-direction:column;padding:18px}
- .catalog-welcome .btn{width:100%}
- .books{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .bookcard{padding:10px}
- .bookcover{height:150px}
- .bookcard h3{font-size:15px}
- .bookcard p{font-size:12px}
- .card-actions{gap:6px;flex-wrap:wrap}
- .card-actions button{font-size:11px;padding:9px 10px}
-}
+/* V8.0 — refinamento visual, acessibilidade e ferramentas funcionais */
+:root{--v8-shadow:0 18px 48px rgba(16,43,34,.12)}
+button,a,input,textarea,select{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d5b66e;outline-offset:3px}
+.count{font-family:Arial,sans-serif;font-variant-numeric:tabular-nums}
+.iconbtn .count{display:grid}.iconbtn{min-width:34px;min-height:38px}
+.catalog-welcome{border:1px solid var(--line);background:linear-gradient(115deg,#f6f3e9,#fffefa);padding:20px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:16px;margin:12px 0 16px}
+.catalog-welcome h3{margin:0 0 5px;color:var(--navy);font-size:18px}.catalog-welcome p{margin:0;color:var(--muted);font:13px/1.5 Arial,sans-serif}
+.catalog-open .catalog-welcome{display:none}
+.bookcard .card-actions button{min-height:38px}.bookcard .card-actions button[data-action="favorite"]{flex:0 0 42px;font-size:16px}
+.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.course-card{background:#fffefa;border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;min-height:225px;box-shadow:0 7px 22px #102b2208}
+.course-card .course-icon{width:44px;height:44px;border-radius:12px;background:#f1eadb;display:grid;place-items:center;font-size:23px;margin-bottom:12px}
+.course-card h3{color:var(--navy);margin:0 0 8px;font-size:18px}.course-card p{color:var(--muted);font:13px/1.55 Arial,sans-serif;margin:0 0 16px}.course-card button{margin-top:auto;border:1px solid var(--navy);background:var(--navy);color:white;padding:11px 14px;font-weight:800;cursor:pointer}
+.cv-cta{margin-top:14px;display:inline-flex;align-items:center;gap:8px;border:0;background:var(--gold);color:#fff;padding:12px 16px;font-weight:800;cursor:pointer}
+.cv-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.cv-form label{display:block;color:var(--ink);font:700 12px Arial,sans-serif}.cv-form input,.cv-form textarea,.cv-form select{display:block;width:100%;margin-top:5px;border:1px solid var(--line);padding:11px;border-radius:8px;background:#fffefa;color:var(--ink)}.cv-form .wide{grid-column:1/-1}.cv-form textarea{min-height:80px;resize:vertical}
+.cv-preview{border:1px solid var(--line);background:white;padding:22px;margin-top:18px;color:#24332c;font-family:Arial,sans-serif}.cv-preview h2{margin:0;color:#102b22}.cv-preview h3{font-size:13px;color:#102b22;border-bottom:1px solid #ddd;padding-bottom:5px}.cv-preview p{font-size:12px;line-height:1.55;white-space:pre-wrap}
+.floating-ai{position:fixed;right:17px;bottom:22px;z-index:45;width:62px;height:62px;border:3px solid #fff;border-radius:50%;background:linear-gradient(145deg,#b99a55,#81632e);color:white;box-shadow:0 8px 26px #102b2240;display:grid;place-items:center;font-size:25px;cursor:pointer}.floating-ai small{position:absolute;bottom:-17px;font:700 9px Arial,sans-serif;color:var(--navy);white-space:nowrap;background:#fffefa;padding:2px 6px;border-radius:8px}
+.dialog .form-note{font:12px/1.5 Arial,sans-serif;color:var(--muted);background:#f5f2e9;padding:12px;border-left:3px solid var(--gold)}
+@media(max-width:760px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-welcome{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.course-grid{grid-template-columns:1fr}.course-card{min-height:0}.cv-form{grid-template-columns:1fr}.cv-form .wide{grid-column:auto}.floating-ai{width:56px;height:56px;right:12px;bottom:17px}}
+</style>
+</head>
+<body><div class="announcement">
+  <span>✦ Educação, conhecimento e oportunidades digitais</span>
+  <b> · Bem-vindo à KavickStoreMz</b>
+</div>
 
-/* V6.4: identidade verde-floresta, marfim e dourado */
-:root{--navy:#102b22;--navy2:#1b4939;--gold:#b99a55;--gold-light:#f2ead8;--ink:#243a31;--muted:#68736b;--line:#e7e2d7;--soft:#f7f5ef}
-body{background:#fffdf8;color:var(--ink)}
-.announcement{background:#102b22;color:#f3f0e7}
-.header{background:rgba(255,253,248,.97);border-bottom-color:#e7e2d7}
-.nav{border-top-color:#eee9df}
-.nav a{color:#294438}
-.nav a.home-nav{color:#a18140;font-weight:900}
-.hero{background:linear-gradient(180deg,#f7f5ef,#fffdf8)}
-.carousel{background:#102b22}
-.slide-copy{background:linear-gradient(110deg,#f3efe4 0%,#e9e3d4 100%)}
-.slide h1{color:#102b22}
-.slide p{color:#4c5b50}
-.btn.primary{background:#102b22}
-.slide-image:after{background:linear-gradient(90deg,#e9e3d4 0%,transparent 27%,#102b220a 100%)}
-.slide:nth-child(2) .slide-copy{background:linear-gradient(110deg,#f3efe4,#e8e1d2)}
-.slide:nth-child(3) .slide-copy{background:linear-gradient(110deg,#e9eee7,#dce7dc)}
-.section.soft{background:#f7f5ef}
-.cat{background:#fffdf8;border-color:#e7e2d7}
-.cat strong{color:#102b22}
-.cat-ai{background:linear-gradient(145deg,#f1ead9,#e7eee6);border-color:#cdbb8e}
-.ai-card{background:linear-gradient(130deg,#102b22,#1b4939)}
-.plan.featured{border-color:#b99a55}
-.filter.active{background:#102b22;border-color:#102b22}
-.bookcard{background:#fffdf8;border-color:#e7e2d7}
-.catalog-welcome{background:linear-gradient(110deg,#f2ead8,#f8f6ef);border-color:#e5ddc9}
-.catalog-welcome h3{color:#102b22}
-.floating-home{position:fixed;z-index:60;right:17px;bottom:22px;width:62px;height:62px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:#102b22;color:#f7f1df;border:2px solid #c5ad70;box-shadow:0 8px 24px #102b2238;text-decoration:none}
-.floating-home span{font-size:27px;line-height:27px}
-.floating-home small{font-size:9px;font-weight:800;letter-spacing:.2px}
-.floating-home:active{transform:scale(.96)}
-html{scroll-padding-top:145px}
-#inicio{scroll-margin-top:145px}
-@media(max-width:620px){
- .floating-home{right:13px;bottom:18px;width:56px;height:56px}
- .category-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
- .cat{min-height:112px}
- .nav-inner{gap:16px}
- .nav a.home-nav{position:sticky;left:0;background:#fffdf8;z-index:2;padding:10px 8px;border-right:1px solid #e7e2d7}
-}
-.floating-home:focus-visible,.home-nav:focus-visible{outline:3px solid #b99a55;outline-offset:3px}
+<header class="header">
+  <div class="wrap">
+    <div class="head-main">
+      <a class="brand" href="#inicio" aria-label="KavickStoreMz início">
+        <span class="brandmark">K</span>
+        <span>Kavick<span class="kv">Store</span>Mz</span>
+      </a>
 
-/* Kavick AI chat ligado ao Worker */
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.chat-demo{display:flex;flex-direction:column;min-width:0;gap:8px}
-.chat-messages{max-height:300px;overflow-y:auto;display:flex;flex-direction:column;gap:7px;padding:2px 1px}
-.chat-messages .bubble{font:13px/1.5 Arial,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
-.chat-messages .bubble.user{align-self:flex-end;max-width:90%}
-.chat-messages .bubble.assistant{align-self:flex-start;max-width:100%}
-.chat-messages .bubble.error{background:#fff0ed;color:#8a2d20}
-.kavick-form{display:flex;gap:7px;align-items:stretch;margin-top:3px}
-.kavick-form textarea{width:100%;min-width:0;resize:vertical;border:1px solid #d9dfd8;border-radius:9px;padding:10px;font:13px/1.4 Arial,sans-serif;color:#243a31}
-.kavick-form button{border:0;border-radius:9px;background:#102b22;color:white;font-weight:800;padding:9px 12px;cursor:pointer}
-.kavick-form button:disabled{opacity:.55;cursor:wait}
-.kavick-note{color:#68736b;line-height:1.4}
-#kavick-status{font-weight:600;color:#68736b}
-@media(max-width:620px){.chat-messages{max-height:260px}.kavick-form{flex-direction:column}.kavick-form button{width:100%;padding:11px}}
+      <label class="searchbox">
+        <span>⌕</span>
+        <input id="book-search" type="search" placeholder="Pesquisar livros, cursos e materiais..." aria-label="Pesquisar">
+      </label>
 
-/* V7.2 — botão flutuante independente da Kavick AI */
-.floating-ai{position:fixed;z-index:80;right:20px;bottom:96px;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1px;background:linear-gradient(145deg,#b99a55,#8c7139);color:#fff;border:3px solid #fff4d9;box-shadow:0 8px 26px #102b2240;cursor:pointer;font-family:Arial,sans-serif}
-.floating-ai .ai-orb{font-size:25px;line-height:27px}
-.floating-ai small{font-size:8px;font-weight:900;letter-spacing:.4px}
-.floating-ai:hover{transform:translateY(-2px);box-shadow:0 11px 30px #102b2250}
-.floating-ai:focus-visible{outline:3px solid #102b22;outline-offset:4px}
-.chat-demo.ai-floating-open{position:fixed;z-index:79;right:20px;bottom:170px;width:min(380px,calc(100vw - 32px));max-height:min(520px,calc(100vh - 200px));overflow:auto;padding:14px;border:1px solid #e7e2d7;border-radius:17px;box-shadow:0 18px 55px #102b2240}
-.ai-chat-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.ai-chat-head button{border:0;background:#f1eadb;color:#102b22;border-radius:50%;width:30px;height:30px;font-size:19px;cursor:pointer}
-@media(max-width:620px){.floating-ai{right:14px;bottom:88px;width:58px;height:58px}.chat-demo.ai-floating-open{right:12px;bottom:158px;width:calc(100vw - 24px);max-height:calc(100vh - 180px)}}</style></head>
-<body>
-<div class="announcement">✦ <b>KavickStoreMz</b> — conhecimento, educação e tecnologia para abrir novas oportunidades.</div>
-<header class="header"><div class="wrap head-main">
-<a class="brand" href="#inicio"><span class="brandmark">◧</span><span><span class="kv">KV</span> Store</span></a>
-<label class="searchbox"><span>⌕</span><input id="search" placeholder="Pesquisar livros, cursos, materiais, IA KV..." aria-label="Pesquisar no catálogo"></label>
-<div class="head-actions"><button class="iconbtn" title="Minha conta" onclick="openAccount()">♙</button><button class="iconbtn" title="Favoritos" onclick="showFavorites()">♡</button><button class="iconbtn" title="Carrinho" onclick="openCart()">🛒<span class="count" id="cart-count">0</span></button></div>
-</div><nav class="nav"><div class="wrap nav-inner">
-<a class="home-nav" href="#inicio" onclick="goHome();return false" aria-label="Página inicial">⌂ Início</a><a href="#catalogo" onclick="setFilter('8ª classe');return false">▣ 8.ª classe</a><a href="#catalogo" onclick="setFilter('9ª classe');return false">▤ 9.ª classe</a><a href="#catalogo" onclick="setFilter('10ª classe');return false">🎓 10.ª classe</a><a href="#catalogo" onclick="setFilter('11ª classe');return false">▥ 11.ª classe</a><a href="#catalogo" onclick="setFilter('12ª classe');return false">▧ 12.ª classe</a><a href="#catalogo" onclick="setFilter('Universidade');return false">🏛 Universidade</a><a href="#catalogo" onclick="setFilter('all');return false">📚 Todos os livros</a><a href="#cv">▤ Criar CV</a><a href="#cursos">▣ Cursos</a><a href="#ia">✧ Kavick AI</a>
-</div></nav></header>
+      <div class="head-actions">
+        <button class="iconbtn" id="favorites-open" type="button" title="Os meus favoritos" aria-label="Favoritos">
+          ♡ <span class="count" id="favorites-count">0</span>
+        </button>
+        <button class="iconbtn" id="cart-open" type="button" title="O meu carrinho" aria-label="Carrinho">
+          🛒 <span class="count" id="cart-count">0</span>
+        </button>
+        <button class="iconbtn" id="account-open" type="button" title="A minha conta" aria-label="Conta">♙</button>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <div class="nav-inner">
+        <a class="active" href="#inicio"><span class="ni">⌂</span> Início</a>
+        <a href="#livros"><span class="ni">▤</span> Livros</a>
+        <a href="#kavick-ai"><span class="ni">✧</span> Kavick AI</a>
+        <a href="#cursos"><span class="ni">▣</span> Cursos</a>
+        <a href="#cv"><span class="ni">▧</span> Criar CV</a>
+        <a href="#planos"><span class="ni">◇</span> Planos</a>
+        <a href="#contactos"><span class="ni">✉</span> Contactos</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
 <main id="inicio">
-<section class="hero"><div class="wrap">
-<div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Destaques da KavickStoreMz">
-<article class="slide active"><div class="slide-copy"><span class="eyebrow">A TUA JORNADA COMEÇA AQUI</span><h1>Estuda melhor.<br>Vai mais longe.</h1><p>Materiais da 8.ª à 12.ª classe, universidade, cursos e apoio inteligente para aprenderes ao teu ritmo.</p><div class="slide-actions"><a class="btn primary" href="#catalogo">📚 Explorar livros</a><a class="btn secondary" href="#ia">✦ Falar com Kavick AI</a></div></div><div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1300&q=85')"></div></article>
-<article class="slide"><div class="slide-copy"><span class="eyebrow">DO ENSINO SECUNDÁRIO À UNIVERSIDADE</span><h1>O conhecimento<br>que te faz avançar.</h1><p>Encontra livros, apontamentos, exames e materiais organizados por classe, disciplina e área universitária.</p><div class="slide-actions"><a class="btn primary" href="#universidade">🏛 Explorar universidade</a><a class="btn secondary" href="#catalogo">Ver todos os livros</a></div></div><div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1300&q=85')"></div></article>
-<article class="slide"><div class="slide-copy"><span class="eyebrow">APRENDIZAGEM COM INTELIGÊNCIA ARTIFICIAL</span><h1>Conhece a tua nova parceira de estudo.</h1><p>A Kavick AI ajuda a compreender matérias, praticar exercícios, analisar documentos e preparar o teu próximo passo.</p><div class="slide-actions"><a class="btn primary" href="#ia">✧ Descobrir Kavick AI</a><a class="btn secondary" href="#planos">Ver planos</a></div></div><div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1300&q=85')"></div></article>
-<button class="slide-arrow prev" aria-label="Anúncio anterior" onclick="moveSlide(-1)">‹</button><button class="slide-arrow next" aria-label="Próximo anúncio" onclick="moveSlide(1)">›</button><div class="carousel-controls"><button class="dot active" aria-label="Anúncio 1" onclick="showSlide(0)"></button><button class="dot" aria-label="Anúncio 2" onclick="showSlide(1)"></button><button class="dot" aria-label="Anúncio 3" onclick="showSlide(2)"></button></div>
-</div><div class="trust-row"><span>✓ <b>Conteúdos organizados</b></span><span>✓ Acesso em qualquer dispositivo</span><span>✓ Português e English</span><span>✓ Pagamentos locais em preparação</span></div>
-</div></section>
-<section class="section" id="catalogo"><div class="wrap">
-<div class="section-head"><div><div class="kicker">A TUA BIBLIOTECA DIGITAL</div><h2>Encontra o livro certo para ti</h2><p>Explora por classe, universidade ou consulta todo o catálogo num só lugar.</p></div><a class="textlink" href="#catalogo" onclick="setFilter('all');return false">Ver todos os livros →</a></div>
-<div class="category-strip">
-<button class="cat" onclick="setFilter('8ª classe')"><span class="ci">📘</span><strong>8.ª classe</strong><small>Materiais escolares</small></button>
-<button class="cat" onclick="setFilter('9ª classe')"><span class="ci">📗</span><strong>9.ª classe</strong><small>Materiais escolares</small></button>
-<button class="cat" onclick="setFilter('10ª classe')"><span class="ci">📙</span><strong>10.ª classe</strong><small>Materiais escolares</small></button>
-<button class="cat" onclick="setFilter('11ª classe')"><span class="ci">📕</span><strong>11.ª classe</strong><small>Materiais escolares</small></button>
-<button class="cat" onclick="setFilter('12ª classe')"><span class="ci">📓</span><strong>12.ª classe</strong><small>Exames e preparação</small></button>
-<button class="cat" id="universidade" onclick="setFilter('Universidade')"><span class="ci">🏛️</span><strong>Universidade</strong><small>Por curso e área</small></button>
-<button class="cat" onclick="setFilter('all')"><span class="ci">📚</span><strong>Todos os livros</strong><small>Catálogo completo</small></button>
-<button class="cat cat-ai" onclick="document.getElementById('ia').scrollIntoView({behavior:'smooth',block:'start'});toast('Conhece a Kavick AI')"><span class="ci">✦</span><strong>Kavick AI</strong><small>Assistente de aprendizagem</small></button>
-</div>
-<div class="catalog-welcome" id="catalog-welcome"><div><h3>Por onde gostarias de começar?</h3><p>Escolhe uma classe, uma área universitária ou pesquisa um título. Mostraremos apenas os materiais relacionados com a tua escolha.</p></div><button class="btn primary" onclick="setFilter('all')">Ver catálogo completo →</button></div>
-<div class="filters"><button class="filter" data-filter="all" onclick="setFilter('all')">Todos</button><button class="filter" data-filter="8ª classe" onclick="setFilter('8ª classe')">8.ª</button><button class="filter" data-filter="9ª classe" onclick="setFilter('9ª classe')">9.ª</button><button class="filter" data-filter="10ª classe" onclick="setFilter('10ª classe')">10.ª</button><button class="filter" data-filter="11ª classe" onclick="setFilter('11ª classe')">11.ª</button><button class="filter" data-filter="12ª classe" onclick="setFilter('12ª classe')">12.ª</button><button class="filter" data-filter="Universidade" onclick="setFilter('Universidade')">Universidade</button></div><article class="bookcard" data-category="8ª classe" data-search="portugues 8 classe gramatica leitura"><div class="bookcover"><div class="bookmock cover-red">Português<small>Gramática e Leitura · 8.ª</small></div></div><h3>Português — 8.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
 
-<article class="bookcard" data-category="8ª classe" data-search="historia 8 classe historia geral"><div class="bookcover"><div class="bookmock cover-gold">História<small>História Geral · 8.ª</small></div></div><h3>História — 8.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
+<section class="hero">
+  <div class="wrap">
+    <div class="carousel" id="main-carousel">
 
-<article class="bookcard" data-category="8ª classe" data-search="geografia 8 classe ambiente mapas"><div class="bookcover"><div class="bookmock cover-green">Geografia<small>Ambiente e Mapas · 8.ª</small></div></div><h3>Geografia — 8.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
+      <article class="slide active">
+        <div class="slide-copy">
+          <span class="eyebrow">BIBLIOTECA DIGITAL KAVICKSTOREMZ</span>
+          <h1>O conhecimento abre portas para o futuro.</h1>
+          <p>Descobre livros escolares, materiais universitários e ferramentas digitais para aprenderes e evoluíres.</p>
+          <div class="slide-actions">
+            <a href="#livros" class="btn primary">Explorar livros →</a>
+            <a href="#cursos" class="btn secondary">Ver cursos</a>
+          </div>
+        </div>
+        <div class="slide-image" style="background-image:linear-gradient(90deg,#102b2233,#102b2200),url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=85')"></div>
+      </article>
 
-<article class="bookcard" data-category="8ª classe" data-search="ingles 8 classe english"><div class="bookcover"><div class="bookmock cover-purple">English<small>English Learning · 8th</small></div></div><h3>Inglês — 8.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
+      <article class="slide">
+        <div class="slide-copy">
+          <span class="eyebrow">TECNOLOGIA E INTELIGÊNCIA ARTIFICIAL</span>
+          <h1>Aprende com a ajuda da Kavick AI.</h1>
+          <p>Uma assistente digital para esclarecer dúvidas, explicar matérias e ajudar na tua jornada de aprendizagem.</p>
+          <div class="slide-actions">
+            <a href="#kavick-ai" class="btn primary">Conhecer Kavick AI →</a>
+            <a href="#cv" class="btn secondary">Criar CV</a>
+          </div>
+        </div>
+        <div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85')"></div>
+      </article>
 
-<article class="bookcard" data-category="8ª classe" data-search="educacao visual 8 classe desenho"><div class="bookcover"><div class="bookmock cover-gold">Educação Visual<small>Desenho · 8.ª</small></div></div><h3>Educação Visual — 8.ª</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
+      <article class="slide">
+        <div class="slide-copy">
+          <span class="eyebrow">PREPARA O TEU FUTURO</span>
+          <h1>Aprende novas competências. Cria oportunidades.</h1>
+          <p>Explora cursos, organiza os teus estudos e prepara documentos profissionais com ferramentas digitais.</p>
+          <div class="slide-actions">
+            <a href="#cursos" class="btn primary">Explorar cursos →</a>
+            <a href="#planos" class="btn secondary">Conhecer planos</a>
+          </div>
+        </div>
+        <div class="slide-image" style="background-image:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=85')"></div>
+      </article>
 
-<article class="bookcard" data-category="9ª classe" data-search="matematica 9 classe algebra"><div class="bookcover"><div class="bookmock cover-blue">Matemática<small>Álgebra · 9.ª</small></div></div><h3>Matemática — 9.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
+      <button class="slide-arrow prev" id="slide-prev" type="button" aria-label="Slide anterior">‹</button>
+      <button class="slide-arrow next" id="slide-next" type="button" aria-label="Próximo slide">›</button>
 
-<article class="bookcard" data-category="9ª classe" data-search="portugues 9 classe gramatica"><div class="bookcover"><div class="bookmock cover-red">Português<small>Gramática · 9.ª</small></div></div><h3>Português — 9.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
+      <div class="carousel-controls" id="carousel-dots">
+        <button class="dot active" type="button" aria-label="Slide 1"></button>
+        <button class="dot" type="button" aria-label="Slide 2"></button>
+        <button class="dot" type="button" aria-label="Slide 3"></button>
+      </div>
+    </div>
 
-<article class="bookcard" data-category="10ª classe" data-search="biologia 10 classe ciencias"><div class="bookcover"><div class="bookmock cover-green">Biologia<small>Ciências · 10.ª</small></div></div><h3>Biologia — 10.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
-
-<article class="bookcard" data-category="11ª classe" data-search="matematica 11 classe funcoes"><div class="bookcover"><div class="bookmock cover-blue">Matemática<small>Funções · 11.ª</small></div></div><h3>Matemática — 11.ª classe</h3><p>Livro de apoio escolar</p><div class="bookmeta"><span class="rating">Material escolar</span><span class="price">Preço a definir</span></div><div class="card-actions"><button data-action="details">Ver detalhes</button><button data-action="favorite">♡ Guardar</button><button data-action="cart">＋ Carrinho</button></div></article>
-
-</div>
-<div class="empty-state" id="empty-books" hidden><h3>Nenhum livro encontrado</h3><p>Experimenta outra pesquisa ou seleciona uma categoria diferente.</p><button class="btn secondary" onclick="setFilter('all')">Limpar filtros</button></div>
-</div></section>
-
-<section class="section soft" id="planos"><div class="wrap">
-<div class="section-head"><div><div class="kicker">PLANOS DE ACESSO</div><h2>Aprende ao teu ritmo</h2><p>Escolhe o plano que melhor acompanha os teus objetivos.</p></div></div>
-<div class="plans">
-<article class="plan"><span class="plan-label">COMEÇAR</span><h3>Free</h3><div class="plan-price">0 MT <small>/ mês</small></div><p>Para conhecer a plataforma.</p><ul><li>Materiais gratuitos</li><li>Exercícios básicos</li><li>Kavick AI limitada</li><li>CV básico</li></ul><button class="btn secondary" onclick="selectPlan('Free')">Começar grátis</button></article>
-<article class="plan featured"><span class="plan-label">MAIS ESCOLHIDO</span><h3>Student</h3><div class="plan-price">150 MT <small>/ mês</small></div><p>Para estudantes dedicados.</p><ul><li>Mais livros e PDFs</li><li>Resumos e exercícios</li><li>IA explicativa</li><li>CV profissional</li></ul><button class="btn primary" onclick="selectPlan('Student')">Escolher Student</button></article>
-<article class="plan"><span class="plan-label">EXPERIÊNCIA COMPLETA</span><h3>Premium</h3><div class="plan-price">350 MT <small>/ mês</small></div><p>Para aprender sem limites reduzidos.</p><ul><li>Biblioteca premium</li><li>Kavick AI ampliada</li><li>Exercícios e materiais</li><li>Ferramentas de CV</li></ul><button class="btn secondary" onclick="selectPlan('Premium')">Escolher Premium</button></article>
-<article class="plan"><span class="plan-label">AVANÇADO</span><h3>Pro</h3><div class="plan-price">600 MT <small>/ mês</small></div><p>Para estudo e produtividade.</p><ul><li>Acesso alargado à biblioteca</li><li>IA avançada</li><li>CV e documentos</li><li>Recursos profissionais</li></ul><button class="btn secondary" onclick="selectPlan('Pro')">Escolher Pro</button></article>
-</div>
-<p class="notice">Os planos e preços são propostas iniciais. A cobrança e a ativação automática de subscrições ainda dependem da integração de pagamentos.</p>
-</div></section><section class="section soft" id="ia"><div class="wrap feature-grid">
-<div class="ai-card">
-<div>
-<div class="ai-label">✦ INTELIGÊNCIA ARTIFICIAL KAVICK</div>
-<h2>Uma só IA.<br>Muitas possibilidades.</h2>
-<p>A Kavick AI é a tua assistente digital para estudar, esclarecer dúvidas, resolver exercícios, trabalhar com documentos, escrever e organizar ideias.</p>
-<div class="ai-actions"><a class="btn secondary" href="#planos">Conhecer planos IA</a><button class="btn primary" onclick="toggleKavickChat(true)">✦ Conversar agora</button></div>
-</div>
-<div class="chat-demo" id="kavick-chat">
-<div class="ai-chat-head"><div><strong>✦ Kavick AI</strong><div class="chat-status">● Assistente <span id="kavick-status" aria-live="polite">· pronta</span></div></div><button type="button" class="ai-chat-close" onclick="toggleKavickChat(false)" aria-label="Fechar conversa">×</button></div>
-<div class="chat-messages" id="kavick-messages" aria-live="polite">
-<div class="bubble">Olá! Sou a Kavick AI. Posso ajudar com matérias da 8.ª à 12.ª classe, exercícios resolvidos, universidade, documentos e criação de CV. Como posso ajudar?</div>
-</div>
-<form id="kavick-form" class="kavick-form">
-<label class="sr-only" for="kavick-input">A tua pergunta</label>
-<textarea id="kavick-input" rows="2" maxlength="4000" placeholder="Escreve a tua pergunta..." required></textarea>
-<button type="submit" id="kavick-send">Enviar ↗</button>
-</form>
-<small class="kavick-note">Não introduzas palavras-passe nem dados bancários. As respostas devem ser verificadas quando envolverem assuntos importantes.</small>
-</div>
-</div>
-<div class="mini-feature" id="cv">
-<div class="mini-icon">▤</div>
-<div class="kicker">FERRAMENTA DE CARREIRA</div>
-<h3>Cria um CV que te represente.</h3>
-<p>Prepara um currículo profissional e uma carta de candidatura com ajuda da Kavick AI. Poderás fornecer os teus dados, experiência, formação e documentos necessários.</p>
-<div class="ai-actions"><button class="btn primary" onclick="startCV()">Criar o meu CV</button></div>
-<small>O envio de ficheiros e a geração automática de documentos dependem da ativação dos serviços correspondentes.</small>
-</div>
-</div></section>
-
-<section class="section soft" id="cursos"><div class="wrap">
-<div class="section-head"><div><div class="kicker">APRENDIZAGEM CONTÍNUA</div><h2>Cursos para desenvolver novas competências</h2><p>Aprende ao teu ritmo com conteúdos organizados por tema e nível.</p></div></div>
-<div class="feature-grid">
-<div class="mini-feature"><div class="mini-icon">▶</div><h3>Aprende ao teu ritmo</h3><p>Cursos com materiais de apoio, exercícios e recursos complementares.</p><button class="btn secondary" onclick="toast('A biblioteca de cursos será disponibilizada nesta área.')">Explorar cursos</button></div>
-<div class="mini-feature"><div class="mini-icon">✧</div><h3>Aprende com apoio da IA</h3><p>Usa a Kavick AI para esclarecer dúvidas e reforçar os teus conhecimentos durante o estudo.</p><button class="btn primary" onclick="toggleKavickChat(true)">Falar com Kavick AI</button></div>
-</div>
-</div></section>
-
-<section class="section soft" id="mp3"><div class="wrap">
-<div class="section-head"><div><div class="kicker">CONTEÚDOS MULTIMÉDIA</div><h2>Audiolivros e conteúdos MP3</h2><p>Aprende também enquanto caminhas, viajas ou realizas outras actividades.</p></div></div>
-<div class="audio-feature"><div><h3>Biblioteca de áudio KavickStoreMz</h3><p>Audiolivros, aulas áudio e materiais MP3. Os ficheiros e preços serão adicionados antes da abertura desta área.</p></div><a class="btn primary" href="#contacto">Mais informações →</a></div>
-</div></section>
-
-<section class="section soft" id="estado-plataforma" style="padding:18px 0">
-<div class="wrap"><div style="border-left:4px solid #b99a55;padding:12px 16px;background:#fffdf8;color:#405348">
-<strong style="color:#102b22">Pré-lançamento 2027</strong>
-<p style="margin:5px 0 0;font:13px/1.55 Arial,sans-serif">Esta plataforma está em fase de preparação. A Kavick AI depende da ligação ao servidor. Contas, pagamentos M-Pesa/e-Mola, assinaturas e downloads protegidos exigem integração e testes antes do lançamento.</p>
-</div></div>
-</section><section class="section" id="pagamentos"><div class="wrap">
-<div class="section-head"><div><div class="kicker">PAGAMENTOS</div><h2>Métodos de pagamento</h2><p>Estamos a preparar opções de pagamento adequadas aos clientes em Moçambique.</p></div></div>
-<div class="payment-band">
-<div class="payment-method"><div class="payment-logo mpesa-logo">M</div><div><strong>M-Pesa</strong><small>Pagamento móvel</small></div></div>
-<div class="payment-method"><div class="payment-logo emola-logo">e</div><div><strong>e-Mola</strong><small>Pagamento móvel</small></div></div>
-<div class="payment-info"><strong>Pagamentos seguros</strong><p>A confirmação automática será ativada depois da integração com um gateway compatível.</p></div>
-</div>
-<p class="notice">Neste momento, esta apresentação não significa que os pagamentos já estejam ativos. Não efectues pagamentos através de contactos não confirmados pela KavickStoreMz.</p>
-</div></section>
-
-<section class="section contact-section" id="contacto"><div class="wrap">
-<div class="contact-content"><div><div class="kicker">ESTAMOS AQUI PARA AJUDAR</div><h2>Fala connosco.</h2><p>Precisas de informações sobre livros, planos, serviços ou sobre a plataforma? Entra em contacto com a nossa equipa.</p></div>
-<div class="contact-links">
-<a class="contact-link" href="https://wa.me/258834442861" target="_blank" rel="noopener noreferrer" aria-label="Contactar KavickStoreMz pelo WhatsApp"><span class="contact-icon">◉</span><span><strong>WhatsApp</strong><small>+258 83 444 2861</small></span><span>↗</span></a>
-<a class="contact-link" href="mailto:kavickstoremz@gmail.com" aria-label="Enviar email para KavickStoreMz"><span class="contact-icon">✉</span><span><strong>Email</strong><small>kavickstoremz@gmail.com</small></span><span>↗</span></a>
-</div></div>
-</div></section>
-</main>
-
-<footer class="footer"><div class="wrap">
-<div class="footer-main">
-<div class="footer-brand"><a class="brand" href="#inicio"><span class="brandmark">◧</span><span><span class="kv">KV</span> Store</span></a><p>Conhecimento, educação e tecnologia para abrir novas oportunidades.</p><div class="footer-social"><a href="https://wa.me/258834442861" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">◉</a><a href="mailto:kavickstoremz@gmail.com" aria-label="Email">✉</a></div></div>
-<div><strong>Explorar</strong><a href="#catalogo">Biblioteca digital</a><a href="#planos">Planos</a><a href="#cursos">Cursos</a><a href="#mp3">Audiolivros</a></div>
-<div><strong>Serviços</strong><a href="#ia">Kavick AI</a><a href="#cv">Criar CV</a><a href="#universidade" onclick="setFilter('Universidade');return false">Universidade</a><a href="#contacto">Contactos</a></div>
-<div><strong>Informações</strong><a href="#pagamentos">Pagamentos</a><a href="#planos">Subscrições</a><a href="#contacto">Ajuda e suporte</a></div>
-</div>
-<div class="footer-bottom"><span>© <span id="current-year">2026</span> KavickStoreMz. Todos os direitos reservados.</span><span>Feito para aprender, crescer e avançar.</span></div>
-</div></footer>
-
-<button class="floating-home" id="floating-home" onclick="goHome()" aria-label="Voltar ao início" title="Voltar ao início">⌂</button>
-<button class="floating-ai" id="floating-ai" type="button" onclick="toggleKavickChat()" aria-label="Abrir Kavick AI" aria-expanded="false" title="Conversar com Kavick AI">✦</button>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div><div class="overlay" id="detail-modal" onclick="if(event.target===this)closeModal('detail-modal')">
-<section class="dialog">
-<button class="close" onclick="closeModal('detail-modal')" aria-label="Fechar">×</button>
-<div id="detail-content"></div>
+    <div class="trust-row">
+      <span>📚 <b>Biblioteca digital</b></span>
+      <span>✧ <b>Inteligência artificial</b></span>
+      <span>🎓 <b>Aprendizagem</b></span>
+      <span>🌍 <b>Português + English</b></span>
+    </div>
+  </div>
 </section>
-</div>
 
-<div class="overlay" id="cart-modal" onclick="if(event.target===this)closeModal('cart-modal')">
-<section class="dialog">
-<button class="close" onclick="closeModal('cart-modal')" aria-label="Fechar">×</button>
-<div id="cart-content"></div>
+<section class="section" id="livros">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div>
+        <span class="kicker">BIBLIOTECA KAVICKSTOREMZ</span>
+        <h2>Descobre a nossa biblioteca</h2>
+        <p>Materiais de estudo organizados para cada etapa da tua formação.</p>
+      </div>
+      <a class="textlink" href="#livros" id="show-all-books">Ver todos os livros →</a>
+    </div>
+
+    <div class="category-strip">
+      <button class="cat active" type="button" data-category="todos">
+        <span class="ci">📚</span><strong>Todos</strong><small>Biblioteca</small>
+      </button>
+      <button class="cat" type="button" data-category="8">
+        <span class="ci">📘</span><strong>8.ª classe</strong><small>Secundário</small>
+      </button>
+      <button class="cat" type="button" data-category="9">
+        <span class="ci">📗</span><strong>9.ª classe</strong><small>Secundário</small>
+      </button>
+      <button class="cat" type="button" data-category="10">
+        <span class="ci">📕</span><strong>10.ª classe</strong><small>Secundário</small>
+      </button>
+      <button class="cat" type="button" data-category="11">
+        <span class="ci">📙</span><strong>11.ª classe</strong><small>Secundário</small>
+      </button>
+      <button class="cat" type="button" data-category="12">
+        <span class="ci">📒</span><strong>12.ª classe</strong><small>Secundário</small>
+      </button>
+      <button class="cat" type="button" data-category="universidade">
+        <span class="ci">🎓</span><strong>Universidade</strong><small>Faculdade</small>
+      </button>
+    </div>
+
+    <div class="catalog-welcome">
+      <div>
+        <h3>Uma biblioteca para acompanhar o teu crescimento.</h3>
+        <p>Escolhe uma classe ou disciplina. Podes pesquisar, guardar favoritos e adicionar livros ao carrinho.</p>
+      </div>
+      <a href="#planos" class="btn primary">Conhecer os planos</a>
+    </div>
+
+    <div class="filters" id="book-filters">
+      <button class="filter active" type="button" data-filter="todos">Todos</button>
+      <button class="filter" type="button" data-filter="gratuito">Gratuitos</button>
+      <button class="filter" type="button" data-filter="pago">Pagos</button>
+      <button class="filter" type="button" data-filter="matematica">Matemática</button>
+      <button class="filter" type="button" data-filter="portugues">Português</button>
+      <button class="filter" type="button" data-filter="ciencias">Ciências</button>
+    </div>
+
+    <div class="books" id="books-grid">
+
+      <article class="bookcard" data-class="8" data-subject="matematica" data-type="pago" data-title="Matemática 8ª classe">
+        <span class="booktag">DESTAQUE</span>
+        <div class="bookcover"><div class="bookmock cover-blue">MATEMÁTICA<small>8.ª CLASSE</small></div></div>
+        <h3>Matemática — 8.ª Classe</h3>
+        <p>Manual de apoio e exercícios escolares.</p>
+        <div class="bookmeta"><span class="rating">★ 5.0</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions">
+          <button type="button" data-action="details">Detalhes</button>
+          <button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button>
+        </div>
+        <div class="card-actions">
+          <button type="button" data-action="cart">Adicionar ao carrinho</button>
+        </div>
+      </article>
+
+      <article class="bookcard" data-class="8" data-subject="portugues" data-type="gratuito" data-title="Português 8ª classe">
+        <div class="bookcover"><div class="bookmock cover-red">PORTUGUÊS<small>8.ª CLASSE</small></div></div>
+        <h3>Português — 8.ª Classe</h3>
+        <p>Leitura, escrita e compreensão.</p>
+        <div class="bookmeta"><span class="rating">★ 4.9</span><span class="price">Gratuito</span></div>
+        <div class="card-actions">
+          <button type="button" data-action="details">Detalhes</button>
+          <button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button>
+        </div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="8" data-subject="ciencias" data-type="pago" data-title="Biologia 8ª classe">
+        <div class="bookcover"><div class="bookmock cover-green">BIOLOGIA<small>8.ª CLASSE</small></div></div>
+        <h3>Biologia — 8.ª Classe</h3>
+        <p>Introdução às ciências da vida.</p>
+        <div class="bookmeta"><span class="rating">★ 4.8</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions">
+          <button type="button" data-action="details">Detalhes</button>
+          <button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button>
+        </div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="8" data-subject="ciencias" data-type="gratuito" data-title="Física 8ª classe">
+        <div class="bookcover"><div class="bookmock cover-purple">FÍSICA<small>8.ª CLASSE</small></div></div>
+        <h3>Física — 8.ª Classe</h3>
+        <p>Conceitos e exercícios introdutórios.</p>
+        <div class="bookmeta"><span class="rating">★ 4.8</span><span class="price">Gratuito</span></div>
+        <div class="card-actions">
+          <button type="button" data-action="details">Detalhes</button>
+          <button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button>
+        </div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="9" data-subject="matematica" data-type="pago" data-title="Matemática 9ª classe">
+        <div class="bookcover"><div class="bookmock cover-blue">MATEMÁTICA<small>9.ª CLASSE</small></div></div>
+        <h3>Matemática — 9.ª Classe</h3>
+        <p>Teoria, exemplos e exercícios.</p>
+        <div class="bookmeta"><span class="rating">★ 4.8</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions"><button type="button" data-action="details">Detalhes</button><button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button></div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="10" data-subject="matematica" data-type="pago" data-title="Matemática 10ª classe">
+        <div class="bookcover"><div class="bookmock cover-gold">MATEMÁTICA<small>10.ª CLASSE</small></div></div>
+        <h3>Matemática — 10.ª Classe</h3>
+        <p>Preparação e consolidação.</p>
+        <div class="bookmeta"><span class="rating">★ 4.9</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions"><button type="button" data-action="details">Detalhes</button><button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button></div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="11" data-subject="matematica" data-type="pago" data-title="Matemática 11ª classe">
+        <div class="bookcover"><div class="bookmock cover-purple">MATEMÁTICA<small>11.ª CLASSE</small></div></div>
+        <h3>Matemática — 11.ª Classe</h3>
+        <p>Conteúdos e preparação escolar.</p>
+        <div class="bookmeta"><span class="rating">★ 4.8</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions"><button type="button" data-action="details">Detalhes</button><button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button></div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="12" data-subject="matematica" data-type="pago" data-title="Matemática 12ª classe">
+        <div class="bookcover"><div class="bookmock cover-green">MATEMÁTICA<small>12.ª CLASSE</small></div></div>
+        <h3>Matemática — 12.ª Classe</h3>
+        <p>Revisão e preparação para exames.</p>
+        <div class="bookmeta"><span class="rating">★ 4.9</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions"><button type="button" data-action="details">Detalhes</button><button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button></div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="universidade" data-subject="matematica" data-type="pago" data-title="Matemática universitária">
+        <div class="bookcover"><div class="bookmock cover-blue">MATEMÁTICA<small>UNIVERSIDADE</small></div></div>
+        <h3>Matemática Universitária</h3>
+        <p>Fundamentos e aplicações académicas.</p>
+        <div class="bookmeta"><span class="rating">★ 4.9</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions"><button type="button" data-action="details">Detalhes</button><button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button></div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+      <article class="bookcard" data-class="universidade" data-subject="ciencias" data-type="pago" data-title="Introdução à informática">
+        <div class="bookcover"><div class="bookmock cover-purple">INFORMÁTICA<small>UNIVERSIDADE</small></div></div>
+        <h3>Introdução à Informática</h3>
+        <p>Conceitos fundamentais e tecnologia.</p>
+        <div class="bookmeta"><span class="rating">★ 4.8</span><span class="price">Preço a definir</span></div>
+        <div class="card-actions"><button type="button" data-action="details">Detalhes</button><button type="button" data-action="favorite" aria-label="Guardar favorito">♡</button></div>
+        <div class="card-actions"><button type="button" data-action="cart">Adicionar ao carrinho</button></div>
+      </article>
+
+    </div>
+
+    <p id="no-books" hidden style="padding:20px;text-align:center;color:#788078">
+      Não foram encontrados livros com esses critérios.
+    </p>
+
+  </div>
+</section><!-- ================= KAVICK AI ================= -->
+<section class="section ai-section" id="kavick-ai">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">INTELIGÊNCIA ARTIFICIAL</span>
+      <h2>Conhece a <span class="gold-text">Kavick AI</span></h2>
+      <p>Uma assistente inteligente para estudar, aprender, escrever e desenvolver as tuas ideias.</p>
+    </div>
+
+    <div class="ai-layout">
+      <div class="ai-intro card">
+        <div class="ai-orb">
+          <span>✦</span>
+        </div>
+        <h3>A tua assistente digital</h3>
+        <p>
+          Faz perguntas sobre Matemática, Português, Ciências, tecnologia,
+          preparação para exames e muito mais.
+        </p>
+
+        <div class="ai-capabilities">
+          <div class="ai-capability">
+            <span>📚</span>
+            <div>
+              <strong>Explicação de matérias</strong>
+              <small>Aprende passo a passo.</small>
+            </div>
+          </div>
+
+          <div class="ai-capability">
+            <span>🧮</span>
+            <div>
+              <strong>Resolução de exercícios</strong>
+              <small>Com explicações claras.</small>
+            </div>
+          </div>
+
+          <div class="ai-capability">
+            <span>✍️</span>
+            <div>
+              <strong>Escrita e documentos</strong>
+              <small>Ajuda com textos e ideias.</small>
+            </div>
+          </div>
+
+          <div class="ai-capability">
+            <span>💼</span>
+            <div>
+              <strong>Orientação profissional</strong>
+              <small>Preparação para o mercado de trabalho.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-chat card">
+        <div class="ai-chat-header">
+          <div class="ai-chat-avatar">✦</div>
+          <div>
+            <strong>Kavick AI</strong>
+            <small id="ai-status">Assistente digital</small>
+          </div>
+          <button type="button" class="icon-btn" id="ai-clear" title="Limpar conversa">↻</button>
+        </div>
+
+        <div class="ai-chat-window" id="ai-chat-window" aria-live="polite">
+          <div class="chat-message assistant">
+            <div class="chat-avatar">✦</div>
+            <div class="chat-bubble">
+              Olá! 👋 Sou a Kavick AI. Como posso ajudar-te hoje?
+              Podes perguntar sobre matérias escolares, exercícios,
+              tecnologia, escrita ou carreira.
+            </div>
+          </div>
+        </div>
+
+        <div class="ai-suggestions">
+          <button type="button" data-ai-prompt="Explica-me equações do primeiro grau.">
+            Equações
+          </button>
+          <button type="button" data-ai-prompt="Ajuda-me a preparar um currículo profissional.">
+            Criar CV
+          </button>
+          <button type="button" data-ai-prompt="Ajuda-me a estudar para os exames.">
+            Preparar exames
+          </button>
+        </div>
+
+        <form class="ai-input-area" id="ai-chat-form">
+          <input
+            type="text"
+            id="ai-message-input"
+            placeholder="Escreve a tua pergunta..."
+            autocomplete="off"
+            required
+          >
+          <button type="submit" id="ai-send" aria-label="Enviar mensagem">
+            ➤
+          </button>
+        </form>
+
+        <p class="ai-disclaimer">
+          A Kavick AI pode cometer erros. Confirma informações importantes.
+        </p>
+      </div>
+    </div>
+  </div>
 </section>
-</div>
 
-<div class="overlay" id="account-modal" onclick="if(event.target===this)closeModal('account-modal')">
-<section class="dialog">
-<button class="close" onclick="closeModal('account-modal')" aria-label="Fechar">×</button>
-<div id="account-content"></div>
+
+<!-- ================= CURSOS ================= -->
+<section class="section courses-section" id="cursos">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">APRENDE AO TEU RITMO</span>
+      <h2>Cursos e <span class="gold-text">formação</span></h2>
+      <p>Desenvolve competências académicas, digitais e profissionais.</p>
+    </div>
+
+    <div class="course-grid">
+
+      <article class="course-card card">
+        <div class="course-cover course-cover-green">
+          <span>📊</span>
+          <small>MATEMÁTICA</small>
+        </div>
+        <div class="course-content">
+          <span class="course-level">INICIANTE</span>
+          <h3>Matemática essencial</h3>
+          <p>Reforça os teus conhecimentos de operações, frações, equações e problemas.</p>
+          <div class="course-meta">
+            <span>📖 Introdução</span>
+            <span>Gratuito</span>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary course-open"
+            data-course="matematica"
+          >
+            Abrir curso
+          </button>
+        </div>
+      </article>
+
+      <article class="course-card card">
+        <div class="course-cover course-cover-blue">
+          <span>💻</span>
+          <small>TECNOLOGIA</small>
+        </div>
+        <div class="course-content">
+          <span class="course-level">INICIANTE</span>
+          <h3>Informática básica</h3>
+          <p>Conhece o computador, os programas essenciais e os conceitos da internet.</p>
+          <div class="course-meta">
+            <span>📖 Introdução</span>
+            <span>Gratuito</span>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary course-open"
+            data-course="informatica"
+          >
+            Abrir curso
+          </button>
+        </div>
+      </article>
+
+      <article class="course-card card">
+        <div class="course-cover course-cover-gold">
+          <span>💼</span>
+          <small>CARREIRA</small>
+        </div>
+        <div class="course-content">
+          <span class="course-level">PRÁTICO</span>
+          <h3>Preparação profissional</h3>
+          <p>Aprende a preparar o teu currículo e a apresentar-te numa entrevista.</p>
+          <div class="course-meta">
+            <span>📖 Introdução</span>
+            <span>Gratuito</span>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary course-open"
+            data-course="carreira"
+          >
+            Abrir curso
+          </button>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="course-detail card" id="course-detail" hidden>
+      <div class="course-detail-header">
+        <div>
+          <span class="eyebrow">CONTEÚDO DO CURSO</span>
+          <h3 id="course-detail-title">Curso</h3>
+        </div>
+        <button type="button" class="icon-btn" id="course-close" aria-label="Fechar">
+          ✕
+        </button>
+      </div>
+      <div id="course-detail-content"></div>
+    </div>
+  </div>
 </section>
-</div>
 
-<div class="overlay" id="favorites-modal" onclick="if(event.target===this)closeModal('favorites-modal')">
-<section class="dialog">
-<button class="close" onclick="closeModal('favorites-modal')" aria-label="Fechar">×</button>
-<div id="favorites-content"></div>
+
+<!-- ================= CRIADOR DE CV ================= -->
+<section class="section cv-section" id="cv">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">FERRAMENTA PROFISSIONAL</span>
+      <h2>Cria o teu <span class="gold-text">Currículo</span></h2>
+      <p>Preenche os teus dados e prepara uma apresentação profissional.</p>
+    </div>
+
+    <div class="cv-layout">
+      <div class="cv-form-card card">
+        <h3>Os teus dados</h3>
+        <p class="form-description">
+          Preenche os campos abaixo. Os dados serão utilizados para criar
+          uma pré-visualização do teu currículo.
+        </p>
+
+        <form id="cv-form">
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="cv-name">Nome completo *</label>
+              <input
+                type="text"
+                id="cv-name"
+                name="name"
+                placeholder="O teu nome completo"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="cv-email">E-mail</label>
+              <input
+                type="email"
+                id="cv-email"
+                name="email"
+                placeholder="exemplo@email.com"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="cv-phone">Telefone</label>
+              <input
+                type="tel"
+                id="cv-phone"
+                name="phone"
+                placeholder="+258..."
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="cv-location">Localização</label>
+              <input
+                type="text"
+                id="cv-location"
+                name="location"
+                placeholder="Cidade, país"
+              >
+            </div>
+
+            <div class="form-group full-width">
+              <label for="cv-profession">Profissão ou área pretendida</label>
+              <input
+                type="text"
+                id="cv-profession"
+                name="profession"
+                placeholder="Ex.: Técnico de informática"
+              >
+            </div>
+
+            <div class="form-group full-width">
+              <label for="cv-summary">Perfil profissional</label>
+              <textarea
+                id="cv-summary"
+                name="summary"
+                rows="3"
+                placeholder="Fala brevemente sobre ti e os teus objetivos..."
+              ></textarea>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="cv-education">Formação académica</label>
+              <textarea
+                id="cv-education"
+                name="education"
+                rows="3"
+                placeholder="Escola, curso, classe ou instituição..."
+              ></textarea>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="cv-experience">Experiência profissional</label>
+              <textarea
+                id="cv-experience"
+                name="experience"
+                rows="4"
+                placeholder="Descreve as tuas experiências profissionais..."
+              ></textarea>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="cv-skills">Competências</label>
+              <textarea
+                id="cv-skills"
+                name="skills"
+                rows="3"
+                placeholder="Ex.: Comunicação, informática, trabalho em equipa..."
+              ></textarea>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="cv-languages">Idiomas</label>
+              <input
+                type="text"
+                id="cv-languages"
+                name="languages"
+                placeholder="Ex.: Português, Inglês..."
+              >
+            </div>
+
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            ✨ Gerar pré-visualização do CV
+          </button>
+        </form>
+      </div>
+
+      <div class="cv-preview-card card">
+        <div class="cv-preview-heading">
+          <div>
+            <span class="eyebrow">PRÉ-VISUALIZAÇÃO</span>
+            <h3>O teu currículo</h3>
+          </div>
+          <span class="cv-preview-icon">📄</span>
+        </div>
+
+        <div id="cv-output" class="cv-preview">
+          <div class="cv-empty">
+            <span>📋</span>
+            <h3>O teu CV aparecerá aqui</h3>
+            <p>Preenche os teus dados e seleciona “Gerar pré-visualização do CV”.</p>
+          </div>
+        </div>
+
+        <p class="cv-note">
+          A pré-visualização será preparada neste navegador. A exportação
+          e funcionalidades avançadas poderão ser integradas nas próximas etapas.
+        </p>
+      </div>
+    </div>
+  </div>
+</section><!-- ================= PLANOS E SUBSCRIÇÕES ================= -->
+<section class="section plans-section" id="planos">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">ESCOLHE A TUA EXPERIÊNCIA</span>
+      <h2>Planos da <span class="gold-text">KavickStoreMz</span></h2>
+      <p>Encontra o plano que melhor acompanha os teus estudos e objetivos.</p>
+    </div>
+
+    <div class="plans-grid">
+
+      <article class="plan-card card">
+        <div class="plan-icon">🌱</div>
+        <h3>Free</h3>
+        <p class="plan-description">Para começar a aprender.</p>
+        <div class="plan-price">
+          <strong>0</strong>
+          <span>MT / mês</span>
+        </div>
+
+        <ul class="plan-features">
+          <li>✓ Materiais gratuitos</li>
+          <li>✓ Exercícios básicos</li>
+          <li>✓ Kavick AI limitada</li>
+          <li>✓ Criador de CV básico</li>
+        </ul>
+
+        <button type="button" class="btn btn-outline plan-select" data-plan="Free">
+          Começar gratuitamente
+        </button>
+      </article>
+
+      <article class="plan-card card plan-featured">
+        <div class="plan-badge">Mais escolhido</div>
+        <div class="plan-icon">🎓</div>
+        <h3>Student</h3>
+        <p class="plan-description">Para estudantes dedicados.</p>
+        <div class="plan-price">
+          <strong>150</strong>
+          <span>MT / mês</span>
+        </div>
+
+        <ul class="plan-features">
+          <li>✓ Mais livros e PDFs</li>
+          <li>✓ Resumos de matérias</li>
+          <li>✓ Exercícios e explicações</li>
+          <li>✓ Kavick AI ampliada</li>
+          <li>✓ CV profissional</li>
+        </ul>
+
+        <button type="button" class="btn btn-primary plan-select" data-plan="Student">
+          Escolher Student
+        </button>
+      </article>
+
+      <article class="plan-card card">
+        <div class="plan-icon">⭐</div>
+        <h3>Premium</h3>
+        <p class="plan-description">Para uma experiência completa.</p>
+        <div class="plan-price">
+          <strong>350</strong>
+          <span>MT / mês</span>
+        </div>
+
+        <ul class="plan-features">
+          <li>✓ Biblioteca premium</li>
+          <li>✓ Acesso ampliado à Kavick AI</li>
+          <li>✓ Exercícios avançados</li>
+          <li>✓ Recursos profissionais</li>
+          <li>✓ Ferramentas de aprendizagem</li>
+        </ul>
+
+        <button type="button" class="btn btn-outline plan-select" data-plan="Premium">
+          Escolher Premium
+        </button>
+      </article>
+
+      <article class="plan-card card">
+        <div class="plan-icon">🚀</div>
+        <h3>Pro</h3>
+        <p class="plan-description">Para utilizadores avançados.</p>
+        <div class="plan-price">
+          <strong>600</strong>
+          <span>MT / mês</span>
+        </div>
+
+        <ul class="plan-features">
+          <li>✓ Recursos avançados</li>
+          <li>✓ Biblioteca alargada</li>
+          <li>✓ Kavick AI com maior utilização</li>
+          <li>✓ Ferramentas profissionais</li>
+          <li>✓ Benefícios exclusivos</li>
+        </ul>
+
+        <button type="button" class="btn btn-outline plan-select" data-plan="Pro">
+          Escolher Pro
+        </button>
+      </article>
+
+    </div>
+
+    <p class="plans-disclaimer">
+      Os preços apresentados são propostas iniciais. A ativação das subscrições
+      pagas depende da integração de um sistema de pagamentos e confirmação
+      automática no servidor.
+    </p>
+
+  </div>
 </section>
+
+
+<!-- ================= COMO FUNCIONA ================= -->
+<section class="section how-section" id="como-funciona">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">SIMPLES E PRÁTICO</span>
+      <h2>Como funciona a <span class="gold-text">plataforma</span>?</h2>
+      <p>Encontra conteúdos, escolhe os teus produtos e acompanha a tua aprendizagem.</p>
+    </div>
+
+    <div class="steps-grid">
+
+      <article class="step-card">
+        <div class="step-number">01</div>
+        <div class="step-icon">👤</div>
+        <h3>Cria a tua conta</h3>
+        <p>Prepara o teu perfil para acompanhar as tuas atividades na plataforma.</p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-number">02</div>
+        <div class="step-icon">📚</div>
+        <h3>Explora os conteúdos</h3>
+        <p>Consulta livros, cursos, materiais e ferramentas digitais.</p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-number">03</div>
+        <div class="step-icon">🛒</div>
+        <h3>Escolhe os produtos</h3>
+        <p>Adiciona os teus livros ao carrinho e consulta o valor total.</p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-number">04</div>
+        <div class="step-icon">⬇️</div>
+        <h3>Acede aos conteúdos</h3>
+        <p>Depois da confirmação do pagamento, os produtos digitais poderão ser disponibilizados.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= SOBRE A EMPRESA ================= -->
+<section class="section about-section" id="sobre">
+  <div class="container">
+
+    <div class="about-layout">
+
+      <div class="about-visual">
+        <div class="about-visual-main">
+          <div class="about-logo-mark">K</div>
+          <span>KAVICKSTOREMZ</span>
+          <h3>Conhecimento que transforma o futuro.</h3>
+        </div>
+
+        <div class="about-floating-card">
+          <span>✦</span>
+          <div>
+            <strong>Aprender.</strong>
+            <small>Criar. Evoluir.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="eyebrow">QUEM SOMOS</span>
+        <h2>Uma plataforma digital feita para <span class="gold-text">crescer contigo.</span></h2>
+
+        <p>
+          A KavickStoreMz é um projeto de marketplace digital que procura
+          aproximar estudantes e utilizadores de materiais educativos,
+          ferramentas inteligentes e recursos para desenvolvimento profissional.
+        </p>
+
+        <p>
+          A nossa visão é construir um espaço digital acessível, moderno e
+          organizado, onde o conhecimento e a tecnologia trabalham juntos.
+        </p>
+
+        <div class="about-values">
+          <div>
+            <span>🎯</span>
+            <strong>Missão</strong>
+            <p>Facilitar o acesso ao conhecimento e a ferramentas digitais.</p>
+          </div>
+
+          <div>
+            <span>🌍</span>
+            <strong>Visão</strong>
+            <p>Expandir oportunidades de aprendizagem e desenvolvimento.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= CONTACTOS ================= -->
+<section class="section contact-section" id="contactos">
+  <div class="container">
+
+    <div class="contact-card">
+      <div class="contact-content">
+        <span class="eyebrow">ESTAMOS DISPONÍVEIS</span>
+        <h2>Vamos conversar?</h2>
+        <p>
+          Tens dúvidas, sugestões ou precisas de apoio?
+          Entra em contacto com a equipa KavickStoreMz.
+        </p>
+
+        <div class="contact-actions">
+          <a
+            class="contact-action"
+            href="https://wa.me/258834442861"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contactar pelo WhatsApp"
+            title="WhatsApp"
+          >
+            <span>☏</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <small>Fala connosco diretamente</small>
+            </div>
+          </a>
+
+          <a
+            class="contact-action"
+            href="mailto:kavickstoremz@gmail.com"
+            aria-label="Enviar e-mail"
+            title="Gmail"
+          >
+            <span>✉</span>
+            <div>
+              <strong>E-mail</strong>
+              <small>kavickstoremz@gmail.com</small>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-decoration">
+        <div class="contact-decoration-circle">K</div>
+        <span>KavickStoreMz</span>
+        <small>Digital marketplace</small>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main><!-- ================= RODAPÉ ================= -->
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand footer-logo">
+          <span class="brand-mark">K</span>
+          <span>
+            <strong>KavickStoreMz</strong>
+            <small>Conhecimento sem limites</small>
+          </span>
+        </a>
+
+        <p>
+          O teu espaço digital para aprender, descobrir e desenvolver
+          novas competências.
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://wa.me/258834442861"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="WhatsApp"
+             title="WhatsApp">☏</a>
+
+          <a href="mailto:kavickstoremz@gmail.com"
+             aria-label="E-mail"
+             title="E-mail">✉</a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Explorar</h4>
+        <a href="#livros">Biblioteca</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#kavick-ai">Kavick AI</a>
+        <a href="#cv">Criar CV</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Plataforma</h4>
+        <a href="#planos">Planos</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contactos">Contactos</a>
+        <a href="#como-funciona">Como funciona</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Conta</h4>
+        <button type="button" class="footer-link" id="footer-account">
+          Minha conta
+        </button>
+        <button type="button" class="footer-link" id="footer-favorites">
+          Favoritos
+        </button>
+        <button type="button" class="footer-link" id="footer-cart">
+          Meu carrinho
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="current-year">2026</span> KavickStoreMz. Todos os direitos reservados.</p>
+      <p>Feito para aprender, crescer e evoluir.</p>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ================= BOTÃO FLUTUANTE KAVICK AI ================= -->
+<button
+  type="button"
+  class="floating-ai"
+  id="floating-ai"
+  aria-label="Abrir Kavick AI"
+  title="Conversar com Kavick AI"
+>
+  <span class="floating-ai-icon">✦</span>
+  <span class="floating-ai-pulse"></span>
+</button>
+
+
+<!-- ================= MODAL DE FAVORITOS ================= -->
+<div class="dialog-overlay" id="favorites-dialog" hidden>
+  <div class="dialog favorites-dialog" role="dialog" aria-modal="true" aria-labelledby="favorites-title">
+
+    <div class="dialog-header">
+      <div>
+        <span class="eyebrow">A TUA COLEÇÃO</span>
+        <h2 id="favorites-title">Os meus favoritos</h2>
+      </div>
+
+      <button type="button" class="icon-btn dialog-close" data-close="favorites-dialog" aria-label="Fechar">
+        ✕
+      </button>
+    </div>
+
+    <div class="dialog-body">
+      <div id="favorites-list" class="dialog-product-list">
+        <div class="empty-state">
+          <span>♡</span>
+          <h3>Ainda não tens favoritos</h3>
+          <p>Guarda os teus livros preferidos para os encontrares facilmente.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dialog-footer">
+      <button type="button" class="btn btn-outline dialog-close" data-close="favorites-dialog">
+        Continuar a explorar
+      </button>
+    </div>
+
+  </div>
 </div>
 
+
+<!-- ================= MODAL DO CARRINHO ================= -->
+<div class="dialog-overlay" id="cart-dialog" hidden>
+  <div class="dialog cart-dialog" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+
+    <div class="dialog-header">
+      <div>
+        <span class="eyebrow">OS TEUS PRODUTOS</span>
+        <h2 id="cart-title">Meu carrinho</h2>
+      </div>
+
+      <button type="button" class="icon-btn dialog-close" data-close="cart-dialog" aria-label="Fechar">
+        ✕
+      </button>
+    </div>
+
+    <div class="dialog-body">
+      <div id="cart-list" class="dialog-product-list">
+        <div class="empty-state">
+          <span>🛒</span>
+          <h3>O teu carrinho está vazio</h3>
+          <p>Adiciona livros e outros produtos digitais para continuares.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-summary">
+      <div class="cart-total-line">
+        <span>Total</span>
+        <strong id="cart-total">0 MT</strong>
+      </div>
+
+      <p class="cart-payment-note">
+        Os produtos pagos só poderão ser disponibilizados após confirmação
+        do pagamento pelo sistema.
+      </p>
+
+      <button type="button" class="btn btn-primary btn-full" id="checkout-button">
+        Continuar para pagamento
+      </button>
+
+      <button type="button" class="btn btn-outline btn-full dialog-close" data-close="cart-dialog">
+        Continuar a comprar
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================= MODAL DE CONTA ================= -->
+<div class="dialog-overlay" id="account-dialog" hidden>
+  <div class="dialog account-dialog" role="dialog" aria-modal="true" aria-labelledby="account-title">
+
+    <div class="dialog-header">
+      <div>
+        <span class="eyebrow">ÁREA DO UTILIZADOR</span>
+        <h2 id="account-title">A tua conta</h2>
+      </div>
+
+      <button type="button" class="icon-btn dialog-close" data-close="account-dialog" aria-label="Fechar">
+        ✕
+      </button>
+    </div>
+
+    <div class="dialog-body">
+
+      <div class="account-tabs">
+        <button type="button" class="account-tab active" data-account-tab="login">
+          Entrar
+        </button>
+
+        <button type="button" class="account-tab" data-account-tab="register">
+          Criar conta
+        </button>
+      </div>
+
+      <form id="login-form" class="account-form">
+
+        <div class="form-group">
+          <label for="login-email">E-mail</label>
+          <input
+            type="email"
+            id="login-email"
+            placeholder="O teu e-mail"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Palavra-passe</label>
+          <input
+            type="password"
+            id="login-password"
+            placeholder="A tua palavra-passe"
+            autocomplete="current-password"
+            required
+          >
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Entrar na minha conta
+        </button>
+
+        <p class="account-message" id="login-message" aria-live="polite"></p>
+      </form>
+
+
+      <form id="register-form" class="account-form" hidden>
+
+        <div class="form-group">
+          <label for="register-name">Nome completo</label>
+          <input
+            type="text"
+            id="register-name"
+            placeholder="O teu nome"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="register-email">E-mail</label>
+          <input
+            type="email"
+            id="register-email"
+            placeholder="O teu e-mail"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="register-password">Criar palavra-passe</label>
+          <input
+            type="password"
+            id="register-password"
+            placeholder="Mínimo de 8 caracteres"
+            minlength="8"
+            autocomplete="new-password"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="register-confirm">Confirmar palavra-passe</label>
+          <input
+            type="password"
+            id="register-confirm"
+            placeholder="Repete a palavra-passe"
+            minlength="8"
+            autocomplete="new-password"
+            required
+          >
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Criar a minha conta
+        </button>
+
+        <p class="account-message" id="register-message" aria-live="polite"></p>
+      </form>
+
+      <p class="account-security-note">
+        A autenticação real e o armazenamento seguro das contas precisam
+        de um serviço de backend. Não introduzas palavras-passe reais
+        enquanto essa integração não estiver concluída.
+      </p>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- ================= MODAL DE DETALHES DO LIVRO ================= -->
+<div class="dialog-overlay" id="details-dialog" hidden>
+  <div class="dialog details-dialog" role="dialog" aria-modal="true" aria-labelledby="details-title">
+
+    <div class="dialog-header">
+      <div>
+        <span class="eyebrow">BIBLIOTECA DIGITAL</span>
+        <h2 id="details-title">Detalhes do livro</h2>
+      </div>
+
+      <button type="button" class="icon-btn dialog-close" data-close="details-dialog" aria-label="Fechar">
+        ✕
+      </button>
+    </div>
+
+    <div class="dialog-body">
+      <div id="details-content">
+        <p>Seleciona um livro para consultar os seus detalhes.</p>
+      </div>
+    </div>
+
+    <div class="dialog-footer">
+      <button type="button" class="btn btn-outline dialog-close" data-close="details-dialog">
+        Fechar
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================= MODAL DE PAGAMENTO ================= -->
+<div class="dialog-overlay" id="payment-dialog" hidden>
+  <div class="dialog payment-dialog" role="dialog" aria-modal="true" aria-labelledby="payment-title">
+
+    <div class="dialog-header">
+      <div>
+        <span class="eyebrow">FINALIZAR COMPRA</span>
+        <h2 id="payment-title">Método de pagamento</h2>
+      </div>
+
+      <button type="button" class="icon-btn dialog-close" data-close="payment-dialog" aria-label="Fechar">
+        ✕
+      </button>
+    </div>
+
+    <div class="dialog-body">
+
+      <div class="payment-total">
+        <span>Total a pagar</span>
+        <strong id="payment-total">0 MT</strong>
+      </div>
+
+      <p>Seleciona o método de pagamento pretendido:</p>
+
+      <div class="payment-methods">
+
+        <label class="payment-method">
+          <input type="radio" name="payment-method" value="mpesa">
+          <span class="payment-method-icon mpesa-icon">M</span>
+          <span>
+            <strong>M-Pesa</strong>
+            <small>Pagamento móvel</small>
+          </span>
+        </label>
+
+        <label class="payment-method">
+          <input type="radio" name="payment-method" value="emola">
+          <span class="payment-method-icon emola-icon">e</span>
+          <span>
+            <strong>e-Mola</strong>
+            <small>Pagamento móvel</small>
+          </span>
+        </label>
+
+      </div>
+
+      <div class="form-group">
+        <label for="payment-phone">Número de telefone</label>
+        <input
+          type="tel"
+          id="payment-phone"
+          placeholder="+258 8XXXXXXXX"
+        >
+      </div>
+
+      <p class="payment-security-note">
+        A confirmação e o processamento do pagamento dependem da integração
+        com um gateway autorizado. Esta janela ainda não realiza cobranças.
+      </p>
+
+      <button type="button" class="btn btn-primary btn-full" id="confirm-payment">
+        Confirmar método de pagamento
+      </button>
+
+      <p id="payment-message" class="account-message" aria-live="polite"></p>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- ================= NOTIFICAÇÕES ================= -->
+<div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+
+<!-- ================= FIM DA ESTRUTURA HTML ================= --><!-- ================= JAVASCRIPT KAVICKSTOREMZ V8.0 ================= -->
 <script>
-'use strict';
+"use strict";
 
-/* CARROSSEL */
-let slideIndex=0;
-let slideTimer;
-const slides=[...document.querySelectorAll('.slide')];
-const dots=[...document.querySelectorAll('.dot')];
+/* ================= CONFIGURAÇÕES ================= */
 
-function showSlide(i){
- if(!slides.length)return;
- slideIndex=(i+slides.length)%slides.length;
- slides.forEach((s,n)=>s.classList.toggle('active',n===slideIndex));
- dots.forEach((d,n)=>d.classList.toggle('active',n===slideIndex));
- resetTimer();
-}
-function moveSlide(dir){showSlide(slideIndex+dir)}
-function resetTimer(){
- clearInterval(slideTimer);
- if(slides.length>1){
-  slideTimer=setInterval(()=>{
-   slideIndex=(slideIndex+1)%slides.length;
-   slides.forEach((s,n)=>s.classList.toggle('active',n===slideIndex));
-   dots.forEach((d,n)=>d.classList.toggle('active',n===slideIndex));
-  },5500);
- }
-}
-resetTimer();
+const KAVICK_CONFIG = {
+  aiWorker: "https://kavick-ai.kavickstoremz2.workers.dev",
+  currency: "MT",
+  storageFavorites: "kavick_v8_favorites",
+  storageCart: "kavick_v8_cart"
+};
 
-/* NOTIFICAÇÕES */
-let toastTimer;
-function toast(message){
- const el=document.getElementById('toast');
- if(!el)return;
- el.textContent=message;
- el.style.display='block';
- clearTimeout(toastTimer);
- toastTimer=setTimeout(()=>el.style.display='none',3200);
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+
+let favorites = loadStorage(KAVICK_CONFIG.storageFavorites, []);
+let cart = loadStorage(KAVICK_CONFIG.storageCart, []);
+let aiMessages = [];
+
+
+/* ================= ARMAZENAMENTO ================= */
+
+function loadStorage(key, fallback) {
+  try {
+    const value = JSON.parse(localStorage.getItem(key));
+    return value ?? fallback;
+  } catch {
+    return fallback;
+  }
 }
 
-/* ESTADO DA LOJA */
-let activeFilter='none';
-let activeArea='all';
-let showOnlyFavorites=false;
-let cart=[];
-let favorites=[];
-
-/* NAVEGAÇÃO */
-function goHome(){
- document.querySelectorAll('.overlay.open').forEach(m=>m.classList.remove('open'));
- document.body.style.overflow='';
- document.getElementById('catalogo')?.classList.remove('catalog-open');
- activeFilter='none';
- activeArea='all';
- showOnlyFavorites=false;
- const search=document.getElementById('search');
- if(search)search.value='';
- const area=document.getElementById('area-filter');
- if(area)area.value='all';
- updateCatalog();
- window.scrollTo({top:0,behavior:'smooth'});
+function saveStorage(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    showToast("Não foi possível guardar os dados neste navegador.");
+  }
 }
 
-/* MODAIS */
-function openModal(id){
- const modal=document.getElementById(id);
- if(!modal)return;
- modal.classList.add('open');
- document.body.style.overflow='hidden';
-}
-function closeModal(id){
- const modal=document.getElementById(id);
- if(!modal)return;
- modal.classList.remove('open');
- if(!document.querySelector('.overlay.open'))document.body.style.overflow='';
+
+/* ================= NOTIFICAÇÕES ================= */
+
+function showToast(message, type = "info") {
+  const container = $("#toast-container");
+  if (!container) return;
+
+  const toast = document.createElement("div");
+  toast.className = `toast toast-${type}`;
+  toast.textContent = message;
+
+  container.appendChild(toast);
+
+  setTimeout(() => {
+    toast.classList.add("toast-hide");
+    setTimeout(() => toast.remove(), 300);
+  }, 3000);
 }
 
-/* TEXTO SEGURO */
-function safeText(value){
- return String(value).replace(/[&<>"']/g,c=>({
- '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
- }[c]));
+
+/* ================= MODAIS ================= */
+
+function openDialog(id) {
+  const dialog = document.getElementById(id);
+  if (!dialog) return;
+
+  dialog.hidden = false;
+  document.body.classList.add("dialog-open");
 }
 
-/* CATÁLOGO */
-const bookGrid=document.getElementById('books');
+function closeDialog(id) {
+  const dialog = document.getElementById(id);
+  if (!dialog) return;
 
-function allBooks(){
- return [...document.querySelectorAll('.bookcard')];
-}
-function bookName(card){
- return card.querySelector('h3')?.textContent.trim()||'Livro';
-}
-function bookPrice(card){
- const match=(card.querySelector('.price')?.textContent||'').match(/[\d.,]+/);
- return match?Number(match[0].replace(',','.')):null;
-}
-function setArea(value){
- activeArea=value;
- updateCatalog();
-}
-function sortCatalog(mode){
- const cards=allBooks();
- cards.sort((a,b)=>{
-  if(mode==='az')return bookName(a).localeCompare(bookName(b),'pt');
-  if(mode==='za')return bookName(b).localeCompare(bookName(a),'pt');
-  const pa=bookPrice(a),pb=bookPrice(b);
-  if(mode==='price-low')return(pa??Infinity)-(pb??Infinity);
-  if(mode==='price-high')return(pb??-Infinity)-(pa??-Infinity);
-  return 0;
- });
- cards.forEach(card=>bookGrid.appendChild(card));
- updateCatalog();
-}function setFilter(filter){
- activeFilter=filter;
- showOnlyFavorites=false;
- const welcome=document.getElementById('catalog-welcome');
- if(welcome)welcome.style.display='none';
- document.querySelectorAll('.filter').forEach(btn=>{
-  btn.classList.toggle('active',btn.dataset.filter===filter);
- });
- const section=document.getElementById('catalogo');
- if(section)section.classList.add('catalog-open');
- updateCatalog();
- if(section)section.scrollIntoView({behavior:'smooth',block:'start'});
+  dialog.hidden = true;
+
+  if (!$(".dialog-overlay:not([hidden])")) {
+    document.body.classList.remove("dialog-open");
+  }
 }
 
-function updateCatalog(){
- const query=(document.getElementById('search')?.value||'').trim().toLowerCase();
- let visible=0;
- allBooks().forEach(card=>{
-  const category=card.dataset.category||'';
-  const search=(card.dataset.search||'')+' '+bookName(card);
-  const categoryOK=activeFilter==='none'||activeFilter==='all'||category===activeFilter;
-  const areaOK=activeArea==='all'||search.toLowerCase().includes(activeArea.toLowerCase());
-  const queryOK=!query||search.toLowerCase().includes(query);
-  const favoriteOK=!showOnlyFavorites||favorites.includes(bookName(card));
-  const show=categoryOK&&areaOK&&queryOK&&favoriteOK;
-  card.style.display=show?'':'none';
-  if(show)visible++;
- });
- const count=document.getElementById('catalog-count');
- if(count)count.textContent=visible+' livro(s) encontrado(s)';
- const empty=document.getElementById('empty-books');
- if(empty)empty.hidden=visible!==0;
-}
-
-document.getElementById('search')?.addEventListener('input',()=>{
- if(activeFilter==='none')activeFilter='all';
- const welcome=document.getElementById('catalog-welcome');
- if(welcome)welcome.style.display='none';
- updateCatalog();
+$$("[data-close]").forEach(button => {
+  button.addEventListener("click", () => {
+    closeDialog(button.dataset.close);
+  });
 });
 
-/* DETALHES */
-function showBookDetails(card){
- if(!card)return;
- const name=bookName(card);
- const category=card.dataset.category||'Material digital';
- const price=card.querySelector('.price')?.textContent||'Preço a definir';
- const content=document.getElementById('detail-content');
- content.innerHTML=`
- <div class="kicker">BIBLIOTECA KAVICKSTOREMZ</div>
- <h2>${safeText(name)}</h2>
- <p><strong>Categoria:</strong> ${safeText(category)}</p>
- <p><strong>Preço:</strong> ${safeText(price)}</p>
- <p>Este material faz parte do catálogo digital em preparação da KavickStoreMz.</p>
- <p>Antes da compra, confirma a descrição, o conteúdo, o formato e o preço final do livro.</p>
- <button class="btn primary" onclick="addToCartTitle('${safeText(name).replace(/'/g,"\\'")}')">＋ Adicionar ao carrinho</button>
- <p class="notice">A compra e o download só serão disponibilizados depois da ativação e validação do sistema de pagamentos.</p>`;
- openModal('detail-modal');
-}
-
-/* FAVORITOS */
-function toggleFavorite(card){
- if(!card)return;
- const name=bookName(card);
- if(favorites.includes(name)){
-  favorites=favorites.filter(x=>x!==name);
-  toast('Livro removido dos favoritos.');
- }else{
-  favorites.push(name);
-  toast('Livro guardado nos favoritos.');
- }
- const btn=card.querySelector('[data-action="favorite"]');
- if(btn)btn.textContent=favorites.includes(name)?'♥ Guardado':'♡ Guardar';
- updateCatalog();
-}
-
-function showFavorites(){
- const content=document.getElementById('favorites-content');
- if(!content)return;
- const items=favorites.map(name=>`
- <div class="cart-row">
- <span>${safeText(name)}</span>
- <button class="btn secondary" onclick="removeFavorite('${safeText(name).replace(/'/g,"\\'")}')">Remover</button>
- </div>`).join('');
- content.innerHTML=`
- <div class="kicker">A TUA LISTA</div><h2>Os meus favoritos</h2>
- ${items||'<p>Ainda não guardaste nenhum livro.</p>'}
- <button class="btn primary" onclick="showFavoritesInCatalog()">Ver no catálogo</button>`;
- openModal('favorites-modal');
-}
-function removeFavorite(name){
- favorites=favorites.filter(x=>x!==name);
- allBooks().forEach(card=>{
-  if(bookName(card)===name){
-   const btn=card.querySelector('[data-action="favorite"]');
-   if(btn)btn.textContent='♡ Guardar';
-  }
- });
- showFavorites();
-}
-function showFavoritesInCatalog(){
- closeModal('favorites-modal');
- activeFilter='all';
- showOnlyFavorites=true;
- document.getElementById('catalog-welcome').style.display='none';
- updateCatalog();
- document.getElementById('catalogo').scrollIntoView({behavior:'smooth'});
-}
-
-/* CARRINHO */
-function addToCartTitle(name){
- const card=allBooks().find(c=>bookName(c)===name);
- if(!card)return;
- if(cart.includes(name)){
-  toast('Este livro já está no carrinho.');
-  return;
- }
- cart.push(name);
- updateCartCount();
- toast('Livro adicionado ao carrinho.');
-}
-function updateCartCount(){
- const count=document.getElementById('cart-count');
- if(count)count.textContent=cart.length;
-}
-function removeFromCart(name){
- cart=cart.filter(x=>x!==name);
- updateCartCount();
- openCart();
-}
-function openCart(){
- const content=document.getElementById('cart-content');
- if(!content)return;
- const rows=cart.map(name=>`
- <div class="cart-row">
- <span>${safeText(name)}</span>
- <span>Preço a confirmar</span>
- <button class="btn secondary" onclick="removeFromCart('${safeText(name).replace(/'/g,"\\'")}')">Remover</button>
- </div>`).join('');
- content.innerHTML=`
- <div class="kicker">A TUA COMPRA</div><h2>O meu carrinho</h2>
- ${rows||'<p>O teu carrinho está vazio.</p>'}
- <div class="cart-total"><strong>Total:</strong><strong>A calcular</strong></div>
- <p class="notice">Os preços individuais ainda estão por definir. O checkout e os pagamentos M-Pesa/e-Mola ainda não estão ativos.</p>
- <button class="btn primary" onclick="toast('O checkout será ativado após a integração do gateway de pagamento.')">Continuar para pagamento</button>`;
- openModal('cart-modal');
-}
-
-/* BOTÕES DOS LIVROS */
-document.getElementById('books')?.addEventListener('click',event=>{
- const btn=event.target.closest('button[data-action]');
- if(!btn)return;
- const card=btn.closest('.bookcard');
- if(!card)return;
- const action=btn.dataset.action;
- if(action==='details')showBookDetails(card);
- if(action==='favorite')toggleFavorite(card);
- if(action==='cart')addToCartTitle(bookName(card));
-});/* KAVICK AI — LIGAÇÃO AO WORKER */
-const KAVICK_AI_ENDPOINT='https://kavick-ai.kavickstoremz2.workers.dev';
-
-function toggleKavickChat(force){
- const chat=document.getElementById('kavick-chat');
- const button=document.getElementById('floating-ai');
- if(!chat||!button)return;
- const shouldOpen=typeof force==='boolean'?force:!chat.classList.contains('ai-floating-open');
- chat.classList.toggle('ai-floating-open',shouldOpen);
- button.setAttribute('aria-expanded',String(shouldOpen));
- button.setAttribute('aria-label',shouldOpen?'Fechar Kavick AI':'Abrir Kavick AI');
- button.textContent=shouldOpen?'×':'✦';
- if(shouldOpen){
-  setTimeout(()=>document.getElementById('kavick-input')?.focus(),150);
- }
-}
-
-document.addEventListener('keydown',event=>{
- if(event.key==='Escape'){
-  toggleKavickChat(false);
-  document.querySelectorAll('.overlay.open').forEach(modal=>closeModal(modal.id));
- }
+$$(".dialog-overlay").forEach(overlay => {
+  overlay.addEventListener("click", event => {
+    if (event.target === overlay) {
+      closeDialog(overlay.id);
+    }
+  });
 });
 
-(function initKavickAI(){
- const form=document.getElementById('kavick-form');
- const input=document.getElementById('kavick-input');
- const list=document.getElementById('kavick-messages');
- const send=document.getElementById('kavick-send');
- const status=document.getElementById('kavick-status');
- if(!form||!input||!list||!send||!status)return;
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    $$(".dialog-overlay:not([hidden])").forEach(dialog => {
+      closeDialog(dialog.id);
+    });
+  }
+});
 
- const history=[];
 
- function addMessage(role,content,extra=''){
-  const item=document.createElement('div');
-  item.className='bubble '+(role==='user'?'user':'assistant')+(extra?' '+extra:'');
-  item.textContent=content;
-  list.appendChild(item);
-  list.scrollTop=list.scrollHeight;
-  return item;
- }
+/* ================= IDENTIFICAÇÃO DOS LIVROS ================= */
 
- form.addEventListener('submit',async event=>{
-  event.preventDefault();
-  const question=input.value.trim();
-  if(!question)return;
+function getBookCard(buttonOrCard) {
+  return buttonOrCard.closest(".book-card, .book-card-item, [data-title]");
+}
 
-  if(!navigator.onLine){
-   addMessage('assistant','Parece que estás sem internet. Verifica a ligação e tenta novamente.','error');
-   return;
+function getBookData(card) {
+  if (!card) return null;
+
+  const title =
+    card.dataset.title ||
+    $(".book-title", card)?.textContent?.trim() ||
+    $("h3", card)?.textContent?.trim() ||
+    "Livro digital";
+
+  const priceElement =
+    $(".book-price", card) ||
+    $(".price", card) ||
+    $(".book-card-price", card);
+
+  const priceText = (
+    card.dataset.price ||
+    priceElement?.textContent ||
+    ""
+  ).trim();
+
+  const free =
+    card.dataset.type === "gratuito" ||
+    /gratuito|grátis|free/i.test(priceText);
+
+  const priceMatch = priceText.replace(/\s/g, "").match(/(\d+(?:[.,]\d+)?)/);
+
+  const price = free
+    ? 0
+    : priceMatch
+      ? Number(priceMatch[1].replace(",", "."))
+      : null;
+
+  const id =
+    card.dataset.id ||
+    [title, card.dataset.class || "", card.dataset.subject || ""].join("|");
+
+  return {
+    id,
+    title,
+    price,
+    priceText: free ? "Gratuito" : price === null ? "Preço a definir" : `${price} MT`,
+    type: free ? "gratuito" : "pago",
+    className: card.dataset.class || "",
+    subject: card.dataset.subject || "",
+    element: card
+  };
+}
+
+
+/* ================= FAVORITOS ================= */
+
+function isFavorite(id) {
+  return favorites.some(item => item.id === id);
+}
+
+function updateFavoriteButtons() {
+  $$(".book-card [data-action='favorite'], .book-card-item [data-action='favorite'], [data-title] [data-action='favorite']").forEach(button => {
+    const card = getBookCard(button);
+    const book = getBookData(card);
+    if (!book) return;
+
+    const active = isFavorite(book.id);
+
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+    button.textContent = active ? "♥" : "♡";
+    button.title = active ? "Remover dos favoritos" : "Adicionar aos favoritos";
+  });
+}
+
+function updateFavoriteCount() {
+  const count = $("#favorites-count");
+  if (count) count.textContent = favorites.length;
+
+  updateFavoriteButtons();
+}
+
+function addFavorite(card) {
+  const book = getBookData(card);
+  if (!book) return;
+
+  if (isFavorite(book.id)) {
+    favorites = favorites.filter(item => item.id !== book.id);
+    showToast("Livro removido dos favoritos.");
+  } else {
+    favorites.push({
+      id: book.id,
+      title: book.title,
+      price: book.price,
+      priceText: book.priceText,
+      className: book.className,
+      subject: book.subject
+    });
+    showToast("Livro guardado nos favoritos.");
   }
 
-  addMessage('user',question);
-  history.push({role:'user',content:question});
-  input.value='';
-  send.disabled=true;
-  status.textContent='· a pensar…';
+  saveStorage(KAVICK_CONFIG.storageFavorites, favorites);
+  updateFavoriteCount();
+  renderFavorites();
+}
 
-  try{
-   const response=await fetch(KAVICK_AI_ENDPOINT,{
-    method:'POST',
-    headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({messages:history.slice(-20)})
-   });
+function renderFavorites() {
+  const list = $("#favorites-list");
+  if (!list) return;
 
-   let data={};
-   try{data=await response.json()}catch(error){}
+  list.replaceChildren();
 
-   if(!response.ok){
-    throw new Error(data.error||'O servidor não conseguiu responder.');
-   }
-
-   if(typeof data.reply!=='string'||!data.reply.trim()){
-    throw new Error('A Kavick AI recebeu uma resposta inválida.');
-   }
-
-   history.push({role:'assistant',content:data.reply});
-   addMessage('assistant',data.reply);
-   status.textContent='· online';
-
-  }catch(error){
-   const message=error instanceof TypeError
-    ?'Não foi possível ligar à Kavick AI. Verifica a internet ou tenta novamente.'
-    :(error.message||'Ocorreu um erro na comunicação.');
-
-   addMessage('assistant',message,'error');
-   if(history.length&&history[history.length-1].role==='user')history.pop();
-   status.textContent='· ligação indisponível';
-
-  }finally{
-   send.disabled=false;
-   input.focus();
+  if (!favorites.length) {
+    list.innerHTML = `
+      <div class="empty-state">
+        <span>♡</span>
+        <h3>Ainda não tens favoritos</h3>
+        <p>Guarda os teus livros preferidos para os encontrares facilmente.</p>
+      </div>
+    `;
+    return;
   }
- });
+
+  favorites.forEach(book => {
+    const item = document.createElement("div");
+    item.className = "dialog-product";
+
+    const info = document.createElement("div");
+    info.className = "dialog-product-info";
+
+    const title = document.createElement("strong");
+    title.textContent = book.title;
+
+    const price = document.createElement("small");
+    price.textContent = book.priceText;
+
+    info.append(title, price);
+
+    const actions = document.createElement("div");
+    actions.className = "dialog-product-actions";
+
+    const add = document.createElement("button");
+    add.type = "button";
+    add.className = "btn btn-outline";
+    add.textContent = "Adicionar";
+    add.addEventListener("click", () => {
+      const original = findBookCard(book.id);
+      if (original) addToCart(original);
+      else showToast("Livro não encontrado no catálogo.");
+    });
+
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "icon-btn";
+    remove.textContent = "♥";
+    remove.title = "Remover dos favoritos";
+    remove.addEventListener("click", () => {
+      favorites = favorites.filter(item => item.id !== book.id);
+      saveStorage(KAVICK_CONFIG.storageFavorites, favorites);
+      updateFavoriteCount();
+      renderFavorites();
+    });
+
+    actions.append(add, remove);
+    item.append(info, actions);
+    list.appendChild(item);
+  });
+}
+
+function findBookCard(id) {
+  return $$("[data-title]").find(card => getBookData(card)?.id === id);
+}
+
+
+/* ================= CARRINHO ================= */
+
+function addToCart(card) {
+  const book = getBookData(card);
+  if (!book) return;
+
+  if (cart.some(item => item.id === book.id)) {
+    showToast("Este livro já está no teu carrinho.");
+    return;
+  }
+
+  cart.push({
+    id: book.id,
+    title: book.title,
+    price: book.price,
+    priceText: book.priceText,
+    type: book.type
+  });
+
+  saveStorage(KAVICK_CONFIG.storageCart, cart);
+  updateCart();
+  showToast("Livro adicionado ao carrinho.");
+}
+
+function removeFromCart(id) {
+  cart = cart.filter(item => item.id !== id);
+  saveStorage(KAVICK_CONFIG.storageCart, cart);
+  updateCart();
+}
+
+function calculateCartTotal() {
+  if (cart.some(item => item.price === null)) return null;
+
+  return cart.reduce((total, item) => total + item.price, 0);
+}
+
+function formatMoney(value) {
+  if (value === null) return "A definir";
+  return `${value.toLocaleString("pt-PT")} ${KAVICK_CONFIG.currency}`;
+}
+
+function updateCart() {
+  const count = $("#cart-count");
+  const list = $("#cart-list");
+  const totalElement = $("#cart-total");
+
+  if (count) count.textContent = cart.length;
+
+  if (list) {
+    list.replaceChildren();
+
+    if (!cart.length) {
+      list.innerHTML = `
+        <div class="empty-state">
+          <span>🛒</span>
+          <h3>O teu carrinho está vazio</h3>
+          <p>Adiciona livros e outros produtos digitais para continuares.</p>
+        </div>
+      `;
+    } else {
+      cart.forEach(book => {
+        const item = document.createElement("div");
+        item.className = "dialog-product";
+
+        const info = document.createElement("div");
+        info.className = "dialog-product-info";
+
+        const title = document.createElement("strong");
+        title.textContent = book.title;
+
+        const price = document.createElement("small");
+        price.textContent = book.priceText;
+
+        info.append(title, price);
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "icon-btn";
+        remove.textContent = "✕";
+        remove.title = "Remover do carrinho";
+        remove.addEventListener("click", () => removeFromCart(book.id));
+
+        item.append(info, remove);
+        list.appendChild(item);
+      });
+    }
+  }
+
+  if (totalElement) {
+    totalElement.textContent = formatMoney(calculateCartTotal());
+  }
+}
+
+
+/* ================= DETALHES DOS LIVROS ================= */
+
+function showBookDetails(card) {
+  const book = getBookData(card);
+  if (!book) return;
+
+  const content = $("#details-content");
+  if (!content) return;
+
+  content.replaceChildren();
+
+  const heading = document.createElement("h3");
+  heading.textContent = book.title;
+
+  const category = document.createElement("p");
+  category.textContent = book.className
+    ? `Classe: ${book.className}`
+    : "Material digital";
+
+  const subject = document.createElement("p");
+  subject.textContent = book.subject
+    ? `Disciplina: ${book.subject}`
+    : "";
+
+  const price = document.createElement("p");
+  price.textContent = `Preço: ${book.priceText}`;
+
+  const description = document.createElement("p");
+  description.textContent =
+    "Consulta as informações deste material na biblioteca KavickStoreMz. A disponibilidade do PDF depende da publicação e da confirmação de acesso.";
+
+  content.append(heading, category, subject, price, description);
+
+  const addButton = document.createElement("button");
+  addButton.type = "button";
+  addButton.className = "btn btn-primary";
+  addButton.textContent = "Adicionar ao carrinho";
+  addButton.addEventListener("click", () => {
+    addToCart(card);
+    closeDialog("details-dialog");
+  });
+
+  content.appendChild(addButton);
+  openDialog("details-dialog");
+}
+
+
+/* ================= EVENTOS DO CATÁLOGO ================= */
+
+document.addEventListener("click", event => {
+  const actionButton = event.target.closest("[data-action]");
+  if (!actionButton) return;
+
+  const card = getBookCard(actionButton);
+  if (!card) return;
+
+  const action = actionButton.dataset.action;
+
+  if (action === "favorite") {
+    addFavorite(card);
+  }
+
+  if (action === "cart") {
+    addToCart(card);
+  }
+
+  if (action === "details") {
+    showBookDetails(card);
+  }
+});
+
+
+/* ================= ABRIR JANELAS ================= */
+
+$("#favorites-open")?.addEventListener("click", () => {
+  renderFavorites();
+  openDialog("favorites-dialog");
+});
+
+$("#cart-open")?.addEventListener("click", () => {
+  updateCart();
+  openDialog("cart-dialog");
+});
+
+$("#account-open")?.addEventListener("click", () => {
+  openDialog("account-dialog");
+});
+
+$("#footer-account")?.addEventListener("click", () => openDialog("account-dialog"));
+$("#footer-favorites")?.addEventListener("click", () => {
+  renderFavorites();
+  openDialog("favorites-dialog");
+});
+$("#footer-cart")?.addEventListener("click", () => {
+  updateCart();
+  openDialog("cart-dialog");
+});
+
+
+/* ================= FILTROS DO CATÁLOGO ================= */
+
+let activeCategory = "todos";
+let activeFilter = "todos";
+
+function filterBooks() {
+  const search = ($("#book-search")?.value || "").trim().toLowerCase();
+  const cards = $$("[data-title]").filter(card =>
+    card.matches(".book-card, .book-card-item") ||
+    card.querySelector("[data-action]")
+  );
+
+  let visible = 0;
+
+  cards.forEach(card => {
+    const book = getBookData(card);
+    if (!book) return;
+
+    const title = book.title.toLowerCase();
+    const subject = book.subject.toLowerCase();
+    const className = String(book.className).toLowerCase();
+    const text = card.textContent.toLowerCase();
+
+    const categoryMatch =
+      activeCategory === "todos" ||
+      (activeCategory === "universidade"
+        ? /universidade|universitário|faculdade/i.test(className + " " + text)
+        : className === activeCategory);
+
+    const filterMatch =
+      activeFilter === "todos" ||
+      (activeFilter === "gratuito" && book.type === "gratuito") ||
+      (activeFilter === "pago" && book.type === "pago") ||
+      (activeFilter === "matematica" && /matem/i.test(subject + " " + title)) ||
+      (activeFilter === "portugues" && /portugu/i.test(subject + " " + title)) ||
+      (activeFilter === "ciencias" && /biologia|física|química|ciências/i.test(subject + " " + title));
+
+    const searchMatch =
+      !search ||
+      title.includes(search) ||
+      subject.includes(search) ||
+      text.includes(search);
+
+    const show = categoryMatch && filterMatch && searchMatch;
+    card.hidden = !show;
+
+    if (show) visible++;
+  });
+
+  const empty = $("#no-books");
+  if (empty) empty.hidden = visible !== 0;
+}
+
+$$("[data-category]").forEach(button => {
+  button.addEventListener("click", () => {
+    activeCategory = button.dataset.category;
+
+    $$("[data-category]").forEach(item => {
+      item.classList.toggle("active", item === button);
+    });
+
+    filterBooks();
+  });
+});
+
+$$("[data-filter]").forEach(button => {
+  button.addEventListener("click", () => {
+    activeFilter = button.dataset.filter;
+
+    $$("[data-filter]").forEach(item => {
+      item.classList.toggle("active", item === button);
+    });
+
+    filterBooks();
+  });
+});
+
+$("#book-search")?.addEventListener("input", filterBooks);
+
+
+/* ================= CARROSSEL PRINCIPAL ================= */
+
+(function initCarousel() {
+  const carousel = $("#main-carousel");
+  if (!carousel) return;
+
+  const slides = $$(".hero-slide", carousel);
+  if (!slides.length) return;
+
+  let current = 0;
+
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === current);
+      slide.setAttribute("aria-hidden", String(i !== current));
+    });
+
+    const dots = $("#carousel-dots");
+    if (dots) {
+      $$(".carousel-dot", dots).forEach((dot, i) => {
+        dot.classList.toggle("active", i === current);
+      });
+    }
+  }
+
+  $("#slide-prev")?.addEventListener("click", () => showSlide(current - 1));
+  $("#slide-next")?.addEventListener("click", () => showSlide(current + 1));
+
+  const dots = $("#carousel-dots");
+  if (dots && !dots.children.length) {
+    slides.forEach((_, i) => {
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "carousel-dot";
+      dot.setAttribute("aria-label", `Abrir slide ${i + 1}`);
+      dot.addEventListener("click", () => showSlide(i));
+      dots.appendChild(dot);
+    });
+  } else if (dots) {
+    $$(".carousel-dot", dots).forEach((dot, i) => {
+      dot.addEventListener("click", () => showSlide(i));
+    });
+  }
+
+  showSlide(0);
 })();
 
-/* CONTA — PRÉVIA ATÉ EXISTIR AUTENTICAÇÃO SEGURA */
-function openAccount(){
- const content=document.getElementById('account-content');
- if(!content)return;
 
- content.innerHTML=`
- <div class="kicker">ÁREA DO CLIENTE</div>
- <h2>A tua conta KavickStoreMz</h2>
- <p>Estamos a preparar o sistema de contas e acesso seguro.</p>
- <label>Nome completo
- <input type="text" id="account-name" placeholder="O teu nome completo">
- </label>
- <label>Email
- <input type="email" id="account-email" placeholder="nome@email.com">
- </label>
- <p class="notice">O registo e a autenticação ainda não estão ativos. Não introduzas palavras-passe nesta prévia.</p>
- <button class="btn primary" onclick="toast('O registo será ativado quando a autenticação segura estiver ligada.')">Continuar</button>`;
- openModal('account-modal');
+/* ================= CURSOS ================= */
+
+const courses = {
+  matematica: {
+    title: "Matemática essencial",
+    lessons: [
+      {
+        title: "Aula 1 — Números e operações",
+        content: "Os números permitem representar quantidades. As quatro operações fundamentais são adição, subtração, multiplicação e divisão."
+      },
+      {
+        title: "Aula 2 — Frações",
+        content: "Uma fração representa uma parte de um todo. Por exemplo, 1/2 significa uma parte de duas partes iguais."
+      },
+      {
+        title: "Aula 3 — Equações simples",
+        content: "Uma equação é uma igualdade que contém uma incógnita. Exemplo: x + 3 = 7. Subtraindo 3 dos dois lados, obtemos x = 4."
+      }
+    ]
+  },
+
+  informatica: {
+    title: "Informática básica",
+    lessons: [
+      {
+        title: "Aula 1 — O que é um computador?",
+        content: "Um computador é um dispositivo eletrónico que recebe, processa, armazena e apresenta informação."
+      },
+      {
+        title: "Aula 2 — Hardware e software",
+        content: "Hardware corresponde aos componentes físicos. Software corresponde aos programas e instruções utilizados pelo computador."
+      },
+      {
+        title: "Aula 3 — Internet e segurança",
+        content: "A internet liga dispositivos e permite partilhar informação. Protege as tuas contas com palavras-passe fortes e nunca partilhes códigos de acesso."
+      }
+    ]
+  },
+
+  carreira: {
+    title: "Preparação profissional",
+    lessons: [
+      {
+        title: "Aula 1 — O currículo",
+        content: "Um currículo apresenta as tuas informações de contacto, formação, competências e experiência profissional."
+      },
+      {
+        title: "Aula 2 — Preparação para entrevistas",
+        content: "Pesquisa a instituição, prepara respostas claras e apresenta exemplos concretos das tuas competências."
+      },
+      {
+        title: "Aula 3 — Comunicação profissional",
+        content: "Utiliza uma linguagem clara, respeitosa e objetiva em e-mails, entrevistas e documentos profissionais."
+      }
+    ]
+  }
+};
+
+$$(".course-open").forEach(button => {
+  button.addEventListener("click", () => {
+    const course = courses[button.dataset.course];
+    if (!course) return;
+
+    const title = $("#course-detail-title");
+    const content = $("#course-detail-content");
+    const panel = $("#course-detail");
+
+    title.textContent = course.title;
+    content.replaceChildren();
+
+    course.lessons.forEach((lesson, index) => {
+      const article = document.createElement("article");
+      article.className = "course-lesson";
+
+      const heading = document.createElement("h4");
+      heading.textContent = lesson.title;
+
+      const paragraph = document.createElement("p");
+      paragraph.textContent = lesson.content;
+
+      article.append(heading, paragraph);
+      content.appendChild(article);
+    });
+
+    panel.hidden = false;
+    panel.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
+
+$("#course-close")?.addEventListener("click", () => {
+  $("#course-detail").hidden = true;
+});
+
+
+/* ================= CRIADOR DE CV ================= */
+
+function safeText(value) {
+  return String(value || "").trim();
 }
 
-/* PLANOS */
-function selectPlan(plan){
- toast('Plano '+plan+' selecionado. A subscrição será ativada após a integração de pagamentos.');
+function createCVSection(title, value) {
+  if (!value) return "";
+
+  const section = document.createElement("section");
+  section.className = "cv-generated-section";
+
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+
+  const paragraph = document.createElement("p");
+  paragraph.textContent = value;
+
+  section.append(heading, paragraph);
+  return section;
 }
 
-/* CRIAÇÃO DE CV */
-function startCV(){
- const content=document.getElementById('detail-content');
- if(!content)return;
+$("#cv-form")?.addEventListener("submit", event => {
+  event.preventDefault();
 
- content.innerHTML=`
- <div class="kicker">KAVICK CV BUILDER</div>
- <h2>Vamos preparar o teu CV</h2>
- <p>Prepara as informações necessárias para um currículo profissional.</p>
- <label>Nome completo
- <input id="cv-name" placeholder="Nome completo">
- </label>
- <label>Email
- <input id="cv-email" type="email" placeholder="O teu email">
- </label>
- <label>Área profissional pretendida
- <input id="cv-area" placeholder="Ex.: Informática, Contabilidade...">
- </label>
- <label>Formação académica
- <textarea id="cv-education" rows="3" placeholder="Escreve a tua formação"></textarea>
- </label>
- <label>Experiência profissional
- <textarea id="cv-experience" rows="3" placeholder="Descreve a tua experiência, se tiveres"></textarea>
- </label>
- <button class="btn primary" onclick="prepareCV()">Preparar informações</button>
- <p class="notice">Esta é uma prévia do formulário. A criação e exportação automática do CV serão ativadas numa fase posterior.</p>`;
- openModal('detail-modal');
+  const name = safeText($("#cv-name")?.value);
+
+  if (!name) {
+    showToast("Introduz o teu nome completo.");
+    return;
+  }
+
+  const output = $("#cv-output");
+  output.replaceChildren();
+
+  const header = document.createElement("div");
+  header.className = "cv-generated-header";
+
+  const heading = document.createElement("h2");
+  heading.textContent = name;
+
+  const profession = document.createElement("p");
+  profession.textContent = safeText($("#cv-profession")?.value) || "Candidato";
+
+  const contact = document.createElement("p");
+  contact.textContent = [
+    safeText($("#cv-email")?.value),
+    safeText($("#cv-phone")?.value),
+    safeText($("#cv-location")?.value)
+  ].filter(Boolean).join(" | ");
+
+  header.append(heading, profession, contact);
+  output.appendChild(header);
+
+  const sections = [
+    ["Perfil profissional", $("#cv-summary")?.value],
+    ["Formação académica", $("#cv-education")?.value],
+    ["Experiência profissional", $("#cv-experience")?.value],
+    ["Competências", $("#cv-skills")?.value],
+    ["Idiomas", $("#cv-languages")?.value]
+  ];
+
+  sections.forEach(([title, value]) => {
+    const section = createCVSection(title, safeText(value));
+    if (section) output.appendChild(section);
+  });
+
+  const printButton = document.createElement("button");
+  printButton.type = "button";
+  printButton.className = "btn btn-primary cv-print-button";
+  printButton.textContent = "Imprimir ou guardar em PDF";
+  printButton.addEventListener("click", () => window.print());
+
+  output.appendChild(printButton);
+
+  showToast("Pré-visualização do currículo criada.");
+  output.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+
+/* ================= KAVICK AI ================= */
+
+function addAIMessage(text, sender = "assistant") {
+  const windowChat = $("#ai-chat-window");
+  if (!windowChat) return;
+
+  const message = document.createElement("div");
+  message.className = `chat-message ${sender}`;
+
+  const avatar = document.createElement("div");
+  avatar.className = "chat-avatar";
+  avatar.textContent = sender === "assistant" ? "✦" : "●";
+
+  const bubble = document.createElement("div");
+  bubble.className = "chat-bubble";
+  bubble.textContent = text;
+
+  message.append(avatar, bubble);
+  windowChat.appendChild(message);
+  windowChat.scrollTop = windowChat.scrollHeight;
 }
 
-function prepareCV(){
- const name=document.getElementById('cv-name')?.value.trim();
- const email=document.getElementById('cv-email')?.value.trim();
- const area=document.getElementById('cv-area')?.value.trim();
+async function sendAIMessage(text) {
+  const message = text.trim();
+  if (!message) return;
 
- if(!name||!email||!area){
-  toast('Preenche o nome, email e área profissional.');
-  return;
- }
- if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
-  toast('Introduz um email válido.');
-  return;
- }
- toast('Informações preenchidas. A geração automática do CV ainda será ativada.');
+  const input = $("#ai-message-input");
+  const sendButton = $("#ai-send");
+  const status = $("#ai-status");
+
+  addAIMessage(message, "user");
+
+  aiMessages.push({
+    role: "user",
+    content: message
+  });
+
+  if (input) input.value = "";
+  if (sendButton) sendButton.disabled = true;
+  if (status) status.textContent = "A pensar...";
+
+  try {
+    const response = await fetch(KAVICK_CONFIG.aiWorker, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        messages: aiMessages.slice(-20)
+      })
+    });
+
+    if (!response.ok) {
+      throw new Error(`Erro de ligação: ${response.status}`);
+    }
+
+    const data = await response.json();
+
+    if (!data.reply || typeof data.reply !== "string") {
+      throw new Error("A resposta da IA não foi recebida corretamente.");
+    }
+
+    aiMessages.push({
+      role: "assistant",
+      content: data.reply
+    });
+
+    addAIMessage(data.reply, "assistant");
+
+    if (status) status.textContent = "Assistente digital";
+  } catch (error) {
+    console.error("Kavick AI:", error);
+
+    addAIMessage(
+      "Não consegui ligar-me ao serviço de inteligência artificial. Verifica a ligação à internet e tenta novamente. Se o problema continuar, será necessário verificar o Worker da Kavick AI.",
+      "assistant"
+    );
+
+    aiMessages.pop();
+
+    if (status) status.textContent = "Ligação indisponível";
+  } finally {
+    if (sendButton) sendButton.disabled = false;
+    input?.focus();
+  }
 }
 
-/* ATUALIZAÇÃO DO ANO */
-const yearElement=document.getElementById('current-year');
-if(yearElement)yearElement.textContent=new Date().getFullYear();
+$("#ai-chat-form")?.addEventListener("submit", event => {
+  event.preventDefault();
+  sendAIMessage($("#ai-message-input")?.value || "");
+});
 
-/* ESTADO INICIAL */
-updateCartCount();
-updateCatalog();</script>
+$$("[data-ai-prompt]").forEach(button => {
+  button.addEventListener("click", () => {
+    sendAIMessage(button.dataset.aiPrompt || "");
+  });
+});
+
+$("#ai-clear")?.addEventListener("click", () => {
+  aiMessages = [];
+
+  const windowChat = $("#ai-chat-window");
+  if (!windowChat) return;
+
+  windowChat.innerHTML = `
+    <div class="chat-message assistant">
+      <div class="chat-avatar">✦</div>
+      <div class="chat-bubble">
+        Conversa reiniciada! Como posso ajudar-te?
+      </div>
+    </div>
+  `;
+
+  if ($("#ai-status")) $("#ai-status").textContent = "Assistente digital";
+});
+
+$("#floating-ai")?.addEventListener("click", () => {
+  $("#kavick-ai")?.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+
+  setTimeout(() => $("#ai-message-input")?.focus(), 500);
+});
+
+
+/* ================= PLANOS ================= */
+
+$$(".plan-select").forEach(button => {
+  button.addEventListener("click", () => {
+    const plan = button.dataset.plan;
+
+    if (plan === "Free") {
+      showToast("O plano Free está apresentado como opção gratuita.");
+      $("#account-open")?.click();
+      return;
+    }
+
+    showToast(
+      `O plano ${plan} está apresentado, mas a subscrição só poderá ser ativada após a integração do sistema de pagamentos.`
+    );
+  });
+});
+
+
+/* ================= PAGAMENTO ================= */
+
+$("#checkout-button")?.addEventListener("click", () => {
+  if (!cart.length) {
+    showToast("O teu carrinho está vazio.");
+    return;
+  }
+
+  if (calculateCartTotal() === null) {
+    showToast("Existem produtos sem preço definido. É necessário definir os preços antes de continuar.");
+    return;
+  }
+
+  const total = $("#payment-total");
+  if (total) total.textContent = formatMoney(calculateCartTotal());
+
+  closeDialog("cart-dialog");
+  openDialog("payment-dialog");
+});
+
+$("#confirm-payment")?.addEventListener("click", () => {
+  const method = $("input[name='payment-method']:checked")?.value;
+  const phone = safeText($("#payment-phone")?.value);
+  const message = $("#payment-message");
+
+  if (!method) {
+    if (message) message.textContent = "Seleciona M-Pesa ou e-Mola.";
+    return;
+  }
+
+  if (!phone) {
+    if (message) message.textContent = "Introduz o número de telefone.";
+    return;
+  }
+
+  if (message) {
+    message.textContent =
+      "O método foi selecionado, mas o pagamento ainda não foi enviado. É necessária a integração com um gateway autorizado.";
+  }
+
+  showToast("O pagamento ainda não está integrado.");
+});
+
+
+/* ================= CONTA ================= */
+
+$$("[data-account-tab]").forEach(button => {
+  button.addEventListener("click", () => {
+    const tab = button.dataset.accountTab;
+
+    $$("[data-account-tab]").forEach(item => {
+      item.classList.toggle("active", item === button);
+    });
+
+    $("#login-form").hidden = tab !== "login";
+    $("#register-form").hidden = tab !== "register";
+  });
+});
+
+$("#login-form")?.addEventListener("submit", event => {
+  event.preventDefault();
+
+  const message = $("#login-message");
+  if (message) {
+    message.textContent =
+      "O sistema de autenticação ainda precisa de uma ligação segura ao servidor. Não foi iniciada nenhuma sessão.";
+  }
+});
+
+$("#register-form")?.addEventListener("submit", event => {
+  event.preventDefault();
+
+  const password = $("#register-password")?.value;
+  const confirm = $("#register-confirm")?.value;
+  const message = $("#register-message");
+
+  if (password !== confirm) {
+    if (message) message.textContent = "As palavras-passe não coincidem.";
+    return;
+  }
+
+  if (message) {
+    message.textContent =
+      "O formulário está preparado, mas a criação segura de contas ainda depende da integração de autenticação no servidor.";
+  }
+});
+
+
+/* ================= NAVEGAÇÃO MOBILE ================= */
+
+const menuToggle = $("#menu-toggle");
+const mainNav = $("#main-nav");
+
+menuToggle?.addEventListener("click", () => {
+  const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+
+  menuToggle.setAttribute("aria-expanded", String(!expanded));
+  mainNav?.classList.toggle("open", !expanded);
+});
+
+$$(".main-nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    mainNav?.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
+  });
+});
+
+
+/* ================= ANO AUTOMÁTICO ================= */
+
+const year = $("#current-year");
+if (year) year.textContent = new Date().getFullYear();
+
+
+/* ================= INICIALIZAÇÃO ================= */
+
+function initializeKavickStore() {
+  updateFavoriteCount();
+  renderFavorites();
+  updateCart();
+  filterBooks();
+
+  console.log("KavickStoreMz V8.0 inicializada.");
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initializeKavickStore);
+} else {
+  initializeKavickStore();
+}
+ </script><!-- ================= KAVICKSTOREMZ V8.0 - FINALIZAÇÃO ================= -->
+
+<style>
+/* ===== CORREÇÕES FINAIS DE INTERFACE ===== */
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body.dialog-open {
+  overflow: hidden;
+}
+
+button,
+a,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(5, 15, 12, .76);
+  backdrop-filter: blur(7px);
+}
+
+.dialog {
+  width: min(100%, 620px);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  color: #17231e;
+  border-radius: 20px;
+  box-shadow: 0 25px 80px rgba(0,0,0,.25);
+}
+
+.dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 22px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.dialog-header h2 {
+  margin: 5px 0 0;
+  font-size: 23px;
+}
+
+.dialog-body {
+  padding: 22px;
+}
+
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 18px 22px;
+  border-top: 1px solid #e8e8e8;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: #f0f3f1;
+  color: #173c2e;
+  font-size: 18px;
+}
+
+.dialog-product-list {
+  display: grid;
+  gap: 12px;
+}
+
+.dialog-product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #e5e9e6;
+  border-radius: 13px;
+}
+
+.dialog-product-info {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.dialog-product-info strong {
+  overflow-wrap: anywhere;
+}
+
+.dialog-product-info small {
+  color: #68756e;
+}
+
+.dialog-product-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.empty-state {
+  padding: 30px 15px;
+  text-align: center;
+  color: #65736b;
+}
+
+.empty-state > span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 38px;
+}
+
+.empty-state h3 {
+  color: #173c2e;
+}
+
+.cart-summary {
+  padding: 20px 22px;
+  border-top: 1px solid #e8e8e8;
+}
+
+.cart-total-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.cart-total-line strong {
+  color: #173c2e;
+  font-size: 23px;
+}
+
+.cart-payment-note,
+.payment-security-note,
+.account-security-note {
+  color: #748078;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.account-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 22px;
+  padding: 5px;
+  border-radius: 12px;
+  background: #f0f3f1;
+}
+
+.account-tab {
+  padding: 11px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #52635a;
+  font-weight: 700;
+}
+
+.account-tab.active {
+  background: #173c2e;
+  color: white;
+}
+
+.account-form {
+  display: grid;
+  gap: 16px;
+}
+
+.account-message {
+  min-height: 20px;
+  color: #9a6b22;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.form-group {
+  display: grid;
+  gap: 7px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #34463c;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce4df;
+  border-radius: 10px;
+  background: #fff;
+  color: #17231e;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #b99a55;
+  box-shadow: 0 0 0 3px rgba(185,154,85,.12);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.payment-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+  padding: 17px;
+  border-radius: 13px;
+  background: #f5f3ed;
+}
+
+.payment-total strong {
+  font-size: 23px;
+  color: #173c2e;
+}
+
+.payment-methods {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.payment-method {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  border: 1px solid #e0e6e2;
+  border-radius: 13px;
+  cursor: pointer;
+}
+
+.payment-method:has(input:checked) {
+  border-color: #b99a55;
+  background: #faf8f1;
+}
+
+.payment-method-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.mpesa-icon {
+  background: #e7f6ed;
+  color: #16834a;
+}
+
+.emola-icon {
+  background: #fce8e8;
+  color: #c62828;
+}
+
+.payment-method > span:last-child {
+  display: grid;
+  gap: 3px;
+}
+
+.payment-method small {
+  color: #77827b;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.toast-container {
+  position: fixed;
+  right: 18px;
+  bottom: 20px;
+  z-index: 10001;
+  display: grid;
+  gap: 10px;
+  width: min(360px, calc(100% - 36px));
+}
+
+.toast {
+  padding: 14px 17px;
+  border-radius: 12px;
+  background: #173c2e;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+  animation: toast-in .25s ease;
+}
+
+.toast-hide {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: .25s;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ===== KAVICK AI ===== */
+
+.ai-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 25px;
+  align-items: stretch;
+}
+
+.ai-intro,
+.ai-chat {
+  border-radius: 20px;
+}
+
+.ai-orb {
+  display: grid;
+  place-items: center;
+  width: 85px;
+  height: 85px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#173c2e,#b99a55);
+  color: white;
+  font-size: 38px;
+  box-shadow: 0 10px 30px rgba(23,60,46,.2);
+}
+
+.ai-capabilities {
+  display: grid;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.ai-capability {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.ai-capability > span {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  background: #f2efe5;
+  font-size: 20px;
+}
+
+.ai-capability div {
+  display: grid;
+  gap: 4px;
+}
+
+.ai-capability small {
+  color: #77827b;
+}
+
+.ai-chat {
+  display: flex;
+  flex-direction: column;
+  min-height: 530px;
+  overflow: hidden;
+  border: 1px solid #e6e9e6;
+  background: #fff;
+}
+
+.ai-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-bottom: 1px solid #e8ece9;
+}
+
+.ai-chat-header > div:nth-child(2) {
+  display: grid;
+  gap: 3px;
+  flex: 1;
+}
+
+.ai-chat-header small {
+  color: #748078;
+}
+
+.ai-chat-avatar {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #173c2e;
+  color: white;
+}
+
+.ai-chat-window {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 15px;
+  min-height: 300px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 18px;
+  background: #fafbf9;
+}
+
+.chat-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.chat-message.user {
+  flex-direction: row-reverse;
+}
+
+.chat-bubble {
+  max-width: 82%;
+  padding: 12px 15px;
+  border-radius: 14px;
+  background: #edf2ee;
+  color: #27382f;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.chat-message.user .chat-bubble {
+  border-radius: 14px 14px 3px 14px;
+  background: #173c2e;
+  color: white;
+}
+
+.chat-message.assistant .chat-bubble {
+  border-radius: 3px 14px 14px 14px;
+}
+
+.chat-avatar {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e8eee9;
+  color: #173c2e;
+  font-size: 12px;
+}
+
+.ai-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 10px 14px;
+}
+
+.ai-suggestions button {
+  padding: 7px 11px;
+  border: 1px solid #dce5df;
+  border-radius: 20px;
+  background: white;
+  color: #365343;
+  font-size: 11px;
+}
+
+.ai-input-area {
+  display: flex;
+  gap: 9px;
+  padding: 12px;
+  border-top: 1px solid #e8ece9;
+}
+
+.ai-input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #dce5df;
+  border-radius: 25px;
+  outline: none;
+}
+
+.ai-input-area button {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #173c2e;
+  color: white;
+}
+
+.ai-disclaimer {
+  padding: 0 14px 12px;
+  color: #89938d;
+  font-size: 10px;
+}
+
+
+/* ===== CURSOS ===== */
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 22px;
+}
+
+.course-card {
+  overflow: hidden;
+}
+
+.course-cover {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 155px;
+  color: white;
+}
+
+.course-cover > span {
+  font-size: 43px;
+}
+
+.course-cover small {
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.course-cover-green {
+  background: linear-gradient(135deg,#173c2e,#41765a);
+}
+
+.course-cover-blue {
+  background: linear-gradient(135deg,#183d56,#377c9b);
+}
+
+.course-cover-gold {
+  background: linear-gradient(135deg,#8c7139,#c4a45e);
+}
+
+.course-content {
+  padding: 20px;
+}
+
+.course-level {
+  color: #a18343;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.course-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 17px 0;
+  color: #758078;
+  font-size: 12px;
+}
+
+.course-detail {
+  margin-top: 30px;
+  padding: 24px;
+}
+
+.course-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.course-lesson {
+  padding: 16px 0;
+  border-top: 1px solid #e7ebe8;
+}
+
+.course-lesson p {
+  line-height: 1.7;
+  color: #65736b;
+}
+
+
+/* ===== CV ===== */
+
+.cv-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 25px;
+}
+
+.cv-form-card,
+.cv-preview-card {
+  padding: 24px;
+}
+
+.cv-form-card form {
+  display: grid;
+  gap: 16px;
+}
+
+.cv-form-card .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.cv-form-card .full-width {
+  grid-column: 1 / -1;
+}
+
+.cv-preview-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cv-preview-icon {
+  font-size: 30px;
+}
+
+.cv-preview {
+  min-height: 400px;
+  margin-top: 20px;
+  padding: 25px;
+  border: 1px solid #e1e6e2;
+  border-radius: 10px;
+  background: white;
+  color: #26352c;
+}
+
+.cv-empty {
+  display: grid;
+  place-items: center;
+  min-height: 350px;
+  text-align: center;
+}
+
+.cv-empty > span {
+  font-size: 42px;
+}
+
+.cv-empty p {
+  max-width: 260px;
+  color: #7b867f;
+  font-size: 13px;
+}
+
+.cv-generated-header {
+  padding-bottom: 18px;
+  border-bottom: 3px solid #173c2e;
+}
+
+.cv-generated-header h2 {
+  margin: 0 0 7px;
+  color: #173c2e;
+  overflow-wrap: anywhere;
+}
+
+.cv-generated-header p {
+  color: #66736b;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.cv-generated-section {
+  padding: 14px 0;
+  border-bottom: 1px solid #e6eae7;
+}
+
+.cv-generated-section h3 {
+  color: #173c2e;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.cv-generated-section p {
+  color: #45554b;
+  font-size: 13px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cv-note {
+  margin-top: 15px;
+  color: #89938d;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* ===== PLANOS ===== */
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 16px;
+}
+
+.plan-card {
+  position: relative;
+  padding: 24px 18px;
+  border: 1px solid #e3e8e4;
+  border-radius: 18px;
+}
+
+.plan-featured {
+  border: 2px solid #b99a55;
+  box-shadow: 0 12px 35px rgba(185,154,85,.12);
+}
+
+.plan-badge {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #b99a55;
+  color: white;
+  font-size: 10px;
+  white-space: nowrap;
+  font-weight: 800;
+}
+
+.plan-icon {
+  margin-bottom: 12px;
+  font-size: 28px;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin: 18px 0;
+}
+
+.plan-price strong {
+  font-size: 33px;
+  color: #173c2e;
+}
+
+.plan-price span {
+  color: #7a857e;
+  font-size: 11px;
+}
+
+.plan-features {
+  display: grid;
+  gap: 12px;
+  min-height: 170px;
+  padding: 0;
+  list-style: none;
+  color: #58665e;
+  font-size: 12px;
+}
+
+.plans-disclaimer {
+  margin-top: 22px;
+  color: #78847c;
+  text-align: center;
+  font-size: 12px;
+}
+
+
+/* ===== CONTACTOS E RODAPÉ ===== */
+
+.contact-card {
+  display: grid;
+  grid-template-columns: 1.4fr .6fr;
+  align-items: center;
+  gap: 30px;
+  padding: 35px;
+  border-radius: 22px;
+  background: #173c2e;
+  color: white;
+}
+
+.contact-card h2 {
+  color: white;
+}
+
+.contact-card p {
+  color: #d0ddd4;
+  line-height: 1.7;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.contact-action {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 12px;
+  color: white;
+  text-decoration: none;
+}
+
+.contact-action > span {
+  font-size: 23px;
+}
+
+.contact-action div {
+  display: grid;
+  gap: 3px;
+}
+
+.contact-action small {
+  color: #c4d2c8;
+  font-size: 10px;
+}
+
+.contact-decoration {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  color: #e3d2a6;
+}
+
+.contact-decoration-circle {
+  display: grid;
+  place-items: center;
+  width: 125px;
+  height: 125px;
+  border: 1px solid #b99a55;
+  border-radius: 50%;
+  font-size: 65px;
+  font-weight: 800;
+}
+
+.site-footer {
+  padding: 55px 0 20px;
+  background: #0c2119;
+  color: #d9e3dc;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 30px;
+  padding-bottom: 35px;
+}
+
+.footer-brand p {
+  max-width: 300px;
+  color: #a9bbb0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.footer-column {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.footer-column h4 {
+  margin: 0 0 7px;
+  color: #e4d3a9;
+}
+
+.footer-column a,
+.footer-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #b8c8be;
+  text-align: left;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-column a:hover,
+.footer-link:hover {
+  color: white;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.footer-socials a {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border: 1px solid #52675b;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 20px;
+  border-top: 1px solid #294237;
+  color: #91a59a;
+  font-size: 11px;
+}
+
+
+/* ===== BOTÃO FLUTUANTE ===== */
+
+.floating-ai {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 9000;
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  border: 2px solid rgba(255,255,255,.7);
+  border-radius: 50%;
+  background: linear-gradient(135deg,#173c2e,#b99a55);
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.floating-ai-icon {
+  position: relative;
+  z-index: 2;
+  font-size: 29px;
+}
+
+.floating-ai-pulse {
+  position: absolute;
+  inset: -5px;
+  border: 2px solid #b99a55;
+  border-radius: 50%;
+  animation: ai-pulse 2s infinite;
+}
+
+@keyframes ai-pulse {
+  0% {
+    transform: scale(.9);
+    opacity: .8;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 900px) {
+  .plans-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .ai-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .course-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .cv-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-form-card .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-form-card .full-width {
+    grid-column: auto;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .contact-decoration {
+    display: none;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 15px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .dialog {
+    max-height: 94vh;
+  }
+
+  .dialog-header,
+  .dialog-body {
+    padding: 16px;
+  }
+
+  .dialog-product {
+    align-items: flex-start;
+  }
+
+  .dialog-product-actions {
+    flex-direction: column;
+  }
+
+  .ai-chat {
+    min-height: 490px;
+  }
+
+  .floating-ai {
+    right: 15px;
+    bottom: 15px;
+    width: 58px;
+    height: 58px;
+  }
+
+  .cv-preview {
+    padding: 15px;
+  }
+}
+
+
+/* ===== IMPRESSÃO DO CV ===== */
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #cv-output,
+  #cv-output * {
+    visibility: visible !important;
+  }
+
+  #cv-output {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    min-height: 100%;
+    padding: 25px;
+    border: 0;
+    color: #111;
+    background: white;
+  }
+
+  .cv-print-button {
+    display: none !important;
+  }
+}
+</style>
+
+
+<script>
+/* ================= KAVICKSTOREMZ V8.0 - VERIFICAÇÃO FINAL ================= */
+
+(function () {
+  "use strict";
+
+  function checkRequiredElements() {
+    const required = [
+      "books-grid",
+      "favorites-count",
+      "cart-count",
+      "favorites-dialog",
+      "cart-dialog",
+      "account-dialog",
+      "ai-chat-window",
+      "ai-chat-form",
+      "cv-form",
+      "cv-output",
+      "course-detail",
+      "toast-container"
+    ];
+
+    const missing = required.filter(id => !document.getElementById(id));
+
+    if (missing.length) {
+      console.warn("Elementos não encontrados:", missing);
+    } else {
+      console.log("Verificação de elementos: concluída.");
+    }
+  }
+
+  function verifyBookCards() {
+    const cards = document.querySelectorAll("[data-title]");
+
+    console.log("Livros identificados:", cards.length);
+
+    cards.forEach((card, index) => {
+      if (!card.dataset.title) {
+        console.warn("Livro sem título:", index);
+      }
+    });
+  }
+
+  function verifyNavigation() {
+    document.querySelectorAll("a[href^='#']").forEach(link => {
+      const target = link.getAttribute("href");
+
+      if (target && target.length > 1 && !document.querySelector(target)) {
+        console.warn("Destino de navegação não encontrado:", target);
+      }
+    });
+  }
+
+  function runFinalChecks() {
+    checkRequiredElements();
+    verifyBookCards();
+    verifyNavigation();
+
+    console.log("KavickStoreMz V8.0: verificações finais executadas.");
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", runFinalChecks);
+  } else {
+    runFinalChecks();
+  }
+
+})();
+</script>
+
 </body>
 </html>
